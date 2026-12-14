@@ -1,4 +1,12 @@
 /* 셰도우 — 리스닝·쉐도잉 연습 앱 */
+window.__shadowErrors = [];
+window.addEventListener("error", function (e) {
+  try { window.__shadowErrors.push(String((e && e.message) || e)); } catch (err) {}
+});
+window.addEventListener("unhandledrejection", function (e) {
+  try { window.__shadowErrors.push("promise: " + String((e && e.reason) || e)); } catch (err) {}
+});
+
 (function () {
   "use strict";
 
@@ -281,6 +289,7 @@
     $("pTitle").textContent = v.title;
     $("pMeta").textContent = [v.channel, v.level, v.sentences.length + "문장"].filter(Boolean).join(" · ");
     $("miniTitle").textContent = v.title;
+    $("ytLink").href = "https://www.youtube.com/watch?v=" + v.videoId;
 
     ensurePlayer(v.videoId);
     setTab("listen");
@@ -295,8 +304,13 @@
       $("nowEn").textContent = "이 영상에는 문장이 없어요. 자막 파일을 함께 올리면 문장 학습을 할 수 있습니다.";
       $("nowKo").classList.add("hidden");
       $("quizArea").innerHTML = "";
+      document.querySelector(".mode-tabs").classList.add("hidden");
+      document.querySelector(".bottom-nav").classList.add("hidden");
+      ["listen", "speak", "list"].forEach((t) => $("tab-" + t).classList.add("hidden"));
       return;
     }
+    document.querySelector(".mode-tabs").classList.remove("hidden");
+    document.querySelector(".bottom-nav").classList.remove("hidden");
 
     $("nowIndex").textContent = (S.idx + 1) + " / " + v.sentences.length;
     $("nowEn").textContent = s.en;
