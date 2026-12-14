@@ -48,7 +48,8 @@ window.addEventListener("unhandledrejection", function (e) {
     return m + ":" + String(s).padStart(2, "0");
   }
   function tokenize(s) {
-    return String(s).trim().split(/\s+/).filter(Boolean);
+    // 화자 구분용 "/" 는 단어 카드에서 제외합니다.
+    return String(s).trim().split(/\s+/).filter((w) => w && w !== "/");
   }
   function normWord(w) {
     return String(w).toLowerCase().replace(/[^a-z0-9']/g, "");
