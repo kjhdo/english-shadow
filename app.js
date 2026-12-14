@@ -231,6 +231,7 @@ window.addEventListener("unhandledrejection", function (e) {
   function onReady() {
     S.playerReady = true;
     try { S.player.setPlaybackRate(S.rate); } catch (e) {}
+    try { S.player.setOption("captions", "track", {}); } catch (e) {}
     const s = cur();
     if (s) {
       S.segStart = s.start;
@@ -355,6 +356,12 @@ window.addEventListener("unhandledrejection", function (e) {
       S.player.playVideo();
       S.player.setPlaybackRate(S.rate);
     } catch (e) {}
+    setTimeout(() => {
+      if (!S.playing) {
+        $("autoplayNote").classList.remove("hidden");
+        setTimeout(() => $("autoplayNote").classList.add("hidden"), 6000);
+      }
+    }, 900);
   }
 
   /* ---------------- 퀴즈 ---------------- */
@@ -1062,6 +1069,7 @@ window.addEventListener("unhandledrejection", function (e) {
   document.addEventListener("DOMContentLoaded", () => {
     renderHome();
     bind();
+    window.__shadow = S;
     requestAnimationFrame(() => {
       // 연습 화면에서 접근성: 처음엔 홈
     });
