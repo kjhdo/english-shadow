@@ -678,7 +678,7 @@ window.addEventListener("unhandledrejection", function (e) {
       if (!nw || nw.length < 3 || DICT_EASY.indexOf(nw) >= 0) return;
       const len = dictSpanLen(words, i);
       let score = Math.min(8, nw.length);
-      if (len > 1) score += 3;                       // 뒤 단어와 붙어 들리는 어구
+      if (len > 1) score += 3 + (len - 1);            // 뒤 단어와 붙어 들리는 어구를 우선
       if (/'|s$|ed$|ing$|t$/.test(nw)) score += 1;   // 놓치기 쉬운 어미
       if (nw.length <= 3) score -= 2;
       cands.push({ start: i, len: len, score: score });
