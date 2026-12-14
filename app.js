@@ -304,7 +304,10 @@ window.addEventListener("unhandledrejection", function (e) {
     if (!s) {
       $("nowEn").textContent = "이 영상에는 문장이 없어요. 자막 파일을 함께 올리면 문장 학습을 할 수 있습니다.";
       $("nowKo").classList.add("hidden");
+      $("nowIndex").textContent = "—";
+      $("bookmarkBtn").textContent = "☆";
       $("quizArea").innerHTML = "";
+      $("tipBody").textContent = "";
       document.querySelector(".mode-tabs").classList.add("hidden");
       document.querySelector(".bottom-nav").classList.add("hidden");
       ["listen", "speak", "list"].forEach((t) => $("tab-" + t).classList.add("hidden"));
@@ -968,13 +971,14 @@ window.addEventListener("unhandledrejection", function (e) {
     $("replayBtn").addEventListener("click", playSentence);
     $("resetQuizBtn").addEventListener("click", () => { S.quiz = null; buildQuiz(); });
     $("hintBtn").addEventListener("click", () => {
+      if (!S.quiz) return;
       if (S.qtype === "scramble") {
-        const chips = tokenize(cur().en);
-        const bank = document.querySelectorAll("#chipBank .chip:not(.used)");
-        if (!bank.length) return;
-        const first = chips[0];
-        const target = Array.from(bank).filter((c) => c.textContent === first)[0] || bank[0];
-        target.click();
+        const words = tokenize(cur().en);
+        const want = words[S.quiz.answer.length];
+        if (!want) return;
+        const bank = Array.from(document.querySelectorAll("#chipBank .chip:not(.used)"));
+        const target = bank.filter((c) => normWord(c.textContent) === normWord(want))[0];
+        if (target) target.click();
       } else {
         const slot = document.querySelector("#blankLine .blank-slot:not(.filled)");
         const targetIdx = slot ? parseInt(slot.dataset.blank, 10) : 0;
