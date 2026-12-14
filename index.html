@@ -12,7 +12,7 @@
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
 <link rel="icon" href="icons/icon-192.png">
-<link rel="stylesheet" href="styles.css?v=4">
+<link rel="stylesheet" href="styles.css?v=5">
 </head>
 <body>
 
@@ -57,7 +57,10 @@
 <!-- ============ 연습 ============ -->
 <section id="practice" class="view hidden">
   <div id="playerWrap" class="player-wrap">
-    <div class="player-box"><div id="playerTarget"></div></div>
+    <div class="player-box">
+      <div id="playerTarget"></div>
+      <div id="ccCurtain" class="cc-curtain" aria-hidden="true"><span>자막 가림 · 커튼</span></div>
+    </div>
     <button id="collapseBtn" class="collapse-btn" aria-label="플레이어 접기">▾</button>
   </div>
 
@@ -75,6 +78,7 @@
       <span id="pMeta">영화 · 초급</span>
       <span id="pAccent" class="p-accent"></span>
     </div>
+    <button id="curtainBtn" class="curtain-btn on" aria-pressed="true" aria-label="영상 자막 가림막 켜기/끄기">가림 ON</button>
     <button id="bookmarkBtn" class="ghost-btn small" aria-label="이 문장 북마크">☆</button>
   </header>
 
@@ -88,8 +92,14 @@
       </div>
     </div>
 
-    <p id="nowEn" class="now-en">문장을 불러오는 중…</p>
-    <p id="nowKo" class="now-ko hidden"></p>
+    <div class="caption-zone" id="captionZone">
+      <p id="nowEn" class="now-en">문장을 불러오는 중…</p>
+      <p id="nowKo" class="now-ko hidden"></p>
+      <div id="captionBlind" class="caption-blind hidden">
+        <p class="blind-msg">먼저 귀로 듣고 퀴즈를 맞혀보세요</p>
+        <button id="peekBtn" class="peek-btn" type="button">잠깐 보기</button>
+      </div>
+    </div>
 
     <div class="progress-track"><div id="sentenceProgress" class="progress-fill"></div></div>
 
@@ -127,9 +137,11 @@
     <div class="quiz-type">
       <button class="qtype on" data-qtype="scramble">단어 배열</button>
       <button class="qtype" data-qtype="blank">빈칸 채우기</button>
+      <button class="qtype" data-qtype="dictation">받아쓰기</button>
     </div>
     <p class="quiz-hint" id="quizHint">문장을 먼저 듣고, 단어를 순서대로 눌러 문장을 완성해 보세요.</p>
     <div id="quizArea" class="quiz-area"></div>
+    <button id="checkDictBtn" class="wide-btn accent dict-check hidden" type="button">채점하기</button>
     <div class="quiz-actions">
       <button id="replayBtn" class="wide-btn">🔊 다시 듣기</button>
       <button id="hintBtn" class="wide-btn">힌트</button>
@@ -220,7 +232,7 @@
   </div>
 </div>
 
-<script src="data.js?v=4"></script>
-<script src="app.js?v=4"></script>
+<script src="data.js?v=5"></script>
+<script src="app.js?v=5"></script>
 </body>
 </html>

@@ -102,7 +102,10 @@ window.addEventListener("unhandledrejection", function (e) {
     recTimer: null,
     recStart: 0,
     speech: null,
-    speechOn: false
+    speechOn: false,
+    peekOn: false,
+    peekTimer: null,
+    curtain: true
   };
 
   const cur = () => (S.video ? S.video.sentences[S.idx] : null);
@@ -357,6 +360,7 @@ window.addEventListener("unhandledrejection", function (e) {
       document.querySelector(".mode-tabs").classList.add("hidden");
       document.querySelector(".bottom-nav").classList.add("hidden");
       ["listen", "speak", "list"].forEach((t) => $("tab-" + t).classList.add("hidden"));
+      updateBlind();
       return;
     }
     document.querySelector(".mode-tabs").classList.remove("hidden");
@@ -385,6 +389,9 @@ window.addEventListener("unhandledrejection", function (e) {
     buildQuiz();
     renderSentenceList();
     renderSpeakStats();
+    S.peekOn = false;
+    clearTimeout(S.peekTimer);
+    updateBlind();
   }
 
   function selectSentence(i, play) {
@@ -413,6 +420,69 @@ window.addEventListener("unhandledrejection", function (e) {
     }, 900);
   }
 
+  /* ---------------- 자막 블라인드 · 자막 가림막(커튼) ---------------- */
+  const PEEK_MS = 6000;
+
+  function solvedNow() {
+    const v = S.video;
+    return !!(v && cur() && isDone(v, S.idx));
+  }
+
+  // 듣기 퀴즈 탭 + 아직 통과하지 않은 문장일 때만 상단 자막을 가립니다.
+  function updateBlind() {
+    const s = cur();
+    if (!s) {
+      $("nowCard").classList.remove("blind");
+      $("captionBlind").classList.add("hidden");
+      return;
+    }
+    const blind = S.tab === "listen" && !solvedNow() && !S.peekOn;
+    $("nowCard").classList.toggle("blind", blind);
+    $("captionBlind").classList.toggle("hidden", !blind);
+    $("peekBtn").textContent = S.peekOn ? "다시 가리기" : "잠깐 보기";
+  }
+
+  function peekCaptions() {
+    if (!S.video || !cur()) return;
+    if (solvedNow()) return;
+    S.peekOn = true;
+    updateBlind();
+    clearTimeout(S.peekTimer);
+    S.peekTimer = setTimeout(() => {
+      S.peekOn = false;
+      updateBlind();
+    }, PEEK_MS);
+  }
+
+  // 정답을 맞히면 자막·해석·표현 노트를 바로 열어 줍니다.
+  function revealSolved() {
+    S.peekOn = false;
+    clearTimeout(S.peekTimer);
+    if (!S.showKo) {
+      S.showKo = true;
+      $("koToggle").classList.add("on");
+      $("koToggle").setAttribute("aria-pressed", "true");
+      $("nowKo").classList.remove("hidden");
+    }
+    $("tipToggle").dataset.open = "1";
+    $("tipBody").classList.remove("hidden");
+    $("nowEn").classList.remove("blurred");
+    if (!S.showEn) {
+      S.showEn = true;
+      $("enToggle").classList.add("on");
+      $("enToggle").setAttribute("aria-pressed", "true");
+    }
+    updateBlind();
+  }
+
+  function setCurtain(on) {
+    S.curtain = !!on;
+    $("ccCurtain").classList.toggle("hidden", !S.curtain);
+    $("curtainBtn").classList.toggle("on", S.curtain);
+    $("curtainBtn").textContent = S.curtain ? "가림 ON" : "가림 OFF";
+    $("curtainBtn").setAttribute("aria-pressed", String(S.curtain));
+  }
+
   /* ---------------- 퀴즈 ---------------- */
   const STOP = ("a an the and or but if so to of in on at for with from by as is are was were be been " +
     "it its this that these those you your i we they he she my our their not no do does did have has " +
@@ -423,24 +493,307 @@ window.addEventListener("unhandledrejection", function (e) {
     const s = cur();
     const area = $("quizArea");
     const fb = $("quizFeedback");
+    const notes = {
+      scramble: "문장을 먼저 듣고, 단어를 순서대로 눌러 문장을 완성해 보세요. 정답에 없는 함정 단어가 섞여 있습니다.",
+      blank: "들은 문장에서 빠진 단어를 아래 단어 중에서 골라 넣어 보세요.",
+      dictation: "들은 대로 빈칸을 직접 입력하세요. 대소문자·문장부호는 채점에서 무시합니다."
+    };
     fb.classList.add("hidden");
     area.innerHTML = "";
+    $("checkDictBtn").classList.toggle("hidden", S.qtype !== "dictation");
     if (!s) return;
 
-    $("quizHint").textContent = S.qtype === "scramble"
-      ? "문장을 먼저 듣고, 단어를 순서대로 눌러 문장을 완성해 보세요."
-      : "들은 문장에서 빠진 단어를 아래 단어 중에서 골라 넣어 보세요.";
+    $("quizHint").textContent = notes[S.qtype] || notes.scramble;
 
     if (S.qtype === "scramble") buildScramble(s);
+    else if (S.qtype === "dictation") buildDictation(s);
     else buildBlank(s);
+    updateBlind();
   }
 
   const chipCache = {};
 
+  /* ---------- 함정 단어(최소대립상쌍 · 유사 발음 · 문맥 혼동) ---------- */
+  const PAIR_GROUPS = [
+    ["live", "leave"], ["sit", "seat"], ["fill", "feel"], ["hit", "heat"],
+    ["bit", "beat"], ["ship", "sheep"], ["chip", "cheap"], ["it", "eat"],
+    ["this", "these"], ["man", "men"], ["bad", "bed"], ["pan", "pen"],
+    ["sat", "set"], ["ran", "run"], ["cut", "cat"], ["cup", "cap"],
+    ["ankle", "uncle"], ["thin", "thing"], ["think", "sink"], ["three", "tree"],
+    ["west", "vest"], ["light", "right", "write"], ["glass", "grass"],
+    ["fresh", "flesh"], ["pray", "play"], ["crowd", "cloud"], ["cold", "gold"],
+    ["would", "wood"], ["there", "their", "they're"], ["your", "you're"],
+    ["its", "it's"], ["then", "than"], ["quiet", "quite"], ["lose", "loose"],
+    ["advice", "advise"], ["accept", "except"], ["affect", "effect"],
+    ["weather", "whether"], ["desert", "dessert"], ["peace", "piece"],
+    ["hear", "here"], ["know", "no"], ["meet", "meat"], ["one", "won"],
+    ["son", "sun"], ["wait", "weight"], ["sea", "see"], ["blue", "blew"],
+    ["break", "brake"], ["buy", "by", "bye"], ["site", "sight"],
+    ["flower", "flour"], ["weak", "week"], ["board", "bored"], ["allowed", "aloud"],
+    ["fare", "fair"], ["hole", "whole"], ["plain", "plane"], ["won't", "want"],
+    ["can't", "can"], ["were", "we're"], ["work", "walk"], ["word", "world"],
+    ["heard", "hard"], ["hurt", "heart"], ["much", "match"], ["bag", "back"],
+    ["big", "pick"], ["pig", "big"], ["bark", "park"], ["bet", "bat"],
+    ["coat", "code"], ["train", "drain"], ["hand", "head"], ["mad", "mat"],
+    ["night", "knight"], ["nose", "noise"], ["pull", "pool"], ["full", "fool"],
+    ["soap", "soup"], ["house", "horse"], ["shirt", "short"], ["lunch", "launch"],
+    ["study", "steady"], ["bed", "bird"], ["line", "lion"], ["came", "game"],
+    ["found", "fond"], ["bought", "brought"], ["through", "threw"], ["thought", "taught"],
+    ["course", "coarse"], ["bother", "brother"], ["answer", "ancer"], ["sure", "shore"]
+  ];
+
+  let pairLookup = null;
+  function pairMap() {
+    if (pairLookup) return pairLookup;
+    pairLookup = {};
+    PAIR_GROUPS.forEach((g) => g.forEach((w) => {
+      const k = normWord(w);
+      if (!k) return;
+      const partners = g.filter((x) => normWord(x) !== k);
+      pairLookup[k] = (pairLookup[k] || []).concat(partners);
+    }));
+    return pairLookup;
+  }
+
+  function withinEdit(a, b, max) {
+    if (Math.abs(a.length - b.length) > max) return false;
+    const m = a.length, n = b.length;
+    let prev = new Array(n + 1), cur = new Array(n + 1);
+    for (let j = 0; j <= n; j++) prev[j] = j;
+    for (let i = 1; i <= m; i++) {
+      cur[0] = i;
+      let rowMin = cur[0];
+      for (let j = 1; j <= n; j++) {
+        const cost = a.charAt(i - 1) === b.charAt(j - 1) ? 0 : 1;
+        cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + cost);
+        if (cur[j] < rowMin) rowMin = cur[j];
+      }
+      if (rowMin > max) return false;
+      const t = prev; prev = cur; cur = t;
+    }
+    return prev[n] <= max;
+  }
+
+  let corpusCache = null;
+  function corpusVocabulary() {
+    if (corpusCache) return corpusCache;
+    const map = {};
+    allVideos().forEach((v) => v.sentences.forEach((s) => {
+      tokenize(s.en).forEach((w) => {
+        const raw = String(w).replace(/^[^A-Za-z']+|[^A-Za-z']+$/g, "");
+        const n = normWord(raw);
+        if (!n || n.length < 2 || map[n]) return;
+        map[n] = raw.toLowerCase();
+      });
+    }));
+    corpusCache = map;
+    return map;
+  }
+
+  function pickDistractors(words, count) {
+    const ansSet = {};
+    words.forEach((w) => { const n = normWord(w); if (n) ansSet[n] = 1; });
+    const pairs = pairMap();
+    const corpus = corpusVocabulary();
+    const out = [];
+    const used = {};
+
+    function push(w) {
+      const raw = String(w || "").replace(/^[^A-Za-z']+|[^A-Za-z']+$/g, "");
+      const n = normWord(raw);
+      if (!raw || n.length < 2 || n.length > 12) return;
+      if (ansSet[n] || used[n]) return;
+      used[n] = 1;
+      out.push(raw.toLowerCase());
+    }
+
+    // 1) 발음이 비슷해 헷갈리는 단어
+    const pairPool = [];
+    words.forEach((w) => {
+      const n = normWord(w);
+      (pairs[n] || []).forEach((x) => pairPool.push(x));
+    });
+    shuffle(pairPool).forEach(push);
+
+    // 2) 철자가 1~2글자 차이 나는 실제 단어
+    if (out.length < count) {
+      const near = [];
+      words.forEach((w) => {
+        const n = normWord(w);
+        if (n.length < 3) return;
+        Object.keys(corpus).forEach((c) => {
+          if (ansSet[c] || used[c] || c.charAt(0) !== n.charAt(0)) return;
+          if (withinEdit(n, c, 2)) near.push(corpus[c]);
+        });
+      });
+      shuffle(near).forEach(push);
+    }
+
+    // 3) 같은 영상·다른 문장의 실제 단어로 채우기
+    if (out.length < count) {
+      const pool = [];
+      allVideos().forEach((v) => v.sentences.forEach((s) => {
+        tokenize(s.en).forEach((w) => {
+          const raw = String(w).replace(/^[^A-Za-z']+|[^A-Za-z']+$/g, "");
+          const n = normWord(raw);
+          if (n.length >= 3 && STOP.indexOf(n) === -1) pool.push(raw);
+        });
+      }));
+      shuffle(pool).forEach(push);
+    }
+
+    return out.slice(0, count);
+  }
+
+  /* ---------- 받아쓰기 ---------- */
+  const dictCache = {};
+  const DICT_EASY = STOP.concat(["gonna", "wanna", "gotta", "kinda", "uh", "um", "oh", "yeah", "okay", "ok", "hey", "hi", "well", "sir", "ma'am"]);
+
+  function dictSpanLen(words, i) {
+    const n = words.length;
+    let len = 1;
+    while (len < 3 && i + len < n) {
+      if (/[,.!?;:]"?$/.test(words[i + len - 1])) break;
+      const nx = normWord(words[i + len]);
+      if (!nx || nx.length > 12) break;
+      const joined = words.slice(i, i + len + 1).join(" ").replace(/[^A-Za-z ]/g, "");
+      if (joined.length > 16) break;
+      len++;
+    }
+    return len;
+  }
+
+  // 연음·약음이 몰리는 핵심 어구 1~2곳을 고릅니다. (같은 문장에서는 항상 같은 빈칸)
+  function dictSpansFor(s) {
+    const words = tokenize(s.en);
+    const n = words.length;
+    const cands = [];
+    words.forEach((w, i) => {
+      const nw = normWord(w);
+      if (!nw || nw.length < 3 || DICT_EASY.indexOf(nw) >= 0) return;
+      const len = dictSpanLen(words, i);
+      let score = Math.min(8, nw.length);
+      if (len > 1) score += 3;                       // 뒤 단어와 붙어 들리는 어구
+      if (/'|s$|ed$|ing$|t$/.test(nw)) score += 1;   // 놓치기 쉬운 어미
+      if (nw.length <= 3) score -= 2;
+      cands.push({ start: i, len: len, score: score });
+    });
+    if (!cands.length) {
+      let best = 0;
+      words.forEach((w, i) => { if (normWord(w).length > normWord(words[best]).length) best = i; });
+      return [{ start: best, len: 1 }];
+    }
+    cands.sort((a, b) => b.score - a.score || a.start - b.start);
+    const picked = [cands[0]];
+    if (n >= 8) {
+      const first = picked[0];
+      const second = cands.filter((c) => {
+        if (c === first) return false;
+        return c.start >= first.start + first.len + 2 || c.start + c.len + 2 <= first.start;
+      })[0];
+      if (second) picked.push(second);
+    }
+    return picked.sort((a, b) => a.start - b.start).map((c) => ({ start: c.start, len: c.len }));
+  }
+
+  function normPhrase(str) {
+    return String(str || "")
+      .toLowerCase()
+      .replace(/[’`]/g, "'")
+      .replace(/'/g, "")
+      .replace(/[^a-z0-9 ]+/g, " ")
+      .replace(/\s+/g, " ")
+      .trim();
+  }
+
+  function buildDictation(s) {
+    const words = tokenize(s.en);
+    const ck = S.video.videoId + ":" + S.idx;
+    if (!dictCache[ck]) dictCache[ck] = dictSpansFor(s);
+    const spans = dictCache[ck];
+    S.quiz = { sig: "dc:" + S.idx, words: words, spans: spans, done: false };
+
+    const line = document.createElement("div");
+    line.className = "dict-line";
+    line.id = "dictLine";
+    let i = 0;
+    while (i < words.length) {
+      const span = spans.filter((sp) => sp.start === i)[0];
+      if (span) {
+        const phrase = words.slice(i, i + span.len).join(" ");
+        const inp = document.createElement("input");
+        inp.type = "text";
+        inp.className = "dict-input";
+        inp.id = "dictIn" + i;
+        inp.autocomplete = "off";
+        inp.setAttribute("autocapitalize", "off");
+        inp.setAttribute("autocorrect", "off");
+        inp.spellcheck = false;
+        inp.setAttribute("aria-label", "받아쓰기 " + (spans.indexOf(span) + 1) + "번 빈칸");
+        inp.placeholder = "듣고 입력";
+        inp.style.width = Math.max(84, Math.min(210, phrase.length * 9 + 32)) + "px";
+        inp.addEventListener("input", () => inp.classList.remove("ok", "bad"));
+        inp.addEventListener("keydown", (e) => {
+          if (e.key === "Enter") { e.preventDefault(); checkDictation(); }
+        });
+        line.appendChild(inp);
+        i += span.len;
+      } else {
+        const sp = document.createElement("span");
+        sp.className = "dict-word";
+        sp.textContent = words[i];
+        line.appendChild(sp);
+        i++;
+      }
+    }
+    $("quizArea").appendChild(line);
+  }
+
+  function checkDictation() {
+    if (!S.quiz || S.quiz.done) return;
+    const inputs = Array.from(document.querySelectorAll("#dictLine .dict-input"));
+    if (!inputs.length) return;
+    const spans = S.quiz.spans;
+    let good = 0;
+    const wrong = [];
+    inputs.forEach((el, k) => {
+      const sp = spans[k];
+      const answer = S.quiz.words.slice(sp.start, sp.start + sp.len).join(" ");
+      const ok = normPhrase(el.value) !== "" && normPhrase(el.value) === normPhrase(answer);
+      el.classList.toggle("ok", ok);
+      el.classList.toggle("bad", !ok);
+      if (ok) good++;
+      else wrong.push({ mine: el.value.trim(), answer: answer });
+    });
+
+    if (good === inputs.length) {
+      S.quiz.done = true;
+      markDone();
+      revealSolved();
+      feedback(true, "받아쓰기 정답입니다!", "완성: " + cur().en);
+      return;
+    }
+
+    const detail = wrong
+      .map((w, k) => (k + 1) + ") 정답 \u201c" + w.answer + "\u201d · 내 답 \u201c" + (w.mine || "—") + "\u201d")
+      .join("   ");
+    feedback(false, "받아쓰기 " + good + "/" + inputs.length + "칸을 맞혔어요.", detail + " — 다시 듣고 고쳐 보세요.");
+    const line = $("dictLine");
+    if (line) {
+      line.classList.add("shake");
+      setTimeout(() => line.classList.remove("shake"), 420);
+    }
+  }
+
   function buildScramble(s) {
     const words = tokenize(s.en);
     const ck = S.video.videoId + ":" + S.idx;
-    if (!chipCache[ck]) chipCache[ck] = shuffle(words.map((w, i) => ({ w: w, i: i })));
+    if (!chipCache[ck]) {
+      const extra = pickDistractors(words, words.length >= 5 ? 3 : 2);
+      chipCache[ck] = shuffle(
+        words.map((w) => ({ w: w })).concat(extra.map((w) => ({ w: w, d: true })))
+      );
+    }
     const chips = chipCache[ck];
     S.quiz = { sig: "sc:" + S.idx + ":" + S.qtype, answer: [], chips: chips, done: false };
 
@@ -500,6 +853,7 @@ window.addEventListener("unhandledrejection", function (e) {
       S.quiz.done = true;
       row.style.borderColor = "rgba(52,211,153,.6)";
       markDone();
+      revealSolved();
       feedback(true, "정답입니다!", "완성: " + cur().en);
     } else {
       row.classList.add("shake");
@@ -618,6 +972,7 @@ window.addEventListener("unhandledrejection", function (e) {
     if (good === target.length) {
       S.quiz.done = true;
       markDone();
+      revealSolved();
       feedback(true, "정답입니다!", "완성: " + cur().en);
     } else {
       feedback(false, "빈칸 " + good + "/" + target.length + "개를 맞혔어요.",
@@ -1049,6 +1404,15 @@ window.addEventListener("unhandledrejection", function (e) {
         const bank = Array.from(document.querySelectorAll("#chipBank .chip:not(.used)"));
         const target = bank.filter((c) => normWord(c.textContent) === normWord(want))[0];
         if (target) target.click();
+      } else if (S.qtype === "dictation") {
+        const inputs = Array.from(document.querySelectorAll("#dictLine .dict-input"));
+        const box = inputs.filter((el) => !el.classList.contains("ok"))[0];
+        if (!box) return;
+        const k = inputs.indexOf(box);
+        const sp = S.quiz.spans[k];
+        const answer = S.quiz.words.slice(sp.start, sp.start + sp.len).join(" ");
+        box.placeholder = answer.split(" ").map((w) => w.charAt(0) + "\u00b7".repeat(Math.max(1, w.length - 1))).join(" ");
+        box.focus();
       } else {
         const slot = document.querySelector("#blankLine .blank-slot:not(.filled)");
         const targetIdx = slot ? parseInt(slot.dataset.blank, 10) : 0;
@@ -1073,15 +1437,20 @@ window.addEventListener("unhandledrejection", function (e) {
     $("playRecBtn").addEventListener("click", playRecording);
     $("compareBtn").addEventListener("click", comparePlay);
     $("speakCheckBtn").addEventListener("click", startSpeech);
+    $("peekBtn").addEventListener("click", peekCaptions);
+    $("curtainBtn").addEventListener("click", () => setCurtain(!S.curtain));
+    $("checkDictBtn").addEventListener("click", checkDictation);
   }
 
   function setTab(tab) {
     S.tab = tab;
     document.querySelectorAll(".mode-tab").forEach((b) => b.classList.toggle("on", b.dataset.tab === tab));
     ["listen", "speak", "list"].forEach((t) => $("tab-" + t).classList.toggle("hidden", t !== tab));
+    setCurtain(tab === "listen");   // 듣기 퀴즈에서는 기본 ON, 다른 탭에서는 기본 OFF
     if (tab === "speak") renderSpeakStats();
     if (tab === "listen") buildQuiz();
     if (tab === "list") renderSentenceList();
+    updateBlind();
   }
 
   function addVideo() {
@@ -1117,6 +1486,7 @@ window.addEventListener("unhandledrejection", function (e) {
       const arr = userVideos();
       arr.unshift(item);
       saveUserVideos(arr);
+      corpusCache = null;
       $("addSheet").classList.add("hidden");
       renderHome();
       openVideo(item.id);

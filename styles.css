@@ -172,6 +172,35 @@ button { cursor: pointer; border: none; background: none; color: inherit; }
   border: 1px solid var(--line);
 }
 #playerTarget, #playerTarget iframe { width: 100%; height: 100%; display: block; }
+
+/* 플레이어 하단 28% 자막 가림막 — 상단 72%는 그대로 터치 가능(가림막은 터치를 받지 않음) */
+.cc-curtain {
+  position: absolute; left: 0; right: 0; bottom: 0;
+  height: 28%;
+  z-index: 5;
+  pointer-events: none;
+  display: flex; align-items: flex-end; justify-content: center;
+  background: linear-gradient(180deg, rgba(11, 14, 20, .58) 0%, rgba(11, 14, 20, .97) 26%, #0b0e14 100%);
+  border-top: 1px solid rgba(124, 108, 255, .3);
+  box-shadow: 0 -8px 18px rgba(0, 0, 0, .45);
+}
+.cc-curtain span {
+  font-size: 9.5px; letter-spacing: .5px; color: #5d6a82;
+  padding-bottom: 4px; font-weight: 700;
+}
+
+.curtain-btn {
+  flex: 0 0 auto;
+  font-size: 11px; font-weight: 800;
+  padding: 6px 9px; border-radius: 999px;
+  background: var(--bg-soft); border: 1px solid var(--line); color: var(--dim);
+  white-space: nowrap;
+}
+.curtain-btn.on {
+  color: #0b0e14;
+  background: linear-gradient(135deg, #c7c0ff, #8ee9f7);
+  border-color: transparent;
+}
 .collapse-btn {
   position: absolute;
   right: 6px; bottom: -13px;
@@ -247,6 +276,35 @@ button { cursor: pointer; border: none; background: none; color: inherit; }
 }
 .now-en.blurred { filter: blur(7px); }
 .now-en:active { filter: none; }
+
+/* ---------- 리스닝 블라인드(자막 자동 가림) ---------- */
+.caption-zone { position: relative; }
+.now-card.blind #captionZone { min-height: 86px; }
+.now-card.blind .now-en,
+.now-card.blind .now-ko { filter: blur(9px); pointer-events: none; user-select: none; }
+.caption-blind {
+  position: absolute; inset: -4px;
+  z-index: 4;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 9px;
+  padding: 12px 10px;
+  border-radius: 14px;
+  background: linear-gradient(160deg, rgba(26, 32, 48, .9), rgba(16, 20, 28, .95));
+  border: 1px dashed rgba(124, 108, 255, .5);
+  text-align: center;
+  animation: veilIn .22s ease-out;
+}
+@keyframes veilIn { from { opacity: 0; transform: scale(.985); } to { opacity: 1; transform: none; } }
+.caption-blind .blind-msg {
+  margin: 0; font-size: 13px; font-weight: 800; line-height: 1.45; color: #d6d1ff;
+}
+.caption-blind .blind-msg::before { content: "🎧 "; }
+.peek-btn {
+  font-size: 11.5px; font-weight: 800; color: #e2ddff;
+  padding: 6px 13px; border-radius: 999px;
+  background: rgba(124, 108, 255, .18);
+  border: 1px solid rgba(124, 108, 255, .55);
+}
+.peek-btn:active { transform: scale(.96); }
 .now-ko {
   font-size: 13px; line-height: 1.55; color: var(--muted);
   margin: 0 0 10px; padding-left: 10px; border-left: 2px solid var(--line);
@@ -302,9 +360,9 @@ button { cursor: pointer; border: none; background: none; color: inherit; }
   min-height: 220px;
 }
 
-.quiz-type { display: flex; gap: 6px; margin-bottom: 10px; }
+.quiz-type { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-bottom: 10px; }
 .qtype {
-  flex: 1; padding: 8px 0; border-radius: 10px; font-size: 12.5px; font-weight: 700;
+  flex: 1; padding: 9px 2px; border-radius: 10px; font-size: 12px; font-weight: 700;
   color: var(--muted); background: var(--bg-soft); border: 1px solid var(--line);
 }
 .qtype.on { color: #d6d1ff; border-color: rgba(124, 108, 255, .55); background: rgba(124, 108, 255, .14); }
@@ -312,6 +370,27 @@ button { cursor: pointer; border: none; background: none; color: inherit; }
 .quiz-hint { font-size: 12.4px; color: var(--muted); line-height: 1.6; margin: 0 0 12px; }
 
 .quiz-area { min-height: 92px; }
+
+/* ---------- 받아쓰기 ---------- */
+.dict-line {
+  display: flex; flex-wrap: wrap; gap: 8px 6px; align-items: center;
+  font-size: 15px; line-height: 2; color: #cfd6e4;
+  margin-bottom: 12px;
+}
+.dict-line .dict-word { white-space: nowrap; }
+.dict-input {
+  height: 36px; padding: 0 9px;
+  border-radius: 9px;
+  border: 1px solid rgba(251, 191, 36, .5);
+  background: rgba(251, 191, 36, .07);
+  color: #fcd34d; font-size: 13.5px; font-weight: 700;
+  text-align: center; min-width: 74px;
+}
+.dict-input::placeholder { color: rgba(252, 211, 77, .45); font-weight: 600; font-size: 12px; letter-spacing: .3px; }
+.dict-input:focus { outline: none; border-color: var(--accent-2); box-shadow: 0 0 0 2px rgba(34, 211, 238, .18); }
+.dict-input.ok { border-color: var(--ok); background: rgba(52, 211, 153, .12); color: #a7f3d0; }
+.dict-input.bad { border-color: var(--bad); background: rgba(248, 113, 113, .12); color: #fecaca; }
+.dict-check { width: 100%; margin: 0 0 10px; padding: 13px; }
 .answer-row {
   min-height: 62px;
   display: flex; flex-wrap: wrap; gap: 6px; align-content: flex-start;
