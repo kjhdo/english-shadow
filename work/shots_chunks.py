@@ -59,8 +59,11 @@ def main():
         # 2번째 구로 옮겨 "2 / 7" 상태를 만든다.
         page.evaluate("() => document.getElementById('chunkNext').click()")
         page.wait_for_timeout(200)
-        page.evaluate("() => window.scrollTo(0, 130)")
-        page.wait_for_timeout(500)
+        page.evaluate("() => window.scrollTo(0, 0)")
+        page.wait_for_timeout(400)
+        page.evaluate("() => window.scrollTo(0, 0)")
+        page.wait_for_timeout(300)
+        print("scrollY", page.evaluate("() => Math.round(window.scrollY)"))
         s1 = os.path.join(SHOTS, "05-끊어듣기-ON-구표시.png")
         page.screenshot(path=s1)
         print("shot:", s1, page.evaluate("() => document.getElementById('chunkCounter').textContent"))
@@ -71,7 +74,10 @@ def main():
         page.click("#collapseBtn")          # 플레이어를 접어 구 표시와 받아쓰기를 한 화면에
         page.wait_for_timeout(400)
         page.evaluate("() => window.scrollTo(0, 130)")
-        page.wait_for_timeout(500)
+        page.wait_for_timeout(400)
+        page.evaluate("() => window.scrollTo(0, 130)")
+        page.wait_for_timeout(300)
+        print("scrollY", page.evaluate("() => Math.round(window.scrollY)"))
         s2 = os.path.join(SHOTS, "06-구단위-받아쓰기.png")
         page.screenshot(path=s2)
         print("shot:", s2, page.evaluate("""() => {
