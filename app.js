@@ -105,10 +105,27 @@ window.addEventListener("unhandledrejection", function (e) {
     speechOn: false,
     peekOn: false,
     peekTimer: null,
-    curtain: true
+    curtain: true,
+    chunkMode: !!store.chunkMode,
+    chunkIdx: 0,
+    chunkTimer: null
   };
 
   const cur = () => (S.video ? S.video.sentences[S.idx] : null);
+
+  /* ---------------- 구(phrase) 단위 ---------------- */
+  // 문장에 chunks 가 없으면(내가 추가한 영상 등) 문장 전체를 한 구로 본다.
+  function chunksOf(s) {
+    if (!s) return [];
+    const arr = Array.isArray(s.chunks) ? s.chunks.filter((c) => c && c.end > c.start) : [];
+    return arr.length ? arr : [{ start: s.start, end: s.end, en: s.en }];
+  }
+  const curChunks = () => chunksOf(cur());
+  function curChunk() {
+    const cs = curChunks();
+    if (!cs.length) return null;
+    return cs[Math.min(Math.max(0, S.chunkIdx), cs.length - 1)];
+  }
 
   /* ---------------- 화면 전환 ---------------- */
   function show(view) {
@@ -302,11 +319,21 @@ window.addEventListener("unhandledrejection", function (e) {
       try { t = S.player.getCurrentTime(); } catch (e) { return; }
       const s = cur();
       if (s) {
-        const within = Math.min(1, Math.max(0, (t - s.start) / Math.max(0.2, s.end - s.start)));
+        const seg = S.chunkMode ? curChunk() : s;
+        const within = Math.min(1, Math.max(0, (t - seg.start) / Math.max(0.2, seg.end - seg.start)));
         $("sentenceProgress").style.width = (within * 100).toFixed(1) + "%";
       }
       if (S.segEnd != null && t >= S.segEnd - 0.04) {
-        if (S.loop) {
+        if (S.chunkMode) {
+          try { S.player.pauseVideo(); } catch (e) {}
+          S.segEnd = null;
+          if (S.loop) {
+            playChunk(S.chunkIdx);
+          } else if (S.chunkIdx < curChunks().length - 1) {
+            clearTimeout(S.chunkTimer);
+            S.chunkTimer = setTimeout(() => playChunk(S.chunkIdx + 1), CHUNK_GAP_MS);
+          }
+        } else if (S.loop) {
           try { S.player.seekTo(S.segStart + 0.01, true); S.player.playVideo(); } catch (e) {}
         } else {
           try { S.player.pauseVideo(); } catch (e) {}
@@ -349,9 +376,13 @@ window.addEventListener("unhandledrejection", function (e) {
   function renderSentence(seekOnly) {
     const v = S.video, s = cur();
     if (!v) return;
+    clearTimeout(S.chunkTimer);
+    S.chunkIdx = 0;
 
     if (!s) {
       $("nowEn").textContent = "이 영상에는 문장이 없어요. 자막 파일을 함께 올리면 문장 학습을 할 수 있습니다.";
+      $("chunkNow").classList.add("hidden");
+      $("nowEn").classList.remove("hidden");
       $("nowKo").classList.add("hidden");
       $("nowIndex").textContent = "—";
       $("bookmarkBtn").textContent = "☆";
@@ -380,6 +411,8 @@ window.addEventListener("unhandledrejection", function (e) {
     store.last[v.id] = S.idx;
     saveStore();
 
+    renderChunkBar();
+
     if (seekOnly && S.playerReady) {
       S.segStart = s.start;
       S.segEnd = s.end;
@@ -405,6 +438,10 @@ window.addEventListener("unhandledrejection", function (e) {
   function playSentence() {
     const s = cur();
     if (!s || !S.playerReady) return;
+    if (S.chunkMode) {
+      playChunk(S.chunkIdx);
+      return;
+    }
     S.segStart = s.start;
     S.segEnd = s.end;
     try {
@@ -418,6 +455,82 @@ window.addEventListener("unhandledrejection", function (e) {
         setTimeout(() => $("autoplayNote").classList.add("hidden"), 6000);
       }
     }, 900);
+  }
+
+  /* ---------------- 끊어 듣기 ---------------- */
+  const CHUNK_GAP_MS = 400;      // 구 사이 0.4초 멈춤
+
+  function playChunk(i) {
+    const cs = curChunks();
+    if (!cs.length || !S.playerReady) return;
+    S.chunkIdx = Math.min(Math.max(0, i), cs.length - 1);
+    const c = cs[S.chunkIdx];
+    S.segStart = c.start;
+    S.segEnd = c.end;
+    renderChunkBar();
+    refreshDictation();
+    try {
+      S.player.seekTo(c.start, true);
+      S.player.playVideo();
+      S.player.setPlaybackRate(S.rate);
+    } catch (e) {}
+    setTimeout(() => {
+      if (!S.playing) {
+        $("autoplayNote").classList.remove("hidden");
+        setTimeout(() => $("autoplayNote").classList.add("hidden"), 6000);
+      }
+    }, 900);
+  }
+
+  // 현재 구 텍스트만 크게 보여 준다(전체 문장은 숨김).
+  function renderChunkBar() {
+    const cs = curChunks();
+    const on = !!(S.chunkMode && cs.length);
+    $("chunkNow").classList.toggle("hidden", !on);
+    $("nowEn").classList.toggle("hidden", on);
+    if (!on) return;
+    S.chunkIdx = Math.min(Math.max(0, S.chunkIdx), cs.length - 1);
+    $("chunkCounter").textContent = (S.chunkIdx + 1) + " / " + cs.length;
+    $("chunkText").textContent = cs[S.chunkIdx].en;
+    $("chunkText").classList.toggle("blurred", !S.showEn);
+    $("chunkPrev").disabled = S.chunkIdx === 0;
+    $("chunkNext").disabled = S.chunkIdx >= cs.length - 1;
+    $("chunkNow").classList.toggle("last", S.chunkIdx >= cs.length - 1);
+  }
+
+  function setChunkMode(on) {
+    S.chunkMode = !!on;
+    store.chunkMode = S.chunkMode;
+    saveStore();
+    $("chunkBtn").classList.toggle("on", S.chunkMode);
+    $("chunkBtn").setAttribute("aria-pressed", String(S.chunkMode));
+    $("chunkBtn").textContent = "🔪 끊어 듣기 " + (S.chunkMode ? "ON" : "OFF");
+    clearTimeout(S.chunkTimer);
+    S.chunkIdx = 0;
+    S.segEnd = null;
+    if (S.playerReady) { try { S.player.pauseVideo(); } catch (e) {} }
+    renderChunkBar();
+    if (S.tab === "listen") { S.quiz = null; buildQuiz(); }
+  }
+
+  // 받아쓰기만 현재 구를 따라가도록 다시 만든다.
+  function refreshDictation() {
+    if (S.tab !== "listen" || S.qtype !== "dictation") return;
+    if (S.quiz && S.quiz.sig === dictSig()) return;
+    S.quiz = null;
+    buildQuiz();
+  }
+
+  function stepChunk(delta) {
+    const cs = curChunks();
+    if (!cs.length) return;
+    const next = Math.min(Math.max(0, S.chunkIdx + delta), cs.length - 1);
+    if (next === S.chunkIdx) return;
+    S.chunkIdx = next;
+    clearTimeout(S.chunkTimer);
+    S.segEnd = null;
+    renderChunkBar();
+    refreshDictation();
   }
 
   /* ---------------- 자막 블라인드 · 자막 가림막(커튼) ---------------- */
@@ -436,7 +549,8 @@ window.addEventListener("unhandledrejection", function (e) {
       $("captionBlind").classList.add("hidden");
       return;
     }
-    const blind = S.tab === "listen" && !solvedNow() && !S.peekOn;
+    // 끊어 듣기 ON 에서는 지금 구를 화면에 보여 주므로 블라인드를 쓰지 않는다.
+    const blind = S.tab === "listen" && !S.chunkMode && !solvedNow() && !S.peekOn;
     $("nowCard").classList.toggle("blind", blind);
     $("captionBlind").classList.toggle("hidden", !blind);
     $("peekBtn").textContent = S.peekOn ? "다시 가리기" : "잠깐 보기";
@@ -501,14 +615,17 @@ window.addEventListener("unhandledrejection", function (e) {
     const notes = {
       scramble: "문장을 먼저 듣고, 단어를 순서대로 눌러 문장을 완성해 보세요. 정답에 없는 함정 단어가 섞여 있습니다.",
       blank: "들은 문장에서 빠진 단어를 아래 단어 중에서 골라 넣어 보세요.",
-      dictation: "들은 대로 빈칸을 직접 입력하세요. 대소문자·문장부호는 채점에서 무시합니다."
+      dictation: "들은 대로 빈칸을 직접 입력하세요. 대소문자·문장부호는 채점에서 무시합니다.",
+      dictationChunk: "지금 재생 중인 구 하나만 듣고 빈칸을 채워 보세요. 대소문자·문장부호는 채점에서 무시합니다."
     };
     fb.classList.add("hidden");
     area.innerHTML = "";
     $("checkDictBtn").classList.toggle("hidden", S.qtype !== "dictation");
     if (!s) return;
 
-    $("quizHint").textContent = notes[S.qtype] || notes.scramble;
+    $("quizHint").textContent = (S.qtype === "dictation" && S.chunkMode)
+      ? notes.dictationChunk
+      : (notes[S.qtype] || notes.scramble);
 
     if (S.qtype === "scramble") buildScramble(s);
     else if (S.qtype === "dictation") buildDictation(s);
@@ -654,10 +771,11 @@ window.addEventListener("unhandledrejection", function (e) {
   const dictCache = {};
   const DICT_EASY = STOP.concat(["gonna", "wanna", "gotta", "kinda", "uh", "um", "oh", "yeah", "okay", "ok", "hey", "hi", "well", "sir", "ma'am"]);
 
-  function dictSpanLen(words, i) {
+  function dictSpanLen(words, i, maxLen) {
+    const cap = maxLen || 3;
     const n = words.length;
     let len = 1;
-    while (len < 3 && i + len < n) {
+    while (len < cap && i + len < n) {
       if (/[,.!?;:]"?$/.test(words[i + len - 1])) break;
       const nx = normWord(words[i + len]);
       if (!nx || nx.length > 12) break;
@@ -669,14 +787,14 @@ window.addEventListener("unhandledrejection", function (e) {
   }
 
   // 연음·약음이 몰리는 핵심 어구 1~2곳을 고릅니다. (같은 문장에서는 항상 같은 빈칸)
-  function dictSpansFor(s) {
-    const words = tokenize(s.en);
+  function dictSpansForText(text, maxLen) {
+    const words = tokenize(text);
     const n = words.length;
     const cands = [];
     words.forEach((w, i) => {
       const nw = normWord(w);
       if (!nw || nw.length < 3 || DICT_EASY.indexOf(nw) >= 0) return;
-      const len = dictSpanLen(words, i);
+      const len = dictSpanLen(words, i, maxLen);
       let score = Math.min(8, nw.length);
       if (len > 1) score += 3 + (len - 1);            // 뒤 단어와 붙어 들리는 어구를 우선
       if (/'|s$|ed$|ing$|t$/.test(nw)) score += 1;   // 놓치기 쉬운 어미
@@ -700,6 +818,14 @@ window.addEventListener("unhandledrejection", function (e) {
     }
     return picked.sort((a, b) => a.start - b.start).map((c) => ({ start: c.start, len: c.len }));
   }
+  const dictSpansFor = (s) => dictSpansForText(s.en, 3);
+
+  // 지금 문장·구에 맞는 받아쓰기 quiz 의 서명
+  function dictSig() {
+    if (!S.video) return "";
+    return "dc:" + S.video.videoId + ":" + S.idx +
+      ((S.chunkMode && curChunk()) ? ":" + S.chunkIdx : "");
+  }
 
   function normPhrase(str) {
     return String(str || "")
@@ -712,11 +838,16 @@ window.addEventListener("unhandledrejection", function (e) {
   }
 
   function buildDictation(s) {
-    const words = tokenize(s.en);
-    const ck = S.video.videoId + ":" + S.idx;
-    if (!dictCache[ck]) dictCache[ck] = dictSpansFor(s);
+    // 끊어 듣기 ON 이면 문장 전체가 아니라 지금 그 구를 받아쓴다(빈칸 1~2단어).
+    const perChunk = !!(S.chunkMode && curChunk());
+    const src = perChunk ? curChunk() : s;
+    const words = tokenize(src.en);
+    const ck = S.video.videoId + ":" + S.idx + (perChunk ? ":" + S.chunkIdx : "");
+    // 받아쓰기 빈칸: 구 단위면 구 안에서 최대 2단어(구가 2단어면 1단어만 가려 맥락을 남긴다).
+    const cap = perChunk ? Math.min(2, Math.max(1, words.length - 1)) : 3;
+    if (!dictCache[ck]) dictCache[ck] = dictSpansForText(src.en, cap);
     const spans = dictCache[ck];
-    S.quiz = { sig: "dc:" + S.idx, words: words, spans: spans, done: false };
+    S.quiz = { sig: dictSig(), words: words, spans: spans, done: false };
 
     const line = document.createElement("div");
     line.className = "dict-line";
@@ -775,7 +906,7 @@ window.addEventListener("unhandledrejection", function (e) {
       S.quiz.done = true;
       markDone();
       revealSolved();
-      feedback(true, "받아쓰기 정답입니다!", "완성: " + cur().en);
+      feedback(true, "받아쓰기 정답입니다!", "완성: " + (S.chunkMode && curChunk() ? curChunk().en : cur().en));
       return;
     }
 
@@ -1366,6 +1497,7 @@ window.addEventListener("unhandledrejection", function (e) {
       $("enToggle").classList.toggle("on", S.showEn);
       $("enToggle").setAttribute("aria-pressed", String(S.showEn));
       $("nowEn").classList.toggle("blurred", !S.showEn);
+      $("chunkText").classList.toggle("blurred", !S.showEn);
     });
     $("koToggle").addEventListener("click", () => {
       S.showKo = !S.showKo;
@@ -1399,6 +1531,10 @@ window.addEventListener("unhandledrejection", function (e) {
     });
 
     $("replayBtn").addEventListener("click", playSentence);
+    $("chunkBtn").addEventListener("click", () => setChunkMode(!S.chunkMode));
+    $("chunkReplay").addEventListener("click", () => playChunk(S.chunkIdx));
+    $("chunkPrev").addEventListener("click", () => stepChunk(-1));
+    $("chunkNext").addEventListener("click", () => stepChunk(1));
     $("resetQuizBtn").addEventListener("click", () => { S.quiz = null; buildQuiz(); });
     $("hintBtn").addEventListener("click", () => {
       if (!S.quiz) return;
@@ -1519,6 +1655,10 @@ window.addEventListener("unhandledrejection", function (e) {
     renderHome();
     bind();
     window.__shadow = S;
+    // 저장된 끊어 듣기 상태를 그대로 이어 간다.
+    $("chunkBtn").classList.toggle("on", S.chunkMode);
+    $("chunkBtn").setAttribute("aria-pressed", String(S.chunkMode));
+    $("chunkBtn").textContent = "🔪 끊어 듣기 " + (S.chunkMode ? "ON" : "OFF");
     requestAnimationFrame(() => {
       // 연습 화면에서 접근성: 처음엔 홈
     });

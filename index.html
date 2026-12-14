@@ -12,7 +12,7 @@
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
 <link rel="icon" href="icons/icon-192.png">
-<link rel="stylesheet" href="styles.css?v=9">
+<link rel="stylesheet" href="styles.css?v=10">
 </head>
 <body>
 
@@ -78,6 +78,7 @@
       <span id="pMeta">영화 · 초급</span>
       <span id="pAccent" class="p-accent"></span>
     </div>
+    <button id="chunkBtn" class="curtain-btn chunk-btn" aria-pressed="false" aria-label="구 단위로 끊어 듣기 켜기/끄기">🔪 끊어 듣기 OFF</button>
     <button id="curtainBtn" class="curtain-btn on" aria-pressed="true" aria-label="영상 자막 가림막 켜기/끄기">가림 ON</button>
     <button id="bookmarkBtn" class="ghost-btn small" aria-label="이 문장 북마크">☆</button>
   </header>
@@ -89,6 +90,19 @@
       <div class="now-tools">
         <button id="enToggle" class="pill on" aria-pressed="true">영어</button>
         <button id="koToggle" class="pill" aria-pressed="false">해석</button>
+      </div>
+    </div>
+
+    <div id="chunkNow" class="chunk-now hidden">
+      <div class="chunk-head">
+        <span class="chunk-badge">구 <b id="chunkCounter">1 / 1</b></span>
+        <span class="chunk-hint">한 번에 한 구씩</span>
+      </div>
+      <p id="chunkText" class="chunk-text">—</p>
+      <div class="chunk-tools">
+        <button id="chunkPrev" class="ct-btn" aria-label="이전 구로">◀</button>
+        <button id="chunkReplay" class="ct-btn" aria-label="이 구 반복 재생">↻</button>
+        <button id="chunkNext" class="ct-btn" aria-label="다음 구로">▶</button>
       </div>
     </div>
 
@@ -232,7 +246,7 @@
   </div>
 </div>
 
-<script src="data.js?v=9"></script>
-<script src="app.js?v=9"></script>
+<script src="data.js?v=10"></script>
+<script src="app.js?v=10"></script>
 </body>
 </html>
