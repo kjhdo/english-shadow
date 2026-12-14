@@ -180,7 +180,7 @@ button { cursor: pointer; border: none; background: none; color: inherit; }
   z-index: 5;
   pointer-events: none;
   display: flex; align-items: flex-end; justify-content: center;
-  background: linear-gradient(180deg, rgba(11, 14, 20, .58) 0%, rgba(11, 14, 20, .97) 26%, #0b0e14 100%);
+  background: linear-gradient(180deg, rgba(11, 14, 20, .9) 0%, rgba(11, 14, 20, .99) 22%, #0b0e14 100%);
   border-top: 1px solid rgba(124, 108, 255, .3);
   box-shadow: 0 -8px 18px rgba(0, 0, 0, .45);
 }
