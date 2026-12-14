@@ -440,6 +440,11 @@ window.addEventListener("unhandledrejection", function (e) {
     $("nowCard").classList.toggle("blind", blind);
     $("captionBlind").classList.toggle("hidden", !blind);
     $("peekBtn").textContent = S.peekOn ? "다시 가리기" : "잠깐 보기";
+    // 가려진 동안에는 표현 노트도 접어 둔다(힌트가 새지 않도록).
+    if (blind && $("tipToggle").dataset.open === "1") {
+      $("tipToggle").dataset.open = "0";
+      $("tipBody").classList.add("hidden");
+    }
   }
 
   function peekCaptions() {
