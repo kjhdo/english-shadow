@@ -1,373 +1,476 @@
-/* 실전 리스닝·쉐도잉 연습 데이터
-   각 문장의 start/end는 해당 영상의 영어 자막 큐에서 초 단위로 확인한 값입니다. */
+/* 실전 리스닝·쉐도잉 연습 데이터 (영화·드라마 대화 클립)
+   각 문장의 start/end는 해당 영상의 영어 자막 큐에서 초 단위로 확인한 값입니다.
+   accent: US(미국식) / UK(영국식) — 홈 필터와 발음 체크 언어(en-US / en-GB)에 쓰입니다. */
 window.VIDEOS = [
   {
-    id: "confidence",
-    videoId: "l_NYrWqUR40",
-    title: "3 tips to boost your confidence",
-    channel: "TED-Ed",
-    level: "초급",
-    topic: "자신감 · 동기부여",
-    accent: "미국식",
-    duration: 257,
-    desc: "또박또박한 나레이션과 짧은 문장. 처음 시작하기 좋은 영상.",
-    sentences: [
+    "id": "modernfamily",
+    "videoId": "7Csfr8JoKMA",
+    "title": "모던 패밀리: 필의 옛 여자친구",
+    "channel": "Peacock · Modern Family",
+    "level": "중상급",
+    "topic": "가족 · 부부 티키타카",
+    "accent": "US",
+    "duration": 290,
+    "desc": "식탁에서 주고받는 빠른 말투. 겹치는 대사 속에서 핵심만 골라 듣는 연습에 좋습니다.",
+    "sentences": [
       {
-        start: 6.39, end: 16.42,
-        en: "When faced with a big challenge where potential failure seems to lurk at every corner, maybe you've heard this advice before: \"Be more confident.\"",
-        ko: "큰 도전을 앞두고 사방에 실패의 가능성이 도사리고 있을 때, 아마 이런 조언을 들어봤을 겁니다. \"자신감을 가져.\"",
-        tip: "lurk는 '도사리다'. at every corner(사방에)와 함께 쓰면 실패가 어디에나 숨어 있다는 뉘앙스가 납니다."
+        "start": 1.65,
+        "end": 7.44,
+        "en": "I'm in. Okay, well, Alex has a cello lesson at 11 and junior congress at noon.",
+        "ko": "좋아, 나도 갈게. 음, 알렉스는 11시에 첼로 레슨이고 정오에 주니어 의회가 있어.",
+        "tip": "I'm in = '나도 낄게'. junior congress는 학교 모의의회 같은 행사입니다. at 11 / at noon처럼 시각 앞에 at을 씁니다."
       },
       {
-        start: 16.42, end: 22.26,
-        en: "And most likely, this is what you think when you hear it: \"If only it were that simple.\"",
-        ko: "그리고 그 말을 들을 때 십중팔구 이런 생각이 들죠. \"그렇게 간단하면 얼마나 좋을까.\"",
-        tip: "If only + 가정법 과거 = '~하면 얼마나 좋을까'. most likely(십중팔구)는 회화에서 자주 씁니다."
+        "start": 16.2,
+        "end": 19.16,
+        "en": "Oh, actually, that's no good. I'm meeting my friend Denise for a drink.",
+        "ko": "아, 그건 안 되겠다. 나 친구 데니스를 만나서 한잔하기로 했거든.",
+        "tip": "that's no good = '그건 안 돼'. be meeting + 사람 = '~을 만날 예정'. for a drink는 '술 한잔하러'."
       },
       {
-        start: 24.32, end: 40.87,
-        en: "Take the belief that you are valuable, worthwhile, and capable, also known as self-esteem, add in the optimism that comes when you are certain of your abilities, and then empowered by these, act courageously to face a challenge head-on.",
-        ko: "자신이 가치 있고, 의미 있고, 할 수 있다는 믿음, 즉 자존감을 떠올리고, 자신의 능력을 확신할 때 생기는 낙관을 거기에 더한 뒤, 그 힘을 얻어 용기 있게 도전에 정면으로 맞서는 것.",
-        tip: "worthwhile(가치 있는), head-on(정면으로)이 핵심. Take A, add in B, and then act ~ 로 이어지는 명령문 병렬 구조입니다."
+        "start": 19.2,
+        "end": 20.56,
+        "en": "Denise? Do I know Denise?",
+        "ko": "데니스? 데니스가 누군지 내가 알아?",
+        "tip": "Do I know ~? 상대가 당연히 알 거라고 여기는 사람을 확인할 때 툭 던지는 말투입니다."
       },
       {
-        start: 40.87, end: 42.86,
-        en: "This is confidence.",
-        ko: "이것이 자신감입니다.",
-        tip: "정의를 마무리하는 짧은 문장. 강연에서 핵심을 다시 한 번 못 박을 때 씁니다."
+        "start": 20.6,
+        "end": 21.88,
+        "en": "Yeah. You know my old girlfriend.",
+        "ko": "응. 내 옛 여자친구 알잖아.",
+        "tip": "old girlfriend = '옛 여자친구'. 문장 끝 you know는 '알잖아'를 가볍게 붙이는 구어입니다."
       },
       {
-        start: 42.86, end: 46.68,
-        en: "It turns thoughts into action.",
-        ko: "자신감은 생각을 행동으로 바꿉니다.",
-        tip: "turn A into B = A를 B로 바꾸다. thoughts into action의 리듬을 그대로 따라 해 보세요."
+        "start": 36.36,
+        "end": 40.04,
+        "en": "So, uh, I guess she travels around selling makeup for a cosmetics company.",
+        "ko": "그러니까, 음, 화장품 회사 다니면서 돌아다니며 화장품을 판대.",
+        "tip": "travel around + 동명사 = '돌아다니며 ~하다'. I guess는 확신이 약한 '아마 ~인 것 같아'."
       },
       {
-        start: 46.68, end: 49.48,
-        en: "So where does confidence even come from?",
-        ko: "그러면 자신감은 대체 어디에서 오는 걸까요?",
-        tip: "even은 '대체'라는 뜻으로 의문문을 강조합니다."
+        "start": 40.2,
+        "end": 41.28,
+        "en": "She's in town for a week.",
+        "ko": "일주일 동안 이 도시에 머물러.",
+        "tip": "be in town = '이 동네에 와 있다'. 출장·방문 맥락에서 아주 자주 나옵니다."
       },
       {
-        start: 49.48, end: 52.63,
-        en: "There are several factors that impact confidence.",
-        ko: "자신감에 영향을 주는 요인은 여러 가지입니다.",
-        tip: "impact는 동사로 '영향을 주다'. There are ~ that ... 구문으로 목록을 예고합니다."
+        "start": 41.32,
+        "end": 43.24,
+        "en": "You mean she's like a door to door salesman?",
+        "ko": "그러니까 문 앞으로 물건 팔러 다니는 세일즈맨 같은 거야?",
+        "tip": "You mean ~? = '그러니까 ~라는 거야?'. door to door는 '집집마다 방문하는'."
       },
       {
-        start: 52.63, end: 60.47,
-        en: "One: what you're born with, such as your genes, which will impact things like the balance of neurochemicals in your brain.",
-        ko: "첫째, 유전자처럼 타고나는 것. 뇌 속 신경화학물질의 균형 같은 것에 영향을 줍니다.",
-        tip: "what you're born with = '타고나는 것'. which는 앞의 your genes를 받습니다."
+        "start": 43.68,
+        "end": 47.44,
+        "en": "If you were doing it, they'd call it a dork-to-dork salesman.",
+        "ko": "네가 그 일을 한다면, 사람들은 '찐따 대 찐따 세일즈맨'이라고 부르겠지.",
+        "tip": "가정법 과거(If you were ~, they'd call ~). door to door를 dork(찐따)로 비튼 말장난입니다."
       },
       {
-        start: 60.47, end: 63.04,
-        en: "Two: how you're treated.",
-        ko: "둘째, 주변에서 당신을 어떻게 대하는지.",
-        tip: "how you're treated = '어떻게 대접받는지'. 전치사 없이 how만 씁니다."
+        "start": 54.8,
+        "end": 58.44,
+        "en": "Wow. All right, well, we can see the movie tomorrow. Come on. It's time for your lesson.",
+        "ko": "와. 좋아, 그럼 영화는 내일 보자. 자, 레슨할 시간이야.",
+        "tip": "All right, well은 화제를 정리하는 신호. It's time for + 명사 = '~할 시간이다'."
       },
       {
-        start: 63.04, end: 66.35,
-        en: "This includes the social pressures of your environment.",
-        ko: "여기에는 주변 환경의 사회적 압박도 포함됩니다.",
-        tip: "social pressure(사회적 압박)는 사회·직장 주제에서 자주 나오는 표현입니다."
+        "start": 69.72,
+        "end": 71.48,
+        "en": "Denise isn't married.",
+        "ko": "데니스는 결혼 안 했어.",
+        "tip": "be married = '결혼한 상태다'. 부정은 isn't married로 자연스럽게 붙습니다."
       },
       {
-        start: 66.35, end: 76.65,
-        en: "And three: the part you have control over, the choices you make, the risks you take, and how you think about and respond to challenges and setbacks.",
-        ko: "셋째, 내가 통제할 수 있는 부분. 내가 내리는 선택, 감수하는 위험, 그리고 도전과 좌절을 생각하고 대응하는 방식입니다.",
-        tip: "have control over(~을 통제하다), setback(좌절). the choices you make / the risks you take처럼 동사를 골라 쓰면 자연스럽습니다."
+        "start": 71.52,
+        "end": 73.93,
+        "en": "Recently divorced. What's the big deal?",
+        "ko": "최근에 이혼했지. 그게 뭐 대단하다고?",
+        "tip": "What's the big deal? = '그게 뭐가 문제야?'. recently는 현재완료와 잘 어울립니다(has recently divorced)."
       },
       {
-        start: 76.65, end: 86.04,
-        en: "It isn't possible to completely untangle these three factors, but the personal choices we make certainly play a major role in confidence development.",
-        ko: "이 세 요인을 완전히 분리해 내는 건 불가능하지만, 우리가 하는 개인적 선택은 자신감을 키우는 데 분명 큰 역할을 합니다.",
-        tip: "untangle(얽힌 것을 풀어내다), play a major role in(~에 큰 역할을 하다)."
+        "start": 73.97,
+        "end": 76.09,
+        "en": "Come on, Phil, you can't be that naive.",
+        "ko": "아이 참, 필, 설마 그렇게 순진한 건 아니지.",
+        "tip": "can't be that + 형용사 = '설마 그렇게 ~할 리가'. naive는 '순진한, 세상 물정 모르는'."
+      },
+      {
+        "start": 76.73,
+        "end": 80.3,
+        "en": "Seriously, women in their 30s on the internet are like... they're like ninjas.",
+        "ko": "진심으로, 인터넷에 있는 30대 여자들은 말이야... 닌자 같아.",
+        "tip": "women in their 30s = '30대 여성'. be like는 회화에서 '마치 ~같다'로 자주 씁니다."
+      },
+      {
+        "start": 80.33,
+        "end": 83.57,
+        "en": "They get in their little black outfits and try and sneak their way into your marriage.",
+        "ko": "작은 검은 옷을 차려입고는 네 결혼 생활에 몰래 파고들려고 한다니까.",
+        "tip": "try and + 동사 = try to. sneak one's way into = '~에 몰래 들어가다'."
+      },
+      {
+        "start": 105.65,
+        "end": 109.53,
+        "en": "Okay. Just to prove how wrong you are, I'm gonna invite her over here for drinks.",
+        "ko": "좋아. 네가 얼마나 틀렸는지 보여주려고, 걔를 우리 집에 술 마시러 초대할 거야.",
+        "tip": "just to prove = '~을 증명하려고'. invite A over = 'A를 집으로 초대하다'."
       }
     ]
   },
   {
-    id: "ai-learn",
-    videoId: "0yCJMt9Mx9c",
-    title: "How does artificial intelligence learn?",
-    channel: "TED-Ed",
-    level: "중급",
-    topic: "테크 · 인공지능",
-    accent: "미국식",
-    duration: 297,
-    desc: "알고리즘·데이터 같은 테크 어휘를 귀로 익히기 좋은 영상.",
-    sentences: [
+    "id": "office",
+    "videoId": "C5JPw3qKCP8",
+    "title": "오피스: 드와이트의 진정서",
+    "channel": "The Office",
+    "level": "중급",
+    "topic": "직장 · 코미디",
+    "accent": "US",
+    "duration": 241,
+    "desc": "사무실에서 쓰는 구어와 유머. 마이클이 읽어 주는 진정서에 짐의 장난이 담겨 있습니다.",
+    "sentences": [
       {
-        start: 9.83, end: 20.04,
-        en: "Today, artificial intelligence helps doctors diagnose patients, pilots fly commercial aircraft, and city planners predict traffic.",
-        ko: "오늘날 인공지능은 의사가 환자를 진단하고, 조종사가 상용 항공기를 조종하고, 도시 계획가가 교통을 예측하도록 돕습니다.",
-        tip: "helps A diagnose B 구조. diagnose / fly / predict 세 동사를 병렬로 이어 리듬을 만듭니다."
+        "start": 0.27,
+        "end": 3.64,
+        "en": "Okay, so, Dwight, in your own words, \"Someone replaced all my pens and pencils with crayons.\"",
+        "ko": "자, 드와이트, 네 말로 직접 해 봐. '누군가 내 펜하고 연필을 전부 크레파스로 바꿔 놨어요.'",
+        "tip": "in your own words = '네 말로 직접'. pen과 pencil을 구분해 쓰는 연습을 해 보세요."
       },
       {
-        start: 20.04, end: 27.04,
-        en: "But no matter what these AIs are doing, the computer scientists who designed them likely don't know exactly how they're doing it.",
-        ko: "하지만 이런 AI가 무엇을 하든, 그것을 설계한 컴퓨터 과학자들조차 정확히 어떻게 하는지는 모르는 경우가 많습니다.",
-        tip: "no matter what(~이 무엇이든), likely(아마 ~일 것이다)."
+        "start": 3.67,
+        "end": 5.74,
+        "en": "I suspect Jim Halpert.",
+        "ko": "짐 핼퍼트가 의심스럽습니다.",
+        "tip": "suspect = '의심하다, 용의자로 보다'. 형사물에서 자주 듣는 단어입니다."
       },
       {
-        start: 27.04, end: 36.87,
-        en: "This is because artificial intelligence is often self-taught, working off a simple set of instructions to create a unique array of rules and strategies.",
-        ko: "인공지능은 흔히 스스로 학습하는데, 단순한 지침 몇 개에서 출발해 저마다 독특한 규칙과 전략을 만들어 내기 때문입니다.",
-        tip: "self-taught(스스로 익힌), work off(~을 바탕으로 하다), a unique array of(독특한 배열의)."
+        "start": 5.77,
+        "end": 8.61,
+        "en": "\"Everyone has called me Dwayne all day.",
+        "ko": "'모두가 하루 종일 나를 드웨인이라고 불렀어요.",
+        "tip": "all day = '하루 종일'. Dwight를 Dwayne으로 부르는 장난이 포인트입니다."
       },
       {
-        start: 36.87, end: 39.50,
-        en: "So how exactly does a machine learn?",
-        ko: "그렇다면 기계는 정확히 어떻게 학습할까요?",
-        tip: "exactly를 넣어 '정확히'를 강조. how does ~ learn? 패턴으로 기억해 두세요."
+        "start": 8.64,
+        "end": 11.35,
+        "en": "I think Jim Halpert paid them to.\"",
+        "ko": "짐 핼퍼트가 돈을 줘서 그렇게 하게 한 것 같습니다.'",
+        "tip": "pay someone to do = '~에게 돈을 주고 ~하게 하다'. 문장 끝 to.는 앞의 paid them to를 받습니다."
       },
       {
-        start: 39.50, end: 42.50,
-        en: "There are many different ways to build self-teaching programs.",
-        ko: "스스로 학습하는 프로그램을 만드는 방법은 여러 가지입니다.",
-        tip: "There are many ways to + 동사원형 구문."
+        "start": 11.38,
+        "end": 15.65,
+        "en": "Yes. Five bucks each. And it was totally worth it.",
+        "ko": "맞아요. 한 명당 5달러씩. 그리고 그건 완전히 그럴 만한 값어치가 있었죠.",
+        "tip": "bucks는 dollar의 구어. worth it = '그만한 가치가 있다'."
       },
       {
-        start: 42.50, end: 51.41,
-        en: "But they all rely on the three basic types of machine learning: unsupervised learning, supervised learning, and reinforcement learning.",
-        ko: "하지만 모두 세 가지 기본 머신러닝 유형에 기댑니다. 비지도 학습, 지도 학습, 강화 학습입니다.",
-        tip: "rely on(~에 의존하다). unsupervised / supervised / reinforcement learning은 AI 기사에 매일 나오는 용어입니다."
+        "start": 15.68,
+        "end": 24.69,
+        "en": "This morning, I found a bloody glove in my desk drawer, and Jim Halpert tried to convince me I committed murder. I think he may be the real murderer.",
+        "ko": "오늘 아침 서랍에서 피 묻은 장갑을 발견했는데, 짐 핼퍼트가 나보고 살인을 저질렀다고 믿게 하려 했어요. 진짜 범인은 자기인 것 같습니다.",
+        "tip": "convince A (that) ~ = 'A에게 ~라고 믿게 하다'. bloody glove는 O.J. 심슨 재판으로 유명한 표현입니다."
       },
       {
-        start: 51.41, end: 60.83,
-        en: "To see these in action, let's imagine researchers are trying to pull information from a set of medical data containing thousands of patient profiles.",
-        ko: "이것이 실제로 어떻게 작동하는지 보기 위해, 연구자들이 수천 명의 환자 정보가 담긴 의료 데이터에서 정보를 뽑아내려 한다고 상상해 봅시다.",
-        tip: "in action(실제로 작동하는 모습), pull information from(~에서 정보를 뽑다), profile(개인 정보)."
+        "start": 24.72,
+        "end": 32.2,
+        "en": "\"Jim Halpert said there was an abandoned infant in the women's room. When I went to save the child, I saw Meredith on the can.\"",
+        "ko": "'짐 핼퍼트가 여자 화장실에 버려진 아기가 있다고 했어요. 아이를 구하러 갔더니 메러디스가 변기에 앉아 있더군요.'",
+        "tip": "abandoned infant = '버려진 아기'. on the can = '변기에 앉아'(속어)."
       },
       {
-        start: 61.37, end: 64.50,
-        en: "First up, unsupervised learning.",
-        ko: "먼저 비지도 학습입니다.",
-        tip: "First up = '먼저'. 발표·강의에서 순서를 잡을 때 쓰는 구어 표현입니다."
+        "start": 34.13,
+        "end": 39.54,
+        "en": "\"This morning, I knocked myself in the head with the phone.\"",
+        "ko": "'오늘 아침에 전화기로 내 머리를 쳤어요.'",
+        "tip": "knock oneself in the head = '자기 머리를 때리다'. 당한 일을 자기 시점으로 말하는 방식입니다."
       },
       {
-        start: 64.50, end: 71.45,
-        en: "This approach would be ideal for analyzing all the profiles to find general similarities and useful patterns.",
-        ko: "이 방식은 모든 정보를 분석해 일반적인 유사점과 유용한 패턴을 찾는 데 이상적입니다.",
-        tip: "would be ideal for(~에 이상적일 것이다), similarity(유사점)."
+        "start": 39.57,
+        "end": 49.12,
+        "en": "That actually took a while. I had to put more and more nickels into his handset until he got used to the weight, and then I just took them all out.",
+        "ko": "그건 사실 시간이 좀 걸렸어. 수화기에 동전을 점점 더 넣어 무게에 익숙해지게 만든 다음, 그걸 몽땅 빼 버렸거든.",
+        "tip": "take a while = '시간이 걸리다'. get used to + 명사 = '~에 익숙해지다'."
       },
       {
-        start: 71.45, end: 78.91,
-        en: "Maybe certain patients have similar disease presentations, or perhaps a treatment produces specific sets of side effects.",
-        ko: "특정 환자들이 비슷한 질병 양상을 보이거나, 어떤 치료가 특정한 부작용을 낳을 수도 있습니다.",
-        tip: "presentation은 의학 문맥에서 '증상 양상'. side effect(부작용)."
+        "start": 49.15,
+        "end": 55.32,
+        "en": "\"Every time I typed my name, it said 'diapers.'\"",
+        "ko": "'내 이름을 칠 때마다 '기저귀'라고 나왔어요.'",
+        "tip": "every time + 주어 + 동사 = '~할 때마다'. 매크로로 글자를 바꿔 놓은 장난입니다."
       },
       {
-        start: 78.91, end: 88.70,
-        en: "This broad pattern-seeking approach can be used to identify similarities between patient profiles and find emerging patterns, all without human guidance.",
-        ko: "이런 폭넓은 패턴 탐색 방식은 사람의 개입 없이도 환자 정보 간의 유사성을 찾아내고 새로 나타나는 패턴을 발견하는 데 쓰일 수 있습니다.",
-        tip: "pattern-seeking(패턴을 찾는), emerging(새로 나타나는), without human guidance(사람의 안내 없이)."
+        "start": 55.35,
+        "end": 57.53,
+        "en": "Just a simple macro.",
+        "ko": "그냥 간단한 매크로였어.",
+        "tip": "just a simple ~ = '그냥 간단한 ~일 뿐'. 잘난 척을 살짝 눅여 말할 때 씁니다."
       },
       {
-        start: 88.70, end: 91.91,
-        en: "But let's imagine doctors are looking for something more specific.",
-        ko: "그런데 의사들이 좀 더 구체적인 무언가를 찾고 있다고 해 봅시다.",
-        tip: "look for(~을 찾다). something more specific처럼 형용사는 뒤에 붙습니다."
+        "start": 57.56,
+        "end": 62.2,
+        "en": "You know, these actually don't sound that funny one after another.",
+        "ko": "근데 말이야, 이거 하나씩 이어서 들으니까 그렇게 웃기진 않네.",
+        "tip": "don't sound that funny = '그렇게 웃기게 들리지 않는다'. one after another = '잇달아, 차례로'."
       },
       {
-        start: 92.37, end: 97.29,
-        en: "These physicians want to create an algorithm for diagnosing a particular condition.",
-        ko: "이 의사들은 특정 질환을 진단하는 알고리즘을 만들고 싶어 합니다.",
-        tip: "physician(내과 의사), condition(질환). for + 동명사(diagnosing)."
+        "start": 62.23,
+        "end": 68.67,
+        "en": "But he does deserve it, though. \"By the end of the day, my desk was about two feet closer to the copier.\"",
+        "ko": "그래도 그는 그럴 만해. '하루가 끝날 무렵 내 책상은 복사기에서 60cm쯤 가까워져 있었어요.'",
+        "tip": "deserve it = '그럴 만하다'. two feet는 약 60cm, 미국식 길이 단위입니다."
       },
       {
-        start: 97.29, end: 105.66,
-        en: "They begin by collecting two sets of data—medical images and test results from both healthy patients and those diagnosed with the condition.",
-        ko: "먼저 두 가지 데이터를 모읍니다. 건강한 환자와 그 질환을 진단받은 환자 양쪽의 의료 영상과 검사 결과입니다.",
-        tip: "begin by + 동명사(~하는 것으로 시작하다), those diagnosed with(~을 진단받은 사람들)."
+        "start": 68.7,
+        "end": 73.21,
+        "en": "Yeah. I just moved it an inch every time he went to the bathroom.",
+        "ko": "응. 걔가 화장실에 갈 때마다 난 책상을 2.5cm씩 옮겼어.",
+        "tip": "an inch = 약 2.5cm. every time he went처럼 과거의 습관에는 과거형을 씁니다."
+      },
+      {
+        "start": 73.24,
+        "end": 77.28,
+        "en": "And that's how I spent my entire day that day.",
+        "ko": "그날 하루를 그렇게 다 보냈지.",
+        "tip": "That's how + 주어 + 동사 = '그렇게 ~했다'. entire day = '하루 종일'."
       }
     ]
   },
   {
-    id: "goals",
-    videoId: "NHopJHSlVo4",
-    title: "Keep your goals to yourself",
-    channel: "TED · Derek Sivers",
-    level: "중급",
-    topic: "일상 · 심리",
-    accent: "미국식",
-    duration: 226,
-    desc: "유머와 반전이 있는 3분 강연. 자연스러운 구어체를 익히기 좋습니다.",
-    sentences: [
+    "id": "nottinghill",
+    "videoId": "ArlsU2_cUbg",
+    "title": "노팅힐: 바지 속의 책",
+    "channel": "Movieclips · Notting Hill",
+    "level": "중급",
+    "topic": "로맨스 · 서점 대화",
+    "accent": "UK",
+    "duration": 162,
+    "desc": "휴 그랜트의 영국식 말투가 가득한 서점 장면. 짧은 주고받기로 연음과 억양을 익히기 좋습니다.",
+    "sentences": [
       {
-        start: 16.37, end: 19.39,
-        en: "Everyone, please think of your biggest personal goal.",
-        ko: "여러분, 모두 자신의 가장 큰 개인적 목표를 떠올려 보세요.",
-        tip: "think of(~을 떠올리다). 청중에게 요청하는 부드러운 명령문입니다."
+        "start": 3.54,
+        "end": 7.75,
+        "en": "What book? / The one down your trousers.",
+        "ko": "무슨 책이요? / 바지 속에 넣은 그 책이요.",
+        "tip": "trousers는 영국식 '바지'(미국식은 pants). down your trousers의 리듬을 그대로 따라 해 보세요."
       },
       {
-        start: 20.12, end: 23.66,
-        en: "For real -- you can take a second. You've got to feel this to learn it.",
-        ko: "진짜로요, 잠깐 시간을 드릴게요. 직접 느껴야 배울 수 있거든요.",
-        tip: "For real은 '진짜로'라는 구어 강조. You've got to = You have to의 회화형."
+        "start": 7.83,
+        "end": 10.41,
+        "en": "I don't have a book down my trousers.",
+        "ko": "난 바지 속에 책 같은 거 없어요.",
+        "tip": "I don't have + 명사 = '~이 없다'. 부정문에서도 a book을 그대로 두면 자연스럽습니다."
       },
       {
-        start: 23.69, end: 26.99,
-        en: "Take a few seconds and think of your personal biggest goal, okay?",
-        ko: "몇 초만 시간을 내서 자신의 가장 큰 목표를 떠올려 보세요, 네?",
-        tip: "문장 끝 okay?는 동의를 구하는 구어 습관입니다."
+        "start": 10.5,
+        "end": 20.21,
+        "en": "Right. I tell you what. I'll call the police, and if I'm wrong about the whole \"book down the trousers\" scenario, I really apologize.",
+        "ko": "그래요. 이렇게 하죠. 경찰을 부를게요. 그리고 '바지 속 책' 상황에 대해 내가 틀렸다면 정말 사과할게요.",
+        "tip": "I tell you what = '이렇게 하자'(제안). the whole ~ scenario = '~라는 상황 전체'."
       },
       {
-        start: 27.43, end: 30.11,
-        en: "Imagine deciding right now that you're going to do it.",
-        ko: "지금 당장 그걸 하겠다고 결심하는 모습을 상상해 보세요.",
-        tip: "imagine + 동명사(deciding). right now로 즉시성을 강조합니다."
+        "start": 20.3,
+        "end": 25.68,
+        "en": "Okay. What if I did have a book down my trousers?",
+        "ko": "좋아요. 만약 내가 진짜 바지 속에 책을 넣고 있었다면요?",
+        "tip": "What if + 과거형 = '만약 ~라면?' 상상을 던질 때 씁니다. did have로 강조한 형태도 눈여겨보세요."
       },
       {
-        start: 30.13, end: 33.40,
-        en: "Imagine telling someone that you meet today what you're going to do.",
-        ko: "오늘 만나는 누군가에게 당신이 하려는 일을 말하는 모습을 상상해 보세요.",
-        tip: "tell A(사람) B(내용) 어순. 목적어 뒤에 that you meet today가 붙습니다."
+        "start": 25.77,
+        "end": 33.77,
+        "en": "Well, ideally, when I went back to the desk, you'd remove the Cadogan Guide to Bali from your trousers...",
+        "ko": "글쎄, 이상적으로는 내가 계산대로 돌아갔을 때, 당신이 바지에서 『발리 여행 가이드』를 꺼내서…",
+        "tip": "ideally = '이상적으로는'. you'd = you would, 가정의 결과를 나타냅니다."
       },
       {
-        start: 33.42, end: 37.24,
-        en: "Imagine their congratulations, and their high image of you.",
-        ko: "그 사람의 축하 인사와, 당신을 높이 보는 시선을 상상해 보세요.",
-        tip: "high image of you = '당신에 대한 높은 평가'."
+        "start": 33.86,
+        "end": 37.06,
+        "en": "...and either wipe it and put it back or buy it.",
+        "ko": "…닦아서 제자리에 두거나, 아니면 사 가시면 됩니다.",
+        "tip": "either A or B = 'A 또는 B'. wipe(닦다), put back(제자리에 두다)을 한 호흡에."
       },
       {
-        start: 37.26, end: 39.61,
-        en: "Doesn't it feel good to say it out loud?",
-        ko: "소리 내어 말하면 기분이 좋지 않나요?",
-        tip: "say out loud(소리 내어 말하다). 부정 의문문으로 동의를 유도합니다."
+        "start": 44.75,
+        "end": 48.62,
+        "en": "I was gonna steal one, but now I've changed my mind.",
+        "ko": "하나 훔치려고 했는데, 마음이 바뀌었어요.",
+        "tip": "be gonna = be going to의 구어. change one's mind = '마음을 바꾸다'."
       },
       {
-        start: 39.63, end: 44.58,
-        en: "Don't you feel one step closer already, like it's already becoming part of your identity?",
-        ko: "벌써 한 걸음 더 가까워진 느낌이 들지 않나요? 이미 정체성의 일부가 된 것처럼요.",
-        tip: "one step closer(한 걸음 더 가까이), identity(정체성)."
+        "start": 48.71,
+        "end": 51.63,
+        "en": "Oh, signed by the author, I see.",
+        "ko": "아, 작가 사인이 들어 있네요.",
+        "tip": "I see = '그렇군요'. signed by the author는 명사를 뒤에서 꾸미는 과거분사입니다."
       },
       {
-        start: 44.60, end: 52.15,
-        en: "Well, bad news: you should have kept your mouth shut, because that good feeling now will make you less likely to do it.",
-        ko: "나쁜 소식입니다. 입을 다물고 있었어야 했어요. 지금의 그 좋은 기분이 실제로 할 가능성을 낮추거든요.",
-        tip: "should have p.p.(~했어야 했다), keep your mouth shut(입을 다물다), less likely to(~할 가능성이 더 낮은)."
+        "start": 54.13,
+        "end": 57.0,
+        "en": "If you can find an unsigned one, it's worth an absolute fortune.",
+        "ko": "사인 안 된 걸 찾으면, 그건 엄청난 값어치가 있어요.",
+        "tip": "be worth a fortune = '큰돈이 된다'. absolute를 붙이면 '엄청난'의 느낌이 살아납니다."
       },
       {
-        start: 52.76, end: 58.45,
-        en: "The repeated psychology tests have proven that telling someone your goal makes it less likely to happen.",
-        ko: "반복된 심리 실험은 목표를 남에게 말하면 그 목표가 실현될 가능성이 낮아진다는 것을 입증했습니다.",
-        tip: "prove that ~, make it less likely to happen(~할 가능성을 낮추다)."
+        "start": 59.06,
+        "end": 70.52,
+        "en": "Excuse me. / Yes? / Can I have your autograph? / What's your name? / Rufus.",
+        "ko": "실례합니다. / 네? / 사인 좀 받을 수 있을까요? / 이름이 뭐예요? / 루퍼스요.",
+        "tip": "Can I have + 명사? = '~을 받을 수 있을까요?' 가장 부드러운 요청 표현입니다."
       },
       {
-        start: 59.37, end: 65.32,
-        en: "Any time you have a goal, there are some steps that need to be done, some work that needs to be done in order to achieve it.",
-        ko: "목표가 있을 때마다 그것을 이루기 위해 해야 할 단계와 일이 있습니다.",
-        tip: "in order to(~하기 위해). some work that needs to be done처럼 수동 부정사가 자연스럽습니다."
+        "start": 77.33,
+        "end": 82.37,
+        "en": "That's my signature. And above it, it says, \"Dear Rufus, you belong in jail.\"",
+        "ko": "이게 내 사인이에요. 그 위에는 '루퍼스에게, 넌 감옥에 가야 해'라고 적혀 있네요.",
+        "tip": "belong in ~ = '~에 있어야 한다'. 여기서는 '감옥이 어울린다'는 농담입니다."
       },
       {
-        start: 65.35, end: 68.64,
-        en: "Ideally you would not be satisfied until you'd actually done the work.",
-        ko: "이상적으로는 실제로 그 일을 해내기 전까지는 만족하지 않아야 합니다.",
-        tip: "not ~ until ...(~하기 전까지는 ~하지 않다). would는 가정적 어조를 만듭니다."
+        "start": 86.29,
+        "end": 92.76,
+        "en": "Do you want my phone number? / Tempting. But... no. Thank you.",
+        "ko": "내 전화번호 알려줄까요? / 솔깃하네요. 하지만… 아니에요. 고마워요.",
+        "tip": "Tempting = '솔깃하다'. But... no. Thank you.처럼 한 박자 쉬면 영국식 완곡한 거절이 됩니다."
       },
       {
-        start: 68.67, end: 74.47,
-        en: "But when you tell someone your goal and they acknowledge it, psychologists have found that it's called a \"social reality.\"",
-        ko: "그런데 목표를 누군가에게 말하고 그 사람이 인정해 주면, 심리학자들은 그것을 '사회적 현실'이라고 부릅니다.",
-        tip: "acknowledge(인정하다), be called ~(~라고 불리다)."
+        "start": 99.6,
+        "end": 106.19,
+        "en": "Oh, right, right. So, uh-- Well, on second thoughts, maybe it's not that bad after all.",
+        "ko": "아, 그러니까. 음… 아니, 다시 생각해 보니 그렇게 나쁘지도 않네요.",
+        "tip": "on second thoughts = '다시 생각해 보니'(영국식, 미국식은 second thought). after all = '결국'."
       },
       {
-        start: 74.49, end: 77.50,
-        en: "The mind is kind of tricked into feeling that it's already done.",
-        ko: "뇌는 마치 이미 다 이룬 것처럼 느끼도록 속아 넘어갑니다.",
-        tip: "be tricked into + 동명사(~하도록 속다). kind of는 '어느 정도'."
+        "start": 106.27,
+        "end": 112.82,
+        "en": "Actually, it's a sort of a classic, really. None of those childish kebab stories you find in so many books these days.",
+        "ko": "사실 이건 거의 고전이에요. 요즘 책들에 흔한 그 유치한 케밥 타령 같은 건 없죠.",
+        "tip": "a sort of = '일종의'. kebab stories는 책 내용을 놀리는 표현입니다."
       },
       {
-        start: 77.53, end: 82.75,
-        en: "And then because you've felt that satisfaction, you're less motivated to do the actual hard work necessary.",
-        ko: "그러면 그 만족감을 이미 느꼈기 때문에, 실제로 필요한 힘든 일을 할 동기가 줄어듭니다.",
-        tip: "be motivated to(~할 동기가 있다). necessary는 뒤에서 hard work를 꾸밉니다."
+        "start": 114.91,
+        "end": 122.5,
+        "en": "I'll throw in one of those for free. Useful for lighting fires, wrapping fish, that sort of thing.",
+        "ko": "그것도 하나 덤으로 끼워 드릴게요. 불 피우거나 생선 싸는 데 쓰면 됩니다, 그런 쓸모로요.",
+        "tip": "throw in = '덤으로 끼워 주다'. that sort of thing = '그런 종류의 것'."
       }
     ]
   },
   {
-    id: "grit",
-    videoId: "H14bBuluwB8",
-    title: "Grit: the power of passion and perseverance",
-    channel: "TED · Angela Lee Duckworth",
-    level: "중상급",
-    topic: "강연 · 교육",
-    accent: "미국식",
-    duration: 373,
-    desc: "실제 강연 톤과 긴 문장 호흡을 연습하기 좋은 영상.",
-    sentences: [
+    "id": "harrypotter",
+    "videoId": "lqSSqVLjvUg",
+    "title": "해리 포터: 첫 만남",
+    "channel": "Harry Potter · Warner Bros.",
+    "level": "초급",
+    "topic": "판타지 · 첫 만남",
+    "accent": "UK",
+    "duration": 223,
+    "desc": "기차 안 첫 대화. 또박또박한 영국식 발음과 짧은 문장이라 영국식 입문으로 좋습니다.",
+    "sentences": [
       {
-        start: 164.80, end: 171.98,
-        en: "In all those very different contexts, one characteristic emerged as a significant predictor of success.",
-        ko: "그 모든 서로 다른 상황에서 성공을 예고하는 중요한 특성 하나가 떠올랐습니다.",
-        tip: "emerge as(~로 드러나다), predictor of success(성공 예측 지표)."
+        "start": 1.68,
+        "end": 8.64,
+        "en": "Excuse me. Do you mind? Everywhere else is full.",
+        "ko": "실례합니다. 괜찮을까요? 다른 칸은 다 찼거든요.",
+        "tip": "Do you mind? = '괜찮으세요?' 자리를 비켜 달라거나 양해를 구할 때 쓰는 정중한 표현."
       },
       {
-        start: 172.46, end: 174.24,
-        en: "And it wasn't social intelligence.",
-        ko: "그건 사회적 지능이 아니었습니다.",
-        tip: "짧은 부정문으로 긴장을 만든 뒤 다음 문장에서 반전합니다."
+        "start": 10.44,
+        "end": 16.92,
+        "en": "Not at all. I'm Ron, by the way. Ron Weasley. I'm Harry. Harry Potter.",
+        "ko": "그럼요. 참, 난 론이야. 론 위즐리. 난 해리야. 해리 포터.",
+        "tip": "Not at all = '전혀요, 괜찮아요'. by the way = '참, 그런데'(화제 전환)."
       },
       {
-        start: 174.66, end: 178.99,
-        en: "It wasn't good looks, physical health, and it wasn't IQ.",
-        ko: "잘생긴 외모도, 신체 건강도, IQ도 아니었습니다.",
-        tip: "and it wasn't ~로 리듬을 이어 강조합니다."
+        "start": 17.2,
+        "end": 27.41,
+        "en": "So... so is it true? I mean... do you really have the... the what?",
+        "ko": "그러니까… 그거 사실이야? 그러니까… 진짜로 그… 그 뭐 있잖아?",
+        "tip": "Is it true? = '사실이야?'. 말끝을 what으로 흐리는 더듬는 말투가 이 장면의 포인트입니다."
       },
       {
-        start: 179.76, end: 180.87,
-        en: "It was grit.",
-        ko: "그것은 그릿, 즉 끈기였습니다.",
-        tip: "grit은 '끈기, 투지'. 발음은 /ɡrɪt/로 짧게 끊습니다."
+        "start": 27.44,
+        "end": 31.96,
+        "en": "The scar? ... Yeah.",
+        "ko": "그 흉터? … 응.",
+        "tip": "scar = '흉터'. 짧은 Yeah.에 무게를 두고 따라 해 보세요."
       },
       {
-        start: 181.90, end: 186.53,
-        en: "Grit is passion and perseverance for very long-term goals.",
-        ko: "그릿은 아주 장기적인 목표를 향한 열정과 끈기입니다.",
-        tip: "perseverance(끈기, 인내). passion and perseverance의 두 명사 병렬."
+        "start": 36.72,
+        "end": 42.53,
+        "en": "No, thanks. I'm all set.",
+        "ko": "아뇨, 괜찮아요. 준비 다 됐어요.",
+        "tip": "I'm all set = '난 다 됐어요, 필요 없어요'. 권유를 거절할 때 아주 자연스러운 표현."
       },
       {
-        start: 186.99, end: 188.66,
-        en: "Grit is having stamina.",
-        ko: "그릿은 지구력을 갖는 것입니다.",
-        tip: "stamina(지구력). Grit is + 동명사로 정의를 이어 갑니다."
+        "start": 42.56,
+        "end": 50.52,
+        "en": "We'll take the lot.",
+        "ko": "전부 다 주세요.",
+        "tip": "take the lot = '전부 사다'. 영국식 the lot = '전부'."
       },
       {
-        start: 189.23, end: 202.13,
-        en: "Grit is sticking with your future, day in, day out, not just for the week, not just for the month, but for years, and working really hard to make that future a reality.",
-        ko: "그릿은 자신의 미래를 하루하루 붙들고 나아가는 것, 일주일이나 한 달이 아니라 수년간, 그리고 그 미래를 현실로 만들기 위해 정말 열심히 일하는 것입니다.",
-        tip: "stick with(~을 포기하지 않다), day in, day out(매일같이). not just ~ but ... 강조 구문."
+        "start": 55.6,
+        "end": 61.77,
+        "en": "Bertie Botts Every Flavour Beans! They mean every flavour.",
+        "ko": "버티 보츠 맛별 콩! 진짜 모든 맛이라는 뜻이야.",
+        "tip": "every flavour = '모든 맛'. mean이 '뜻하다'로 쓰인 예입니다."
       },
       {
-        start: 202.97, end: 207.24,
-        en: "Grit is living life like it's a marathon, not a sprint.",
-        ko: "그릿은 인생을 단거리 경주가 아니라 마라톤처럼 사는 것입니다.",
-        tip: "marathon과 sprint의 대조. like it's = as if it is의 구어형."
+        "start": 61.8,
+        "end": 71.04,
+        "en": "There's chocolate and peppermint, and there's also spinach, liver and tripe.",
+        "ko": "초콜릿과 페퍼민트도 있고, 시금치, 간, 곱창 맛도 있어.",
+        "tip": "There's A and B, and there's also C 구조. tripe는 '곱창·내장'."
       },
       {
-        start: 208.16, end: 212.62,
-        en: "A few years ago, I started studying grit in the Chicago public schools.",
-        ko: "몇 년 전 저는 시카고 공립학교에서 그릿을 연구하기 시작했습니다.",
-        tip: "start + 동명사(studying). public school은 미국에서 '공립학교'."
+        "start": 94.56,
+        "end": 100.76,
+        "en": "Ah, that's rotten luck. They've only got one good jump in them to begin with.",
+        "ko": "아, 운이 나쁘네. 걔네들은 애초에 한 번만 제대로 점프해.",
+        "tip": "rotten luck = '운이 나쁨'. to begin with = '애초에, 원래'."
       },
       {
-        start: 213.14, end: 220.64,
-        en: "I asked thousands of high school juniors to take grit questionnaires, and then waited around more than a year to see who would graduate.",
-        ko: "수천 명의 고등학교 2학년에게 그릿 설문을 받고, 누가 졸업하는지 보려고 1년 넘게 기다렸습니다.",
-        tip: "junior는 미국 고교 2학년. ask A to B(A에게 B하도록 요청하다), wait around(기다리며 지내다)."
+        "start": 106.6,
+        "end": 112.28,
+        "en": "Oh, he's gone! Well, you can't expect him to hang around all day, can you?",
+        "ko": "아, 사라졌네! 뭐, 하루 종일 거기 머물러 있길 기대할 순 없잖아?",
+        "tip": "expect A to ~ = 'A가 ~하길 기대하다'. hang around = '어슬렁거리며 머물다'."
       },
       {
-        start: 221.52, end: 233.00,
-        en: "Turns out that grittier kids were significantly more likely to graduate, even when I matched them on every characteristic I could measure, things like family income,",
-        ko: "그릿이 강한 아이들이 졸업할 가능성이 훨씬 높았습니다. 가족 소득처럼 제가 측정할 수 있는 모든 특성을 같게 맞춰 비교해도 마찬가지였습니다.",
-        tip: "Turns out (that) ~(알고 보니 ~), match A on B(B 기준으로 A를 맞추다), significantly(유의미하게)."
+        "start": 129.6,
+        "end": 135.2,
+        "en": "Has anyone seen a toad? A boy named Neville has lost one.",
+        "ko": "혹시 두꺼비 본 사람? 네빌이라는 애가 한 마리 잃어버렸대.",
+        "tip": "Has anyone seen ~? = '~ 본 사람 있나요?'. a boy named Neville처럼 과거분사가 명사를 꾸밉니다."
       },
       {
-        start: 233.03, end: 238.80,
-        en: "standardized achievement test scores, even how safe kids felt when they were at school.",
-        ko: "표준화 학업 성취도 점수, 심지어 학교에서 아이들이 느끼는 안전감까지 맞춰 봐도요.",
-        tip: "앞 문장과 이어지는 목록입니다. standardized test(표준화 시험), achievement(성취)."
+        "start": 136.0,
+        "end": 140.32,
+        "en": "Oh! Are you doing magic? Let's see then.",
+        "ko": "오! 너 마법 할 줄 알아? 그럼 한번 해 봐.",
+        "tip": "Let's see then = '그럼 어디 한번 보자'. then이 '그럼'의 뜻으로 붙었습니다."
+      },
+      {
+        "start": 151.48,
+        "end": 156.9,
+        "en": "Are you sure that's a real spell?",
+        "ko": "그게 진짜 주문인지는 확실해?",
+        "tip": "Are you sure (that) ~? = '~라는 게 확실해?' 상대 말을 부드럽게 의심하는 표현입니다."
+      },
+      {
+        "start": 177.32,
+        "end": 189.04,
+        "en": "Holy cricket. You're Harry Potter! I'm Hermione Granger. And you are?",
+        "ko": "세상에. 너 해리 포터구나! 난 헤르미온느 그레인저야. 그쪽은?",
+        "tip": "Holy cricket은 놀랄 때 쓰는 영국식 감탄. And you are?는 이름을 묻는 정중한 한마디입니다."
+      },
+      {
+        "start": 198.2,
+        "end": 205.2,
+        "en": "You've got dirt on your nose, by the way. Did you know?",
+        "ko": "참, 코에 흙 묻었어. 알고 있었어?",
+        "tip": "have got = have의 영국식 구어. Did you know?를 덧붙이면 '혹시 알았어?'의 가벼운 느낌이 납니다."
       }
     ]
   }

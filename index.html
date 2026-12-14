@@ -12,7 +12,7 @@
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
 <link rel="icon" href="icons/icon-192.png">
-<link rel="stylesheet" href="styles.css?v=2">
+<link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
 
@@ -40,10 +40,16 @@
     <button id="openReview" class="chip-btn">복습 문장 보기</button>
   </div>
 
+  <div id="accentFilter" class="accent-filter" role="group" aria-label="발음 선택">
+    <button class="accent-chip on" data-accent="all">전체</button>
+    <button class="accent-chip" data-accent="US">🇺🇸 미국식</button>
+    <button class="accent-chip" data-accent="UK">🇬🇧 영국식</button>
+  </div>
+
   <main id="videoList" class="card-list"></main>
 
   <footer class="foot-note">
-    영상과 자막의 저작권은 각 원작자(TED / TED-Ed)에게 있습니다.
+    영상과 자막의 저작권은 각 영화·드라마 제작사와 배급사에게 있습니다.
     개인 학습용으로만 사용하세요. 문장 시각 정보는 각 영상의 영어 자막을 기준으로 맞췄습니다.
   </footer>
 </section>
@@ -66,7 +72,8 @@
     <button id="backHome" class="ghost-btn small" aria-label="목록으로">←</button>
     <div class="practice-title">
       <strong id="pTitle">영상</strong>
-      <span id="pMeta">TED-Ed · 초급</span>
+      <span id="pMeta">영화 · 초급</span>
+      <span id="pAccent" class="p-accent"></span>
     </div>
     <button id="bookmarkBtn" class="ghost-btn small" aria-label="이 문장 북마크">☆</button>
   </header>
@@ -134,6 +141,11 @@
   <!-- 쉐도잉 -->
   <div id="tab-speak" class="tab-panel hidden">
     <p class="quiz-hint">문장을 듣고 그대로 따라 말해 보세요. 녹음해서 내 목소리와 원어민 발음을 번갈아 들어볼 수 있습니다.</p>
+
+    <div class="lang-row">
+      <span class="lang-label">발음 체크 언어</span>
+      <button id="langToggle" class="lang-btn" aria-label="발음 체크 언어 바꾸기">🇺🇸 en-US</button>
+    </div>
 
     <div class="record-row">
       <button id="recordBtn" class="rec-btn">● 녹음 시작</button>
@@ -208,7 +220,7 @@
   </div>
 </div>
 
-<script src="data.js?v=2"></script>
-<script src="app.js?v=2"></script>
+<script src="data.js?v=3"></script>
+<script src="app.js?v=3"></script>
 </body>
 </html>

@@ -17,18 +17,21 @@
 - **기록**: 문장별 완료·북마크를 브라우저(localStorage)에 저장, 북마크 문장만 모아 복습.
 - **내 영상 추가**: 유튜브 링크를 붙여 넣고 `.srt` / `.vtt` 자막을 올리면 바로 문장 학습 목록이 만들어집니다.
 
-## 수록 영상
+## 수록 영상 (영화·드라마 대화 클립)
 
-| 영상 | 채널 | 길이 | 난이도 |
-| --- | --- | --- | --- |
-| 3 tips to boost your confidence | TED-Ed | 4:16 | 초급 |
-| How does artificial intelligence learn? | TED-Ed | 4:57 | 중급 |
-| Keep your goals to yourself | TED · Derek Sivers | 3:46 | 중급 |
-| Grit: the power of passion and perseverance | TED · Angela Lee Duckworth | 6:13 | 중상급 |
+| 영상 | 채널 | 악센트 | 길이 | 난이도 |
+| --- | --- | --- | --- | --- |
+| 모던 패밀리: 필의 옛 여자친구 | Peacock · Modern Family | 🇺🇸 미국식 | 4:50 | 중상급 |
+| 오피스: 드와이트의 진정서 | The Office | 🇺🇸 미국식 | 4:01 | 중급 |
+| 노팅힐: 바지 속의 책 | Movieclips · Notting Hill | 🇬🇧 영국식 | 2:42 | 중급 |
+| 해리 포터: 첫 만남 | Harry Potter · Warner Bros. | 🇬🇧 영국식 | 3:43 | 초급 |
+
+홈 화면 위쪽의 **전체 / 🇺🇸 미국식 / 🇬🇧 영국식** 칩으로 발음별 클립만 모아 볼 수 있고,
+쉐도잉 탭의 발음 체크 언어는 영상의 악센트에 맞춰 `en-US` / `en-GB`로 자동 설정됩니다(탭해서 변경 가능).
 
 문장의 시작·종료 시각은 각 영상의 영어 자막 큐를 기준으로 맞췄습니다.
 
-영상과 자막의 저작권은 각 원작자(TED / TED-Ed)에게 있으며, 이 저장소는 개인 학습용으로
+영상과 자막의 저작권은 각 영화·드라마 제작사와 배급사에게 있으며, 이 저장소는 개인 학습용으로
 짧은 구간만 인용합니다. 영상 재생은 유튜브 임베드 플레이어를 통해 이루어집니다.
 
 ## 구성

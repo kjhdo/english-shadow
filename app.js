@@ -65,8 +65,22 @@ window.addEventListener("unhandledrejection", function (e) {
     return r;
   }
 
+  /* ---------------- 악센트 ---------------- */
+  const ACCENT = {
+    US: { flag: "🇺🇸", code: "US", label: "미국식", lang: "en-US" },
+    UK: { flag: "🇬🇧", code: "UK", label: "영국식", lang: "en-GB" }
+  };
+  function accentOf(v) {
+    const raw = String((v && v.accent) || "").toUpperCase();
+    if (raw === "US" || raw === "UK") return ACCENT[raw];
+    if (raw.indexOf("영국") >= 0 || raw === "GB") return ACCENT.UK;
+    return null;
+  }
+
   /* ---------------- 상태 ---------------- */
   const S = {
+    accent: "all",
+    lang: "en-US",
     video: null,
     idx: 0,
     player: null,
@@ -102,7 +116,19 @@ window.addEventListener("unhandledrejection", function (e) {
   function renderHome() {
     const list = $("videoList");
     list.innerHTML = "";
-    const vids = allVideos();
+    const vids = allVideos().filter((v) => {
+      if (S.accent === "all") return true;
+      const a = accentOf(v);
+      return !!a && a.code === S.accent;
+    });
+    if (!vids.length) {
+      const empty = document.createElement("p");
+      empty.className = "empty-note";
+      empty.textContent = S.accent === "UK"
+        ? "영국식 클립이 없어요. + 버튼으로 영국 영상과 자막을 직접 추가할 수 있습니다."
+        : "미국식 클립이 없어요. + 버튼으로 영상과 자막을 직접 추가할 수 있습니다.";
+      list.appendChild(empty);
+    }
 
     vids.forEach((v) => {
       const total = v.sentences.length;
@@ -127,6 +153,13 @@ window.addEventListener("unhandledrejection", function (e) {
       card.querySelector(".vc-title").textContent = v.title;
 
       const badges = card.querySelector(".vc-badges");
+      const ac = accentOf(v);
+      if (ac) {
+        const t = document.createElement("span");
+        t.className = "tag accent-tag accent-" + ac.code.toLowerCase();
+        t.textContent = ac.flag + " " + ac.code;
+        badges.appendChild(t);
+      }
       if (v.level) {
         const t = document.createElement("span");
         t.className = "tag level-" + v.level;
@@ -147,7 +180,8 @@ window.addEventListener("unhandledrejection", function (e) {
       }
 
       card.querySelector(".vc-meta").textContent =
-        (v.channel || "") + (total ? " · " + total + "문장 · " + done + "개 완료" : " · 문장 없음");
+        (ac ? ac.label + " · " : "") + (v.channel || "") +
+        (total ? " · " + total + "문장 · " + done + "개 완료" : " · 문장 없음");
 
       card.addEventListener("click", () => openVideo(v.id));
       card.addEventListener("keydown", (e) => {
@@ -289,6 +323,17 @@ window.addEventListener("unhandledrejection", function (e) {
     show("practice");
     $("pTitle").textContent = v.title;
     $("pMeta").textContent = [v.channel, v.level, v.sentences.length + "문장"].filter(Boolean).join(" · ");
+    const ac = accentOf(v);
+    const acEl = $("pAccent");
+    if (ac) {
+      acEl.textContent = ac.flag + " " + ac.code;
+      acEl.className = "p-accent accent-" + ac.code.toLowerCase();
+      acEl.classList.remove("hidden");
+      setSpeechLang(ac.lang);
+    } else {
+      acEl.classList.add("hidden");
+      setSpeechLang("en-US");
+    }
     $("miniTitle").textContent = v.title;
     $("ytLink").href = "https://www.youtube.com/watch?v=" + v.videoId;
 
@@ -696,7 +741,7 @@ window.addEventListener("unhandledrejection", function (e) {
       return;
     }
     S.speech = new Rec();
-    S.speech.lang = "en-US";
+    S.speech.lang = S.lang;
     S.speech.interimResults = false;
     S.speech.continuous = false;
     S.speech.maxAlternatives = 1;
@@ -725,6 +770,18 @@ window.addEventListener("unhandledrejection", function (e) {
     box.innerHTML = "<strong>잠깐!</strong><span></span>";
     box.querySelector("span").textContent = msg;
     box.classList.remove("hidden");
+  }
+
+  function setSpeechLang(lang) {
+    S.lang = lang === "en-GB" ? "en-GB" : "en-US";
+    if (S.speech) {
+      try { S.speech.lang = S.lang; } catch (e) {}
+    }
+    const btn = $("langToggle");
+    if (btn) {
+      btn.textContent = S.lang === "en-GB" ? "🇬🇧 en-GB" : "🇺🇸 en-US";
+      btn.dataset.lang = S.lang;
+    }
   }
 
   function startSpeech() {
@@ -876,6 +933,18 @@ window.addEventListener("unhandledrejection", function (e) {
 
   /* ---------------- 이벤트 연결 ---------------- */
   function bind() {
+    Array.from(document.querySelectorAll(".accent-chip")).forEach((chip) => {
+      chip.addEventListener("click", () => {
+        S.accent = chip.dataset.accent || "all";
+        document.querySelectorAll(".accent-chip").forEach((c) => c.classList.toggle("on", c === chip));
+        renderHome();
+      });
+    });
+
+    $("langToggle").addEventListener("click", () => {
+      setSpeechLang(S.lang === "en-US" ? "en-GB" : "en-US");
+    });
+
     $("openAdd").addEventListener("click", () => {
       $("addSheet").classList.remove("hidden");
       $("addError").classList.add("hidden");
@@ -1083,6 +1152,7 @@ window.addEventListener("unhandledrejection", function (e) {
         navigator.serviceWorker.register("sw.js").catch(() => {});
       });
     }
+    setSpeechLang("en-US");
     setTimeout(setupSpeech, 400);
   });
 })();
