@@ -661,7 +661,7 @@ window.addEventListener("unhandledrejection", function (e) {
       if (/[,.!?;:]"?$/.test(words[i + len - 1])) break;
       const nx = normWord(words[i + len]);
       if (!nx || nx.length > 12) break;
-      const joined = words.slice(i, i + len + 1).join(" ").replace(/[^A-Za-z ]/g, "");
+      const joined = words.slice(i, i + len + 1).join(" ").replace(/[^A-Za-z]/g, "");
       if (joined.length > 16) break;
       len++;
     }
