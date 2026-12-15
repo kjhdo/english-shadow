@@ -4,6 +4,7 @@
 window.VIDEOS = [
   {
     "id": "modernfamily",
+    "date": "2026-12-15",
     "videoId": "7Csfr8JoKMA",
     "title": "모던 패밀리: 필의 옛 여자친구",
     "channel": "Peacock · Modern Family",
@@ -332,6 +333,7 @@ window.VIDEOS = [
   },
   {
     "id": "office",
+    "date": "2026-12-14",
     "videoId": "C5JPw3qKCP8",
     "title": "오피스: 드와이트의 진정서",
     "channel": "The Office",
@@ -725,6 +727,7 @@ window.VIDEOS = [
   },
   {
     "id": "nottinghill",
+    "date": "2026-12-13",
     "videoId": "ArlsU2_cUbg",
     "title": "노팅힐: 바지 속의 책",
     "channel": "Movieclips · Notting Hill",
@@ -1153,6 +1156,7 @@ window.VIDEOS = [
   },
   {
     "id": "harrypotter",
+    "date": "2026-12-12",
     "videoId": "lqSSqVLjvUg",
     "title": "해리 포터: 첫 만남",
     "channel": "Harry Potter · Warner Bros.",

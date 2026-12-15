@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1">
 <title>셰도우 — 영어 리스닝·쉐도잉 연습</title>
-<meta name="description" content="유튜브 영상으로 문장 단위 리스닝 퀴즈와 쉐도잉(따라 말하기)을 연습하는 개인용 웹앱">
+<meta name="description" content="유튜브 영상으로 듣고 → 자막 확인 → 따라 말하기를 한 화면에서 반복하는 개인용 영어 학습 웹앱">
 <meta name="theme-color" content="#0b0e14">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -12,7 +12,7 @@
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
 <link rel="icon" href="icons/icon-192.png">
-<link rel="stylesheet" href="styles.css?v=10">
+<link rel="stylesheet" href="styles.css?v=11">
 </head>
 <body>
 
@@ -23,30 +23,40 @@
       <span class="brand-dot"></span>
       <div>
         <h1>셰도우</h1>
-        <p>듣고, 따라 말하고, 문장으로 익히기</p>
+        <p>듣고, 따라 말하고, 한 문장씩</p>
       </div>
     </div>
     <button id="openAdd" class="ghost-btn" aria-label="내 영상 추가">＋</button>
   </header>
 
-  <div class="streak-card">
-    <div class="streak-main">
-      <strong id="statDone">0</strong><span>문장 완료</span>
-    </div>
-    <div class="streak-sub">
-      <span id="statVideos">0</span>/<span id="statVideosAll">4</span> 영상 시작 ·
-      <span id="statBook">0</span> 복습 대기
-    </div>
-    <button id="openReview" class="chip-btn">복습 문장 보기</button>
+  <div class="summary-bar">
+    <span class="sum-done"><strong id="statDone">0</strong>문장 완료</span>
+    <button id="openReview" class="chip-btn" aria-label="복습 문장 보기">☆ 복습 <b id="statBook">0</b></button>
   </div>
 
-  <div id="accentFilter" class="accent-filter" role="group" aria-label="발음 선택">
-    <button class="accent-chip on" data-accent="all">전체</button>
-    <button class="accent-chip" data-accent="US">🇺🇸 미국식</button>
-    <button class="accent-chip" data-accent="UK">🇬🇧 영국식</button>
-  </div>
+  <div id="heroSlot"></div>
 
-  <main id="videoList" class="card-list"></main>
+  <section id="continueSection" class="home-section hidden">
+    <h2 class="sec-title">이어서 학습하기</h2>
+    <div id="continueList" class="card-list"></div>
+  </section>
+
+  <section id="pastSection" class="home-section">
+    <div class="sec-head">
+      <h2 class="sec-title">지난 추천</h2>
+      <div id="accentFilter" class="accent-filter" role="group" aria-label="발음 선택">
+        <button class="accent-chip on" data-accent="all">전체</button>
+        <button class="accent-chip" data-accent="US">🇺🇸</button>
+        <button class="accent-chip" data-accent="UK">🇬🇧</button>
+      </div>
+    </div>
+    <div id="pastList" class="card-list"></div>
+  </section>
+
+  <section id="mineSection" class="home-section hidden">
+    <h2 class="sec-title">내 영상</h2>
+    <div id="mineList" class="card-list"></div>
+  </section>
 
   <footer class="foot-note">
     영상과 자막의 저작권은 각 영화·드라마 제작사와 배급사에게 있습니다.
@@ -56,158 +66,93 @@
 
 <!-- ============ 연습 ============ -->
 <section id="practice" class="view hidden">
-  <div id="playerWrap" class="player-wrap">
-    <div class="player-box">
-      <div id="playerTarget"></div>
-      <div id="ccCurtain" class="cc-curtain" aria-hidden="true"><span>자막 가림 · 커튼</span></div>
-    </div>
-    <button id="collapseBtn" class="collapse-btn" aria-label="플레이어 접기">▾</button>
-  </div>
-
-  <div id="miniBar" class="mini-bar hidden">
-    <button id="expandBtn" class="mini-title" aria-label="플레이어 펼치기">
-      <span class="mini-caret">▴</span><span id="miniTitle">영상</span>
-    </button>
-    <button id="miniPlay" class="mini-play" aria-label="재생/일시정지">▶</button>
-  </div>
-
-  <header class="practice-head" id="practiceHead">
+  <header class="practice-head">
     <button id="backHome" class="ghost-btn small" aria-label="목록으로">←</button>
     <div class="practice-title">
       <strong id="pTitle">영상</strong>
-      <span id="pMeta">영화 · 초급</span>
-      <span id="pAccent" class="p-accent"></span>
+      <p><span id="pMeta">영화 · 초급</span><span id="pAccent" class="p-accent hidden"></span></p>
     </div>
-    <button id="chunkBtn" class="curtain-btn chunk-btn" aria-pressed="false" aria-label="구 단위로 끊어 듣기 켜기/끄기">🔪 끊어 듣기 OFF</button>
-    <button id="curtainBtn" class="curtain-btn on" aria-pressed="true" aria-label="영상 자막 가림막 켜기/끄기">가림 ON</button>
+    <button id="curtainBtn" class="curtain-btn on" aria-pressed="true" aria-label="영상 자막 가림 켜기/끄기">가림 ON</button>
     <button id="bookmarkBtn" class="ghost-btn small" aria-label="이 문장 북마크">☆</button>
+    <button id="listBtn" class="ghost-btn small" aria-label="문장 목록">☰</button>
   </header>
 
-  <!-- 지금 문장 -->
-  <div class="now-card" id="nowCard">
-    <div class="now-top">
-      <span id="nowIndex" class="badge">1 / 12</span>
-      <div class="now-tools">
-        <button id="enToggle" class="pill on" aria-pressed="true">영어</button>
-        <button id="koToggle" class="pill" aria-pressed="false">해석</button>
-      </div>
-    </div>
+  <div class="player-box">
+    <div id="playerTarget"></div>
+    <div id="ccCurtain" class="cc-curtain" aria-hidden="true"><span>자막 가림</span></div>
+  </div>
 
-    <div id="chunkNow" class="chunk-now hidden">
-      <div class="chunk-head">
-        <span class="chunk-badge">구 <b id="chunkCounter">1 / 1</b></span>
-        <span class="chunk-hint">한 번에 한 구씩</span>
-      </div>
-      <p id="chunkText" class="chunk-text">—</p>
-      <div class="chunk-tools">
-        <button id="chunkPrev" class="ct-btn" aria-label="이전 구로">◀</button>
-        <button id="chunkReplay" class="ct-btn" aria-label="이 구 반복 재생">↻</button>
-        <button id="chunkNext" class="ct-btn" aria-label="다음 구로">▶</button>
-      </div>
-    </div>
-
-    <div class="caption-zone" id="captionZone">
-      <p id="nowEn" class="now-en">문장을 불러오는 중…</p>
-      <p id="nowKo" class="now-ko hidden"></p>
-      <div id="captionBlind" class="caption-blind hidden">
-        <p class="blind-msg"><span class="blind-ico" aria-hidden="true">🎧</span>먼저 귀로 듣고 퀴즈를 맞혀보세요</p>
-        <button id="peekBtn" class="peek-btn" type="button">잠깐 보기</button>
-      </div>
-    </div>
-
-    <div class="progress-track"><div id="sentenceProgress" class="progress-fill"></div></div>
-
-    <div class="transport">
-      <button id="prevBtn" class="t-btn" aria-label="이전 문장">⏮</button>
-      <button id="playBtn" class="t-btn play" aria-label="문장 재생">▶</button>
-      <button id="loopBtn" class="t-btn" aria-label="문장 반복" aria-pressed="false">🔁</button>
-      <button id="nextBtn" class="t-btn" aria-label="다음 문장">⏭</button>
-    </div>
-
+  <div class="control-row">
     <div class="speed-row" id="speedRow">
       <button class="speed" data-rate="0.75">0.75x</button>
       <button class="speed" data-rate="0.9">0.9x</button>
       <button class="speed on" data-rate="1">1.0x</button>
-      <button class="speed" data-rate="1.25">1.25x</button>
     </div>
-
-    <p id="autoplayNote" class="autoplay-note hidden">재생이 바로 시작되지 않으면 플레이어의 ▶ 버튼을 한 번 눌러 주세요.</p>
-
-    <div class="tip-box">
-      <button id="tipToggle" class="tip-head">💡 핵심 표현 노트 <span class="caret">▾</span></button>
-      <p id="tipBody" class="tip-body hidden"></p>
-    </div>
+    <button id="loopBtn" class="loop-btn" aria-pressed="false" aria-label="이 문장 반복">🔁</button>
   </div>
 
-  <!-- 모드 탭 -->
-  <nav class="mode-tabs">
-    <button class="mode-tab on" data-tab="listen">듣기 퀴즈</button>
-    <button class="mode-tab" data-tab="speak">쉐도잉</button>
-    <button class="mode-tab" data-tab="list">문장 목록</button>
-  </nav>
-
-  <!-- 듣기 퀴즈 -->
-  <div id="tab-listen" class="tab-panel">
-    <div class="quiz-type">
-      <button class="qtype on" data-qtype="scramble">단어 배열</button>
-      <button class="qtype" data-qtype="blank">빈칸 채우기</button>
-      <button class="qtype" data-qtype="dictation">받아쓰기</button>
-    </div>
-    <p class="quiz-hint" id="quizHint">문장을 먼저 듣고, 단어를 순서대로 눌러 문장을 완성해 보세요.</p>
-    <div id="quizArea" class="quiz-area"></div>
-    <button id="checkDictBtn" class="wide-btn accent dict-check hidden" type="button">채점하기</button>
-    <div class="quiz-actions">
-      <button id="replayBtn" class="wide-btn">🔊 다시 듣기</button>
-      <button id="hintBtn" class="wide-btn">힌트</button>
-      <button id="resetQuizBtn" class="wide-btn">초기화</button>
-    </div>
-    <div id="quizFeedback" class="feedback hidden"></div>
+  <div class="transport">
+    <button id="prevBtn" class="t-btn" aria-label="이전 문장">⏮</button>
+    <button id="playBtn" class="t-btn play" aria-label="문장 재생">▶</button>
+    <button id="nextBtn" class="t-btn" aria-label="다음 문장">⏭</button>
   </div>
 
-  <!-- 쉐도잉 -->
-  <div id="tab-speak" class="tab-panel hidden">
-    <p class="quiz-hint">문장을 듣고 그대로 따라 말해 보세요. 녹음해서 내 목소리와 원어민 발음을 번갈아 들어볼 수 있습니다.</p>
+  <p id="autoplayNote" class="autoplay-note hidden">재생이 바로 시작되지 않으면 플레이어의 ▶ 버튼을 한 번 눌러 주세요.</p>
 
-    <div class="lang-row">
-      <span class="lang-label">발음 체크 언어</span>
-      <button id="langToggle" class="lang-btn" aria-label="발음 체크 언어 바꾸기">🇺🇸 en-US</button>
+  <!-- 듣기 → 확인 → 말하기 단일 루프 -->
+  <article class="loop-card" id="loopCard">
+    <div class="loop-top">
+      <span id="nowIndex" class="badge">1 / 15</span>
+      <span id="stepHint" class="step-hint">1 듣기</span>
     </div>
 
-    <div class="record-row">
-      <button id="recordBtn" class="rec-btn">● 녹음 시작</button>
-      <span id="recTimer" class="rec-timer">0:00</span>
+    <!-- 1단계 듣기 -->
+    <div id="listenStage" class="listen-stage">
+      <p class="listen-msg"><span aria-hidden="true">🎧</span> 먼저 귀로 들어보세요</p>
+      <p class="listen-sub">자막 없이 두세 번 듣고, 들리는 대로 따라 말해 보세요.</p>
+      <div class="listen-tools">
+        <button id="replayBtn" class="wide-btn">🔊 다시 듣기</button>
+        <button id="revealBtn" class="wide-btn accent">자막 확인</button>
+      </div>
     </div>
 
-    <div id="recPreview" class="rec-preview hidden">
-      <button id="playRecBtn" class="wide-btn">▶ 내 녹음 듣기</button>
-      <a id="dlRec" class="wide-btn linkish" download="shadow-recording.webm">저장</a>
+    <!-- 2단계 확인 -->
+    <div id="captionStage" class="caption-stage hidden">
+      <p id="nowEn" class="now-en">문장을 불러오는 중…</p>
+      <div id="chunkRow" class="chunk-row"></div>
+      <p id="chunkHint" class="chunk-hint hidden">구를 누르면 그 부분만 재생돼요</p>
+      <p id="nowKo" class="now-ko"></p>
+      <div class="tip-box">
+        <span class="tip-label">💡 핵심 표현</span>
+        <p id="tipBody" class="tip-body"></p>
+      </div>
+      <button id="hideBtn" class="text-btn">자막 가리기</button>
     </div>
 
-    <div class="speak-tools">
-      <button id="speakCheckBtn" class="wide-btn accent">🎤 발음 체크</button>
-      <button id="compareBtn" class="wide-btn">원어민 → 내 목소리</button>
+    <div class="progress-track"><div id="sentenceProgress" class="progress-fill"></div></div>
+
+    <!-- 3단계 말하기 -->
+    <div class="speak-block">
+      <div class="speak-head">
+        <span class="speak-title">🎙 따라 말하기</span>
+        <span id="recTimer" class="rec-timer">0:00</span>
+      </div>
+      <div class="record-row">
+        <button id="recordBtn" class="rec-btn">● 녹음</button>
+        <button id="speakCheckBtn" class="wide-btn accent">🎤 발음 체크</button>
+      </div>
+      <div id="recPreview" class="rec-preview hidden">
+        <button id="playRecBtn" class="wide-btn">▶ 내 녹음 듣기</button>
+        <button id="compareBtn" class="wide-btn">▶ 원어민 → 나 비교</button>
+      </div>
+      <div id="speechResult" class="feedback hidden"></div>
+      <p id="speechFallback" class="note hidden">
+        이 브라우저에서는 음성 인식(발음 체크)을 지원하지 않아요. Chrome(안드로이드)이나 Safari(iOS 16+)에서 열면 사용할 수 있습니다. 녹음과 듣기는 그대로 됩니다.
+      </p>
     </div>
 
-    <div id="speechResult" class="feedback hidden"></div>
-    <p id="speechFallback" class="note hidden">
-      이 브라우저에서는 음성 인식(발음 체크)을 지원하지 않아요. Chrome(안드로이드)이나 Safari(iOS 16+)에서 열면 사용할 수 있습니다. 녹음과 듣기는 그대로 됩니다.
-    </p>
-
-    <div class="score-card">
-      <div><strong id="bestScore">—</strong><span>내 최고 일치율</span></div>
-      <div><strong id="doneCount">0</strong><span>완료한 문장</span></div>
-    </div>
-  </div>
-
-  <!-- 문장 목록 -->
-  <div id="tab-list" class="tab-panel hidden">
-    <ul id="sentenceList" class="sentence-list"></ul>
-  </div>
-
-  <div class="bottom-nav">
-    <button id="prevBtn2" class="bn-btn">⏮ 이전</button>
-    <button id="nextBtn2" class="bn-btn primary">다음 문장 ⏭</button>
-  </div>
+    <p id="noSentence" class="empty-note hidden">이 영상에는 문장이 없어요. 자막 파일을 함께 올리면 문장 학습을 할 수 있습니다.</p>
+  </article>
 
   <p class="practice-foot">
     <a id="ytLink" href="https://www.youtube.com/" target="_blank" rel="noopener">유튜브 원본에서 보기 ↗</a>
@@ -224,6 +169,17 @@
   <main id="reviewList" class="card-list"></main>
   <p id="reviewEmpty" class="empty-note hidden">아직 북마크한 문장이 없어요. 연습 중 문장 위 ☆ 버튼을 눌러 모아 두세요.</p>
 </section>
+
+<!-- ============ 문장 목록 시트 ============ -->
+<div id="listSheet" class="sheet hidden">
+  <div class="sheet-body tall">
+    <div class="sheet-head">
+      <h2>문장 목록</h2>
+      <button id="listClose" class="ghost-btn small" aria-label="닫기">✕</button>
+    </div>
+    <ul id="sentenceList" class="sentence-list"></ul>
+  </div>
+</div>
 
 <!-- ============ 내 영상 추가 ============ -->
 <div id="addSheet" class="sheet hidden">
@@ -246,7 +202,7 @@
   </div>
 </div>
 
-<script src="data.js?v=10"></script>
-<script src="app.js?v=10"></script>
+<script src="data.js?v=11"></script>
+<script src="app.js?v=11"></script>
 </body>
 </html>
