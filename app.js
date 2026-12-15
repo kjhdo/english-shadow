@@ -1291,19 +1291,224 @@ window.addEventListener("unhandledrejection", function (e) {
     renderVocabQuestion();
   }
 
-  function makeVocabQuestion(it, all) {
-    const dir = VB.answered % 2 === 0 ? "ko2en" : "en2ko";
-    const field = dir === "ko2en" ? "expr" : "meaning";
-    let others = all.filter((x) => x.key !== it.key && x[field] && x[field] !== it[field]);
-    if (others.length < 3) others = all.filter((x) => x.key !== it.key);
-    const picks = [];
-    shuffle(others).forEach((x) => {
-      if (picks.length >= 3) return;
-      if (picks.filter((y) => y[field] === x[field]).length) return;
-      picks.push(x);
+  /* ---------------- 단어장 퀴즈: 직접 입력 채점 (v18) ---------------- */
+  const VQ_HINT_MAX = 2; // 힌트는 단어 첫 글자 → 앞 두 글자까지
+
+  /* 모바일 타이핑 배려: 대소문자·앞뒤/연속 공백·아포스트로피·하이픈·문장부호 차이는 무시 */
+  function normTyped(s) {
+    return String(s == null ? "" : s)
+      .toLowerCase()
+      .replace(/[\u2018\u2019\u02bc\u0060\u00b4']/g, "")
+      .replace(/[-\u2010\u2011\u2012\u2013\u2014]/g, " ")
+      .replace(/[.,!?;:"\u201c\u201d\u2026()\[\]{}]/g, "")
+      .replace(/\s+/g, " ")
+      .trim();
+  }
+
+  /* 힌트: 단어마다 앞 level글자만 남기고 나머지는 _ (예: t____ n_ g___) */
+  function hintMask(expr, level) {
+    return String(expr).split(" ").map(function (w) {
+      const reveal = Math.min(level, w.length);
+      return w.slice(0, reveal) + new Array(Math.max(0, w.length - reveal) + 1).join("_");
+    }).join(" ");
+  }
+
+  function hintText(q) {
+    return "힌트 " + q.hint + "단계 · " + hintMask(q.it.expr, q.hint);
+  }
+
+  /* 오답이 아주 가까울 때만 알려 주는 글자 차이 수 */
+  function charDiff(a, b) {
+    const s = String(a), t = String(b);
+    const dp = [];
+    for (let i = 0; i <= s.length; i++) dp.push([i]);
+    for (let j = 0; j <= t.length; j++) dp[0][j] = j;
+    for (let i = 1; i <= s.length; i++) {
+      for (let j = 1; j <= t.length; j++) {
+        dp[i][j] = Math.min(
+          dp[i - 1][j] + 1,
+          dp[i][j - 1] + 1,
+          dp[i - 1][j - 1] + (s.charAt(i - 1) === t.charAt(j - 1) ? 0 : 1)
+        );
+      }
+    }
+    return dp[s.length][t.length];
+  }
+
+  /* 빈칸을 정답으로 채운 예문 조각 */
+  function filledBlank(it) {
+    const frag = document.createDocumentFragment();
+    String(it.blank || "").split("____").forEach(function (part, k) {
+      if (k > 0) {
+        const m = document.createElement("mark");
+        m.className = "vq-fill";
+        m.textContent = it.expr;
+        frag.appendChild(m);
+      }
+      frag.appendChild(document.createTextNode(part));
     });
-    const opts = picks.concat([it]).map((x) => ({ it: x, text: x[field], correct: x.key === it.key }));
-    return { it: it, dir: dir, options: shuffle(opts), answered: false };
+    return frag;
+  }
+
+  function filledText(it) {
+    const b = String(it.blank || "");
+    return b.indexOf("____") >= 0 ? b.replace("____", it.expr) : b;
+  }
+
+  function vqNote(msg, cls) {
+    const n = $("vocabNote");
+    if (!n) return;
+    clearTimeout(VB.noteTimer);
+    if (!msg) {
+      n.textContent = "";
+      n.className = "vq-note hidden";
+      return;
+    }
+    n.textContent = msg;
+    n.className = "vq-note" + (cls ? " " + cls : "");
+    if (cls === "warn") {
+      VB.noteTimer = setTimeout(function () {
+        const q = VB.q;
+        if (q && q.hint) {
+          n.textContent = hintText(q);
+          n.className = "vq-note";
+        } else {
+          n.textContent = "";
+          n.className = "vq-note hidden";
+        }
+      }, 1600);
+    }
+  }
+
+  function nextVocabQuestion() {
+    VB.qi++;
+    renderVocabQuestion();
+    window.scrollTo(0, 0);
+  }
+
+  function applyVocabHint() {
+    const q = VB.q;
+    if (!q || q.answered) return;
+    if (q.hint >= VQ_HINT_MAX) {
+      vqNote("힌트는 " + VQ_HINT_MAX + "단계까지예요. 더 모르겠으면 ‘정답 보기’를 누르세요.", "warn");
+      return;
+    }
+    q.hint++;
+    vqNote(hintText(q), "hint");
+    const btn = $("vocabHint");
+    if (btn && q.hint >= VQ_HINT_MAX) {
+      btn.disabled = true;
+      btn.textContent = "💡 힌트 (끝)";
+    }
+  }
+
+  function gradeVocab(source) {
+    const q = VB.q;
+    if (!q || q.answered) return;
+    const it = q.it;
+    const input = $("vocabInput");
+    const typed = input ? input.value : "";
+    const shown = source === "show";
+
+    if (!shown && !normTyped(typed)) {
+      vqNote("빈칸에 들어갈 영어 표현을 입력해 주세요.", "warn");
+      if (input) {
+        input.classList.remove("warn");
+        void input.offsetWidth;
+        input.classList.add("warn");
+      }
+      return;
+    }
+
+    vqNote("");
+    q.answered = true;
+    const correct = !shown && normTyped(typed) === normTyped(it.expr);
+
+    recordVocabAnswer(it, correct);
+    VB.answered++;
+    if (correct) VB.right++;
+    else VB.missed.push(it);
+
+    const sc = document.querySelector("#vocabQuiz .vq-score");
+    if (sc) sc.textContent = "맞힌 " + VB.right;
+
+    if (input) {
+      input.readOnly = true;
+      input.classList.remove("warn");
+      input.classList.add(correct ? "ok" : "bad");
+    }
+    ["vocabSubmit", "vocabHint", "vocabShow"].forEach(function (id) {
+      const b = $(id);
+      if (b) b.disabled = true;
+    });
+
+    const fb = document.createElement("div");
+    fb.className = "vq-feedback " + (correct ? "ok" : "bad");
+
+    const title = document.createElement("p");
+    title.className = "vq-fb-title";
+    title.textContent = correct ? "✓ 정답!" : shown ? "✗ 정답을 봤어요" : "✗ 아쉬워요";
+    fb.appendChild(title);
+
+    if (!correct && !shown) {
+      const mine = document.createElement("p");
+      mine.className = "vq-fb-typed";
+      mine.textContent = "내 입력 · “" + typed.trim() + "”";
+      const diff = charDiff(normTyped(typed), normTyped(it.expr));
+      if (diff <= 2) mine.textContent += " (철자 " + diff + "글자 차이)";
+      fb.appendChild(mine);
+    }
+
+    const ans = document.createElement("p");
+    ans.className = "vq-fb-ans";
+    const b2 = document.createElement("b");
+    b2.textContent = it.expr;
+    ans.appendChild(b2);
+    if (it.pos) {
+      const pos = document.createElement("span");
+      pos.className = "vc-pos";
+      pos.textContent = it.pos;
+      ans.appendChild(pos);
+    }
+    ans.appendChild(document.createTextNode(" — " + it.meaning));
+    fb.appendChild(ans);
+
+    const sent = document.createElement("p");
+    sent.className = "vq-fb-sent";
+    sent.appendChild(filledBlank(it));
+    fb.appendChild(sent);
+
+    const acts = document.createElement("div");
+    acts.className = "vq-fb-acts";
+    const spk1 = document.createElement("button");
+    spk1.type = "button";
+    spk1.className = "vq-spk";
+    spk1.setAttribute("aria-label", "정답 표현 발음 듣기: " + it.expr);
+    spk1.textContent = "🔊 표현";
+    spk1.addEventListener("click", function () { speak(it.expr, it.lang); });
+    acts.appendChild(spk1);
+    const spk2 = document.createElement("button");
+    spk2.type = "button";
+    spk2.className = "vq-spk";
+    spk2.setAttribute("aria-label", "예문 전체 발음 듣기");
+    spk2.textContent = "🔊 예문";
+    spk2.addEventListener("click", function () { speak(filledText(it), it.lang); });
+    acts.appendChild(spk2);
+    fb.appendChild(acts);
+
+    $("vocabQuiz").appendChild(fb);
+
+    const next = document.createElement("button");
+    next.className = "wide-btn accent vq-next";
+    next.textContent = VB.qi + 1 >= VB.queue.length ? "결과 보기" : "다음 문제 →";
+    next.addEventListener("click", nextVocabQuestion);
+    $("vocabQuiz").appendChild(next);
+
+    setTimeout(function () {
+      const r = fb.getBoundingClientRect();
+      if (r.bottom > window.innerHeight - 8) fb.scrollIntoView({ block: "end", behavior: "smooth" });
+    }, 60);
+    stats();
   }
 
   function renderVocabQuestion() {
@@ -1313,8 +1518,7 @@ window.addEventListener("unhandledrejection", function (e) {
     if (VB.qi >= VB.queue.length) { renderVocabSummary(); return; }
 
     const it = VB.queue[VB.qi];
-    VB.q = makeVocabQuestion(it, allVocabItems());
-    const q = VB.q;
+    VB.q = { it: it, answered: false, hint: 0 };
 
     const head = document.createElement("div");
     head.className = "vq-head";
@@ -1332,24 +1536,22 @@ window.addEventListener("unhandledrejection", function (e) {
     card.className = "vq-card";
     const label = document.createElement("p");
     label.className = "vq-label";
-    label.textContent = q.dir === "ko2en" ? "뜻에 맞는 표현을 고르세요" : "이 표현의 뜻을 고르세요";
+    label.textContent = "뜻에 맞는 영어 표현을 직접 입력하세요";
     card.appendChild(label);
 
-    if (q.dir === "ko2en") {
-      const main = document.createElement("p");
-      main.className = "vq-main ko";
-      main.textContent = it.meaning;
-      card.appendChild(main);
-    } else {
-      const row = document.createElement("div");
-      row.className = "vq-main-row";
-      const main = document.createElement("p");
-      main.className = "vq-main en";
-      main.textContent = it.expr;
-      row.appendChild(main);
-      row.appendChild(speakBtn(it.expr, it.lang, "big"));
-      card.appendChild(row);
+    const meanRow = document.createElement("div");
+    meanRow.className = "vq-mean-row";
+    const main = document.createElement("p");
+    main.className = "vq-main ko";
+    main.textContent = it.meaning;
+    meanRow.appendChild(main);
+    if (it.pos) {
+      const badge = document.createElement("span");
+      badge.className = "vq-pos";
+      badge.textContent = it.pos;
+      meanRow.appendChild(badge);
     }
+    card.appendChild(meanRow);
 
     const ex = document.createElement("p");
     ex.className = "vq-ex";
@@ -1358,62 +1560,60 @@ window.addEventListener("unhandledrejection", function (e) {
     card.appendChild(ex);
     panel.appendChild(card);
 
-    const opts = document.createElement("div");
-    opts.className = "vq-opts";
-    q.options.forEach((o) => {
-      const b = document.createElement("button");
-      b.type = "button";
-      b.className = "vq-opt" + (q.dir === "ko2en" ? " en" : " ko");
-      b.textContent = o.text;
-      b.addEventListener("click", () => answerVocab(o));
-      opts.appendChild(b);
+    const row = document.createElement("div");
+    row.className = "vq-input-row";
+    const input = document.createElement("input");
+    input.id = "vocabInput";
+    input.type = "text";
+    input.className = "vq-input";
+    input.autocomplete = "off";
+    input.setAttribute("autocapitalize", "none");
+    input.setAttribute("autocorrect", "off");
+    input.setAttribute("spellcheck", "false");
+    input.setAttribute("enterkeyhint", "done");
+    input.placeholder = "빈칸에 들어갈 영어 표현 입력";
+    input.setAttribute("aria-label", "빈칸에 들어갈 영어 표현 입력");
+    row.appendChild(input);
+
+    const submit = document.createElement("button");
+    submit.type = "button";
+    submit.id = "vocabSubmit";
+    submit.className = "vq-submit";
+    submit.textContent = "확인";
+    submit.addEventListener("click", function () { gradeVocab("input"); });
+    row.appendChild(submit);
+    panel.appendChild(row);
+
+    input.addEventListener("keydown", function (e) {
+      if (e.key !== "Enter") return;
+      e.preventDefault();
+      if (e.isComposing || e.repeat) return;
+      if (VB.q && VB.q.answered) { nextVocabQuestion(); return; }
+      gradeVocab("input");
     });
-    panel.appendChild(opts);
-  }
 
-  function answerVocab(opt) {
-    const q = VB.q;
-    if (!q || q.answered) return;
-    q.answered = true;
-    const correct = !!opt.correct;
+    const tools = document.createElement("div");
+    tools.className = "vq-tools";
+    const hint = document.createElement("button");
+    hint.type = "button";
+    hint.id = "vocabHint";
+    hint.className = "wide-btn vq-tool";
+    hint.textContent = "💡 힌트";
+    hint.addEventListener("click", applyVocabHint);
+    tools.appendChild(hint);
+    const show = document.createElement("button");
+    show.type = "button";
+    show.id = "vocabShow";
+    show.className = "wide-btn vq-tool";
+    show.textContent = "정답 보기";
+    show.addEventListener("click", function () { gradeVocab("show"); });
+    tools.appendChild(show);
+    panel.appendChild(tools);
 
-    const btns = Array.from(document.querySelectorAll("#vocabQuiz .vq-opt"));
-    btns.forEach((b, i) => {
-      b.disabled = true;
-      if (q.options[i].correct) b.classList.add("ok");
-      else if (q.options[i] === opt) b.classList.add("bad");
-    });
-
-    recordVocabAnswer(q.it, correct);
-    VB.answered++;
-    if (correct) VB.right++;
-    else VB.missed.push(q.it);
-
-    const sc = document.querySelector("#vocabQuiz .vq-score");
-    if (sc) sc.textContent = "맞힌 " + VB.right;
-
-    const fb = document.createElement("div");
-    fb.className = "vq-feedback " + (correct ? "ok" : "bad");
-    const t = document.createElement("p");
-    t.className = "vq-fb-title";
-    t.textContent = correct ? "✓ 정답!" : "✗ 아쉬워요";
-    fb.appendChild(t);
-    const ans = document.createElement("p");
-    ans.className = "vq-fb-ans";
-    const b2 = document.createElement("b");
-    b2.textContent = q.it.expr;
-    ans.appendChild(b2);
-    ans.appendChild(document.createTextNode(" — " + q.it.meaning));
-    fb.appendChild(ans);
-    fb.appendChild(speakBtn(q.it.expr, q.it.lang));
-    $("vocabQuiz").appendChild(fb);
-
-    const next = document.createElement("button");
-    next.className = "wide-btn accent vq-next";
-    next.textContent = VB.qi + 1 >= VB.queue.length ? "결과 보기" : "다음 문제 →";
-    next.addEventListener("click", () => { VB.qi++; renderVocabQuestion(); window.scrollTo(0, 0); });
-    $("vocabQuiz").appendChild(next);
-    stats();
+    const note = document.createElement("p");
+    note.id = "vocabNote";
+    note.className = "vq-note hidden";
+    panel.appendChild(note);
   }
 
   function renderVocabSummary() {
