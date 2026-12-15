@@ -397,6 +397,20 @@ window.addEventListener("unhandledrejection", function (e) {
 
   function onState(e) {
     S.playing = e.data === window.YT.PlayerState.PLAYING;
+    if (S.playing) {
+      const s = cur();
+      if (s && S.segEnd == null) {
+        S.segStart = s.start;
+        S.segEnd = s.end;
+        try { S.player.setPlaybackRate(S.rate); } catch (err) {}
+        try {
+          const t = S.player.getCurrentTime();
+          if (t < s.start - 0.5 || t >= s.end - 0.1) {
+            S.player.seekTo(s.start, true);
+          }
+        } catch (err) {}
+      }
+    }
     setPlayLabel();
   }
 
@@ -425,9 +439,11 @@ window.addEventListener("unhandledrejection", function (e) {
       const within = Math.min(1, Math.max(0, (t - a) / Math.max(0.2, b - a)));
       $("sentenceProgress").style.width = (within * 100).toFixed(1) + "%";
 
-      if (S.segEnd != null && t >= S.segEnd - 0.04) {
+      const endBound = S.segEnd != null ? S.segEnd : s.end;
+      const startBound = S.segEnd != null ? S.segStart : s.start;
+      if (S.playing && t >= endBound - 0.04) {
         if (S.loop) {
-          try { S.player.seekTo(S.segStart + 0.01, true); S.player.playVideo(); } catch (e) {}
+          try { S.player.seekTo(startBound + 0.01, true); S.player.playVideo(); } catch (e) {}
         } else {
           try { S.player.pauseVideo(); } catch (e) {}
           S.segEnd = null;

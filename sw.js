@@ -1,11 +1,11 @@
 /* 셰도우 서비스 워커 — 셸은 캐시, 문서는 네트워크 우선(업데이트가 바로 반영되도록) */
-const CACHE = "shadow-v11";
+const CACHE = "shadow-v12";
 const SHELL = [
   "./",
   "./index.html",
-  "./styles.css?v=11",
-  "./app.js?v=11",
-  "./data.js?v=11",
+  "./styles.css?v=12",
+  "./app.js?v=12",
+  "./data.js?v=12",
   "./manifest.json",
   "./icons/icon-192.png",
   "./icons/icon-512.png"
