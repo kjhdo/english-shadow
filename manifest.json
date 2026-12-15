@@ -1,7 +1,7 @@
 {
-  "name": "셰도우 — 영어 리스닝·쉐도잉",
-  "short_name": "셰도우",
-  "description": "유튜브 영상으로 문장 단위 리스닝 퀴즈와 쉐도잉을 연습하는 개인용 웹앱",
+  "name": "FluentLab — 쉐도잉 · 단어장 · 약점 훈련",
+  "short_name": "FluentLab",
+  "description": "유튜브 영상으로 듣고 따라 말하고, 핵심 표현을 단어장에 담고, 수업 피드백에서 뽑은 약점을 드릴로 고치는 개인용 영어 학습 웹앱",
   "lang": "ko",
   "start_url": "./index.html",
   "scope": "./",

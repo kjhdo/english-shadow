@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1">
-<title>셰도우 — 영어 리스닝·쉐도잉 연습</title>
-<meta name="description" content="유튜브 영상으로 듣고 → 자막 확인 → 따라 말하기를 한 화면에서 반복하는 개인용 영어 학습 웹앱">
+<title>FluentLab — 쉐도잉 · 단어장 · 약점 훈련</title>
+<meta name="description" content="유튜브 영상으로 듣고 → 자막 확인 → 따라 말하기, 핵심 표현 단어장, 링글 피드백에서 뽑은 약점 훈련을 한 앱에서 도는 개인용 영어 학습 웹앱">
 <meta name="theme-color" content="#0b0e14">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="셰도우">
+<meta name="apple-mobile-web-app-title" content="FluentLab">
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
 <link rel="icon" href="icons/icon-192.png">
-<link rel="stylesheet" href="styles.css?v=18">
+<link rel="stylesheet" href="styles.css?v=21">
 </head>
 <body>
 
@@ -22,8 +22,8 @@
     <div class="brand">
       <span class="brand-dot"></span>
       <div>
-        <h1>셰도우</h1>
-        <p>듣고, 따라 말하고, 한 문장씩</p>
+        <h1>FluentLab</h1>
+        <p>듣고, 따라 말하고, 약점을 고친다</p>
       </div>
     </div>
     <button id="openAdd" class="ghost-btn" aria-label="내 영상 추가">＋</button>
@@ -197,6 +197,21 @@
   <main id="vocabList" class="card-list hidden"></main>
 </section>
 
+<!-- ============ 약점 훈련 ============ -->
+<section id="weak" class="view hidden">
+  <header class="app-head">
+    <div class="brand">
+      <span class="brand-dot"></span>
+      <div>
+        <h1>약점 훈련</h1>
+        <p>수업 피드백으로 만든 5분 드릴</p>
+      </div>
+    </div>
+  </header>
+  <main id="weakMenu" class="weak-menu"></main>
+  <div id="weakStage" class="weak-stage hidden"></div>
+</section>
+
 <!-- ============ 문장 목록 시트 ============ -->
 <div id="listSheet" class="sheet hidden">
   <div class="sheet-body tall">
@@ -229,7 +244,22 @@
   </div>
 </div>
 
-<script src="data.js?v=18"></script>
-<script src="app.js?v=18"></script>
+<!-- ============ 하단 탭 ============ -->
+<nav id="tabbar" class="tabbar" aria-label="주요 화면">
+  <button class="tab-btn on" id="tabHome" data-view="home" type="button" aria-label="영상 쉐도잉">
+    <span class="tab-ico" aria-hidden="true">🎬</span><b>영상 쉐도잉</b>
+  </button>
+  <button class="tab-btn" id="tabVocab" data-view="vocab" type="button" aria-label="단어장">
+    <span class="tab-ico" aria-hidden="true">📚</span><b>단어장</b>
+  </button>
+  <button class="tab-btn" id="tabWeak" data-view="weak" type="button" aria-label="약점 훈련">
+    <span class="tab-ico" aria-hidden="true">🎯</span><b>약점 훈련</b>
+  </button>
+</nav>
+
+<script src="data.js?v=21"></script>
+<script src="weakness-data.js?v=21"></script>
+<script src="app.js?v=21"></script>
+<script src="weakness.js?v=21"></script>
 </body>
 </html>

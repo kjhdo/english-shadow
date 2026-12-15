@@ -160,9 +160,20 @@ window.addEventListener("unhandledrejection", function (e) {
   const curChunks = () => chunksOf(cur());
 
   /* ---------------- 화면 전환 ---------------- */
+  const TAB_VIEWS = ["home", "vocab", "weak"];
+
   function show(view) {
-    ["home", "practice", "review", "vocab"].forEach((v) => $(v).classList.toggle("hidden", v !== view));
+    ["home", "practice", "review", "vocab", "weak"].forEach((v) => $(v).classList.toggle("hidden", v !== view));
+    document.body.classList.toggle("with-tabs", TAB_VIEWS.indexOf(view) >= 0);
+    Array.from(document.querySelectorAll(".tab-btn")).forEach((b) => b.classList.toggle("on", b.dataset.view === view));
+    if (view !== "weak" && window.WEAKUI) window.WEAKUI.blur();
     window.scrollTo(0, 0);
+  }
+
+  function openWeak() {
+    if (window.WEAKUI) window.WEAKUI.blur();
+    show("weak");
+    if (window.WEAKUI) window.WEAKUI.render();
   }
 
   /* ---------------- 홈 ---------------- */
@@ -1831,6 +1842,9 @@ window.addEventListener("unhandledrejection", function (e) {
     $("reviewBack").addEventListener("click", () => { show("home"); renderHome(); });
 
     $("openVocab").addEventListener("click", openVocab);
+    $("tabHome").addEventListener("click", () => { if (window.WEAKUI) window.WEAKUI.blur(); show("home"); renderHome(); });
+    $("tabVocab").addEventListener("click", () => { if (window.WEAKUI) window.WEAKUI.blur(); openVocab(); });
+    $("tabWeak").addEventListener("click", openWeak);
     $("vocabBack").addEventListener("click", () => { show("home"); renderHome(); });
     $("tabMine").addEventListener("click", () => { if (VB.scope !== "mine") { VB.scope = "mine"; refreshVocab(); } });
     $("tabAll").addEventListener("click", () => { if (VB.scope !== "all") { VB.scope = "all"; refreshVocab(); } });
@@ -1954,6 +1968,7 @@ window.addEventListener("unhandledrejection", function (e) {
   document.addEventListener("DOMContentLoaded", () => {
     renderHome();
     bind();
+    show("home");
     setCurtain(true);
     window.__shadow = S;
     if ("serviceWorker" in navigator) {
