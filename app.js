@@ -389,7 +389,8 @@ window.addEventListener("unhandledrejection", function (e) {
     try { S.player.setOption("captions", "track", {}); } catch (e) {}
     const s = cur();
     if (s) {
-      S.segEnd = null;
+      S.segStart = s.start;
+      S.segEnd = s.end;
       try { S.player.seekTo(Math.max(0, s.start - 0.3), true); } catch (e) {}
     }
     tickStart();
@@ -441,7 +442,9 @@ window.addEventListener("unhandledrejection", function (e) {
 
       const endBound = S.segEnd != null ? S.segEnd : s.end;
       const startBound = S.segEnd != null ? S.segStart : s.start;
-      if (S.playing && t >= endBound - 0.04) {
+      const st = S.player.getPlayerState ? S.player.getPlayerState() : -1;
+      const isPlaying = S.playing || st === 1;
+      if (isPlaying && t >= endBound - 0.04) {
         if (S.loop) {
           try { S.player.seekTo(startBound + 0.01, true); S.player.playVideo(); } catch (e) {}
         } else {

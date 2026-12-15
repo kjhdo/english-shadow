@@ -1,11 +1,11 @@
 /* 셰도우 서비스 워커 — 셸은 캐시, 문서는 네트워크 우선(업데이트가 바로 반영되도록) */
-const CACHE = "shadow-v12";
+const CACHE = "shadow-v13";
 const SHELL = [
   "./",
   "./index.html",
-  "./styles.css?v=12",
-  "./app.js?v=12",
-  "./data.js?v=12",
+  "./styles.css?v=13",
+  "./app.js?v=13",
+  "./data.js?v=13",
   "./manifest.json",
   "./icons/icon-192.png",
   "./icons/icon-512.png"
@@ -29,7 +29,7 @@ self.addEventListener("fetch", (e) => {
   if (url.origin !== location.origin) return; // 유튜브 등 외부 요청은 그대로
 
   e.respondWith(
-    fetch(req)
+    fetch(req, { cache: "no-cache" })
       .then((res) => {
         const copy = res.clone();
         caches.open(CACHE).then((c) => c.put(req, copy)).catch(() => {});
