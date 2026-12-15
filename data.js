@@ -3,6 +3,450 @@
    accent: US(미국식) / UK(영국식) — 홈 필터와 발음 체크 언어(en-US / en-GB)에 쓰입니다. */
 window.VIDEOS = [
   {
+    "id": "ted-movement",
+    "date": "2026-12-16",
+    "videoId": "V74AxCqOTvg",
+    "title": "TED: 움직임을 시작하는 법 (데릭 시버스)",
+    "channel": "TED · Derek Sivers",
+    "level": "중급",
+    "topic": "TED · 리더십과 첫 추종자",
+    "accent": "US",
+    "duration": 175,
+    "desc": "혼자 춤추는 괴짜를 리더로 만드는 건 첫 번째 추종자다. 또렷한 미국식 발음과 실전 구어체 표현이 가득한 3분 TED 명강연입니다.",
+    "sentences": [
+      {
+        "start": 16.06,
+        "end": 20.67,
+        "en": "Ladies and gentlemen, at TED we talk a lot about leadership and how to make a movement.",
+        "ko": "신사 숙녀 여러분, TED에서 우리는 리더십과 어떻게 사회의 움직임을 만드는지에 대해 많이 이야기합니다.",
+        "tip": "talk a lot about ~ = ~에 대해 많이 이야기하다. movement는 물리적 움직임뿐 아니라 유행·캠페인·사회적 흐름을 뜻합니다.",
+        "chunks": [
+          {
+            "start": 16.06,
+            "end": 17.4,
+            "en": "Ladies and gentlemen,"
+          },
+          {
+            "start": 17.4,
+            "end": 19.07,
+            "en": "at TED we talk a lot about leadership"
+          },
+          {
+            "start": 19.09,
+            "end": 20.67,
+            "en": "and how to make a movement."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "talk a lot about",
+            "meaning": "~에 대해 많이 이야기하다",
+            "pos": "구동사",
+            "blank": "Ladies and gentlemen, at TED we ____ leadership and how to make a movement."
+          },
+          {
+            "expr": "make a movement",
+            "meaning": "움직임·흐름을 만들다",
+            "pos": "구문",
+            "blank": "Ladies and gentlemen, at TED we talk a lot about leadership and how to ____."
+          }
+        ]
+      },
+      {
+        "start": 20.7,
+        "end": 26.24,
+        "en": "So let's watch a movement happen, start to finish, in under three minutes and dissect some lessons from it.",
+        "ko": "그럼 3분도 안 되는 시간 동안 움직임이 처음부터 끝까지 일어나는 걸 지켜보고, 거기서 교훈을 몇 가지 짚어 봅시다.",
+        "tip": "start to finish = 처음부터 끝까지. in under + 시간 = ~ 이내에 / ~도 안 되는 시간에.",
+        "chunks": [
+          {
+            "start": 20.7,
+            "end": 23.11,
+            "en": "So let's watch a movement happen, start to finish,"
+          },
+          {
+            "start": 23.14,
+            "end": 24.38,
+            "en": "in under three minutes"
+          },
+          {
+            "start": 24.4,
+            "end": 26.24,
+            "en": "and dissect some lessons from it."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "start to finish",
+            "meaning": "처음부터 끝까지",
+            "pos": "숙어",
+            "blank": "So let's watch a movement happen, ____, in under three minutes and dissect some lessons from it."
+          },
+          {
+            "expr": "in under three minutes",
+            "meaning": "3분도 안 되는 시간에",
+            "pos": "구문",
+            "blank": "So let's watch a movement happen, start to finish, ____ and dissect some lessons from it."
+          }
+        ]
+      },
+      {
+        "start": 26.26,
+        "end": 31.06,
+        "en": "First, of course you know, a leader needs the guts to stand out and be ridiculed.",
+        "ko": "먼저 아시다시피, 리더에겐 남들 눈에 띄고 조롱당할 배짱이 필요합니다.",
+        "tip": "guts = 배짱·용기(구어체에서 복수형으로 자주 씀). stand out = 두드러지다, 튀다.",
+        "chunks": [
+          {
+            "start": 26.26,
+            "end": 27.62,
+            "en": "First, of course you know,"
+          },
+          {
+            "start": 27.64,
+            "end": 29.4,
+            "en": "a leader needs the guts"
+          },
+          {
+            "start": 29.4,
+            "end": 31.06,
+            "en": "to stand out and be ridiculed."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "need the guts",
+            "meaning": "배짱·용기가 필요하다",
+            "pos": "구문",
+            "blank": "First, of course you know, a leader ____s to stand out and be ridiculed."
+          },
+          {
+            "expr": "stand out",
+            "meaning": "눈에 띄다, 튀다",
+            "pos": "구동사",
+            "blank": "First, of course you know, a leader needs the guts to ____ and be ridiculed."
+          }
+        ]
+      },
+      {
+        "start": 34.55,
+        "end": 39.24,
+        "en": "Here's his first follower with a crucial role; he's going to show everyone else how to follow.",
+        "ko": "결정적 역할을 하는 첫 번째 추종자가 나왔습니다. 그가 다른 모든 사람에게 어떻게 따라 하는지 보여줄 겁니다.",
+        "tip": "crucial role = 결정적인 역할. going to는 회화에서 gonna처럼 짧게 연음됩니다.",
+        "chunks": [
+          {
+            "start": 34.55,
+            "end": 36.91,
+            "en": "Here's his first follower with a crucial role;"
+          },
+          {
+            "start": 36.93,
+            "end": 39.24,
+            "en": "he's going to show everyone else how to follow."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "crucial role",
+            "meaning": "결정적인 역할",
+            "pos": "명사구",
+            "blank": "Here's his first follower with a ____; he's going to show everyone else how to follow."
+          },
+          {
+            "expr": "everyone else",
+            "meaning": "다른 모든 사람들",
+            "pos": "대명사구",
+            "blank": "Here's his first follower with a crucial role; he's going to show ____ how to follow."
+          }
+        ]
+      },
+      {
+        "start": 39.26,
+        "end": 45.24,
+        "en": "Now, notice that the leader embraces him as an equal. Now it's not about the leader anymore; it's about them, plural.",
+        "ko": "자, 리더가 그를 동등한 동료로 받아들이는 걸 보세요. 이제는 더 이상 리더 혼자만의 일이 아니라, 그들 즉 여럿의 이야기입니다.",
+        "tip": "embrace A as an equal = A를 동등한 존재로 포용하다. not ~ anymore = 더 이상 ~이 아니다.",
+        "chunks": [
+          {
+            "start": 39.26,
+            "end": 41.82,
+            "en": "Now, notice that the leader embraces him as an equal."
+          },
+          {
+            "start": 41.84,
+            "end": 43.78,
+            "en": "Now it's not about the leader anymore;"
+          },
+          {
+            "start": 43.81,
+            "end": 45.24,
+            "en": "it's about them, plural."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "as an equal",
+            "meaning": "동등한 사람으로",
+            "pos": "구문",
+            "blank": "Now, notice that the leader embraces him ____. Now it's not about the leader anymore; it's about them, plural."
+          }
+        ]
+      },
+      {
+        "start": 47.84,
+        "end": 53.24,
+        "en": "Now, if you notice that the first follower is actually an underestimated form of leadership in itself.",
+        "ko": "살펴보면, 첫 번째 추종자야말로 사실 그 자체로 과소평가된 형태의 리더십입니다.",
+        "tip": "underestimated = 과소평가된. in itself = 그 자체로.",
+        "chunks": [
+          {
+            "start": 47.84,
+            "end": 49.84,
+            "en": "Now, if you notice that the first follower"
+          },
+          {
+            "start": 49.86,
+            "end": 53.24,
+            "en": "is actually an underestimated form of leadership in itself."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "underestimated",
+            "meaning": "과소평가된",
+            "pos": "형용사",
+            "blank": "Now, if you notice that the first follower is actually an ____ form of leadership in itself."
+          },
+          {
+            "expr": "in itself",
+            "meaning": "그 자체로",
+            "pos": "숙어",
+            "blank": "Now, if you notice that the first follower is actually an underestimated form of leadership ____."
+          }
+        ]
+      },
+      {
+        "start": 53.26,
+        "end": 59.75,
+        "en": "It takes guts to stand out like that. The first follower is what transforms a lone nut into a leader.",
+        "ko": "저렇게 튀어 나오려면 배짱이 필요합니다. 외로운 괴짜를 리더로 바꾸는 건 바로 첫 번째 추종자입니다.",
+        "tip": "It takes + 명사 + to V = ~하려면 ~가 필요하다. transform A into B = A를 B로 탈바꿈시키다. lone nut = 혼자 튀는 괴짜.",
+        "chunks": [
+          {
+            "start": 53.26,
+            "end": 55.24,
+            "en": "It takes guts to stand out like that."
+          },
+          {
+            "start": 55.26,
+            "end": 57.5,
+            "en": "The first follower is what transforms"
+          },
+          {
+            "start": 57.5,
+            "end": 59.75,
+            "en": "a lone nut into a leader."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "It takes guts",
+            "meaning": "배짱이 필요하다",
+            "pos": "구문",
+            "blank": "____ to stand out like that. The first follower is what transforms a lone nut into a leader."
+          },
+          {
+            "expr": "lone nut",
+            "meaning": "외로운 괴짜",
+            "pos": "명사구",
+            "blank": "It takes guts to stand out like that. The first follower is what transforms a ____ into a leader."
+          }
+        ]
+      },
+      {
+        "start": 86.26,
+        "end": 90.48,
+        "en": "Now we've got momentum. This is the tipping point. Now we've got a movement.",
+        "ko": "이제 탄력이 붙었습니다. 여기가 바로 티핑 포인트예요. 이제 하나의 움직임이 됐습니다.",
+        "tip": "get momentum = 추진력·탄력을 얻다. tipping point = 작은 변화가 폭발적으로 번지는 결정적 전환점.",
+        "chunks": [
+          {
+            "start": 86.26,
+            "end": 87.5,
+            "en": "Now we've got momentum."
+          },
+          {
+            "start": 87.5,
+            "end": 88.68,
+            "en": "This is the tipping point."
+          },
+          {
+            "start": 88.7,
+            "end": 90.48,
+            "en": "Now we've got a movement."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "momentum",
+            "meaning": "추진력, 탄력",
+            "pos": "명사",
+            "blank": "Now we've got ____. This is the tipping point. Now we've got a movement."
+          },
+          {
+            "expr": "tipping point",
+            "meaning": "결정적 전환점",
+            "pos": "명사구",
+            "blank": "Now we've got momentum. This is the ____. Now we've got a movement."
+          }
+        ]
+      },
+      {
+        "start": 95.85,
+        "end": 99.61,
+        "en": "So those that were sitting on the fence before now have no reason not to.",
+        "ko": "그래서 아까까지 눈치만 보며 망설이던 사람들도 이제는 합류하지 않을 이유가 없어집니다.",
+        "tip": "sit on the fence = 울타리에 걸터앉아 어느 쪽도 택하지 않고 망설이다·눈치 보다.",
+        "chunks": [
+          {
+            "start": 95.85,
+            "end": 98.08,
+            "en": "So those that were sitting on the fence before"
+          },
+          {
+            "start": 98.1,
+            "end": 99.61,
+            "en": "now have no reason not to."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "sitting on the fence",
+            "meaning": "망설이며 눈치 보는",
+            "pos": "숙어",
+            "blank": "So those that were ____ before now have no reason not to."
+          },
+          {
+            "expr": "have no reason not to",
+            "meaning": "안 할 이유가 없다",
+            "pos": "구문",
+            "blank": "So those that were sitting on the fence before now ____."
+          }
+        ]
+      },
+      {
+        "start": 108.59,
+        "end": 116.18,
+        "en": "So, over the next minute, you'll see all of those that prefer to stick with the crowd because eventually they would be ridiculed for not joining in.",
+        "ko": "그래서 다음 1분 동안은, 결국 합류하지 않으면 오히려 놀림받을 테니까 다수 편에 붙기를 택하는 사람들을 모두 보게 됩니다.",
+        "tip": "stick with the crowd = 대세를 따르다, 무리에 붙어 있다. join in = 함께 어울리다, 동참하다.",
+        "chunks": [
+          {
+            "start": 108.59,
+            "end": 110.11,
+            "en": "So, over the next minute,"
+          },
+          {
+            "start": 110.13,
+            "end": 112.89,
+            "en": "you'll see all of those that prefer to stick with the crowd"
+          },
+          {
+            "start": 112.89,
+            "end": 116.18,
+            "en": "because eventually they would be ridiculed for not joining in."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "stick with the crowd",
+            "meaning": "대세를 따르다",
+            "pos": "숙어",
+            "blank": "So, over the next minute, you'll see all of those that prefer to ____ because eventually they would be ridiculed for not joining in."
+          },
+          {
+            "expr": "joining in",
+            "meaning": "동참하는 것, 합류하는 것",
+            "pos": "구동사",
+            "blank": "So, over the next minute, you'll see all of those that prefer to stick with the crowd because eventually they would be ridiculed for not ____."
+          }
+        ]
+      },
+      {
+        "start": 133.82,
+        "end": 139.78,
+        "en": "Okay, but we might have missed the real lesson here. The biggest lesson, if you noticed -- did you catch it? -- is that leadership is over-glorified.",
+        "ko": "자, 그런데 우리가 진짜 교훈을 놓쳤을 수도 있습니다. 가장 큰 교훈은, 눈치채셨는지 모르겠지만, 리더십이 과도하게 미화된다는 겁니다.",
+        "tip": "might have p.p. = ~했을지도 모른다. did you catch it? = 알아채셨나요? over-glorified = 지나치게 미화된.",
+        "chunks": [
+          {
+            "start": 133.82,
+            "end": 136.34,
+            "en": "Okay, but we might have missed the real lesson here."
+          },
+          {
+            "start": 136.36,
+            "end": 138.24,
+            "en": "The biggest lesson, if you noticed -- did you catch it? --"
+          },
+          {
+            "start": 138.26,
+            "end": 139.78,
+            "en": "is that leadership is over-glorified."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "did you catch it",
+            "meaning": "눈치채셨나요 / 알아들었나요",
+            "pos": "회화표현",
+            "blank": "Okay, but we might have missed the real lesson here. The biggest lesson, if you noticed -- ____? -- is that leadership is over-glorified."
+          },
+          {
+            "expr": "over-glorified",
+            "meaning": "과도하게 미화된",
+            "pos": "형용사",
+            "blank": "Okay, but we might have missed the real lesson here. The biggest lesson, if you noticed -- did you catch it? -- is that leadership is ____."
+          }
+        ]
+      },
+      {
+        "start": 155.64,
+        "end": 161.24,
+        "en": "If you really care about starting a movement, have the courage to follow and show others how to follow.",
+        "ko": "정말로 어떤 움직임을 시작하고 싶다면, 기꺼이 따라 하고 다른 사람들에게도 따르는 법을 보여줄 용기를 가지세요.",
+        "tip": "care about + -ing = ~에 진심이다, ~를 중요하게 여기다. have the courage to V = ~할 용기를 내다.",
+        "chunks": [
+          {
+            "start": 155.64,
+            "end": 158.04,
+            "en": "If you really care about starting a movement,"
+          },
+          {
+            "start": 158.07,
+            "end": 161.24,
+            "en": "have the courage to follow and show others how to follow."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "care about",
+            "meaning": "~에 진심이다, 신경 쓰다",
+            "pos": "구동사",
+            "blank": "If you really ____ starting a movement, have the courage to follow and show others how to follow."
+          },
+          {
+            "expr": "have the courage to",
+            "meaning": "~할 용기가 있다",
+            "pos": "구문",
+            "blank": "If you really care about starting a movement, ____ follow and show others how to follow."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "modernfamily",
     "date": "2026-12-15",
     "videoId": "7Csfr8JoKMA",
