@@ -12,7 +12,7 @@
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
 <link rel="icon" href="icons/icon-192.png">
-<link rel="stylesheet" href="styles.css?v=13">
+<link rel="stylesheet" href="styles.css?v=14">
 </head>
 <body>
 
@@ -106,13 +106,17 @@
       <span id="stepHint" class="step-hint">1 듣기</span>
     </div>
 
-    <!-- 1단계 듣기 -->
-    <div id="listenStage" class="listen-stage">
-      <p class="listen-msg"><span aria-hidden="true">🎧</span> 먼저 귀로 들어보세요</p>
-      <p class="listen-sub">자막 없이 두세 번 듣고, 들리는 대로 따라 말해 보세요.</p>
-      <div class="listen-tools">
-        <button id="replayBtn" class="wide-btn">🔊 다시 듣기</button>
-        <button id="revealBtn" class="wide-btn accent">자막 확인</button>
+    <!-- 1단계 단어 배치(문장 완성) -->
+    <div id="quizStage" class="quiz-stage">
+      <p class="quiz-msg"><span aria-hidden="true">🎧</span> <span id="quizMsg">단어를 순서대로 놓아 문장을 완성하세요</span></p>
+      <p class="quiz-sub" id="quizSub">먼저 귀로 듣고, 들은 순서대로 단어를 놓아 보세요. 다 맞히면 해석과 핵심 표현이 열립니다.</p>
+      <div id="quizAnswer" class="quiz-answer" role="group" aria-label="내가 맞춘 단어"></div>
+      <div id="quizPool" class="quiz-pool" role="group" aria-label="섞인 단어"></div>
+      <div class="quiz-tools" id="quizTools">
+        <button id="quizReplayBtn" class="wide-btn">🔊 다시 듣기</button>
+        <button id="quizHintBtn" class="wide-btn">💡 한 단어 힌트</button>
+        <button id="quizResetBtn" class="wide-btn">초기화</button>
+        <button id="quizAnswerBtn" class="wide-btn accent">정답 보기</button>
       </div>
     </div>
 
@@ -126,7 +130,7 @@
         <span class="tip-label">💡 핵심 표현</span>
         <p id="tipBody" class="tip-body"></p>
       </div>
-      <button id="hideBtn" class="text-btn">자막 가리기</button>
+      <button id="againBtn" class="text-btn">🔁 단어 배치 다시 풀기</button>
     </div>
 
     <div class="progress-track"><div id="sentenceProgress" class="progress-fill"></div></div>
@@ -202,7 +206,7 @@
   </div>
 </div>
 
-<script src="data.js?v=13"></script>
-<script src="app.js?v=13"></script>
+<script src="data.js?v=14"></script>
+<script src="app.js?v=14"></script>
 </body>
 </html>

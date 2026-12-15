@@ -97,6 +97,7 @@ window.addEventListener("unhandledrejection", function (e) {
     segStart: null,
     segEnd: null,
     activeChunk: -1,
+    quiz: null,
     loop: false,
     rate: 1,
     curtain: true,
@@ -496,8 +497,9 @@ window.addEventListener("unhandledrejection", function (e) {
     $("sentenceProgress").style.width = "0%";
 
     if (!s) {
+      S.quiz = null;
       $("noSentence").classList.remove("hidden");
-      $("listenStage").classList.add("hidden");
+      $("quizStage").classList.add("hidden");
       $("captionStage").classList.add("hidden");
       document.querySelector(".speak-block").classList.add("hidden");
       $("nowIndex").textContent = "—";
@@ -515,6 +517,9 @@ window.addEventListener("unhandledrejection", function (e) {
     $("tipBody").textContent = s.tip || "이 문장에는 표현 노트가 없습니다.";
     $("bookmarkBtn").textContent = isBook(v, S.idx) ? "★" : "☆";
 
+    buildQuiz(s);
+    if (!S.quiz || !S.quiz.targets.length) S.revealed = true; /* 배치할 단어가 없으면 바로 자막 확인 */
+    renderQuiz();
     renderChunks();
     renderStage();
     renderSentenceList();
@@ -531,9 +536,200 @@ window.addEventListener("unhandledrejection", function (e) {
   function renderStage() {
     const s = cur();
     if (!s) return;
-    $("listenStage").classList.toggle("hidden", S.revealed);
+    $("quizStage").classList.toggle("hidden", S.revealed);
     $("captionStage").classList.toggle("hidden", !S.revealed);
-    $("stepHint").textContent = S.revealed ? "2 확인 · 3 말하기" : "1 듣기";
+    $("stepHint").textContent = S.revealed ? "2 확인 · 3 말하기" : "1 단어 배치";
+  }
+
+  /* ---------------- 1단계: 단어 배치(문장 완성) ---------------- */
+  function chipText(w) {
+    const t = String(w).replace(/^[^0-9A-Za-z]+/, "").replace(/[^0-9A-Za-z]+$/, "");
+    return t || String(w);
+  }
+
+  function shuffle(arr) {
+    const a = arr.slice();
+    for (let i = a.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      const t = a[i]; a[i] = a[j]; a[j] = t;
+    }
+    return a;
+  }
+
+  function buildQuiz(s) {
+    const layout = [];
+    const targets = [];
+    String((s && s.en) || "").split("/").forEach((seg, si) => {
+      if (si > 0) layout.push({ sep: true });
+      seg.trim().split(/\s+/).filter(Boolean).forEach((w) => {
+        const norm = normWord(w);
+        if (!norm) {
+          if (targets.length) targets[targets.length - 1].raw += " " + w;
+          return;
+        }
+        targets.push({ id: targets.length, raw: w, norm: norm, display: chipText(w) });
+        layout.push({ slot: targets.length - 1 });
+      });
+    });
+
+    let pool = shuffle(targets.map((t) => t.id));
+    if (targets.length > 2) {
+      let tries = 0;
+      while (tries < 4 && pool.every((id, k) => id === k)) {
+        pool = shuffle(pool);
+        tries++;
+      }
+    }
+    S.quiz = { targets: targets, layout: layout, pool: pool, placed: [], solved: false };
+    return S.quiz;
+  }
+
+  function renderQuiz() {
+    const q = S.quiz;
+    const ans = $("quizAnswer");
+    const pool = $("quizPool");
+    if (!q) { ans.innerHTML = ""; pool.innerHTML = ""; return; }
+
+    ans.innerHTML = "";
+    q.layout.forEach((item) => {
+      if (item.sep) {
+        const sep = document.createElement("span");
+        sep.className = "quiz-sep";
+        sep.textContent = "/";
+        sep.setAttribute("aria-hidden", "true");
+        ans.appendChild(sep);
+        return;
+      }
+      const j = item.slot;
+      const t = q.targets[j];
+      const filled = j < q.placed.length;
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = "slot" + (filled ? " filled" : " empty") + (q.solved ? " ok" : "");
+      b.dataset.j = String(j);
+      if (filled) {
+        b.textContent = t.raw;
+        b.setAttribute("aria-label", t.raw + " (누르면 지워집니다)");
+        b.addEventListener("click", () => quizUnplace(j));
+      } else {
+        b.textContent = "_".repeat(Math.min(Math.max(t.display.length, 2), 11));
+        b.setAttribute("aria-label", "빈 칸");
+        b.style.minWidth = Math.min(96, Math.max(30, 12 + t.display.length * 6.4)) + "px";
+      }
+      ans.appendChild(b);
+    });
+    $( "quizMsg" ).textContent = q.solved
+      ? "정답이에요! 해석과 핵심 표현을 확인하세요"
+      : "단어를 순서대로 놓아 문장을 완성하세요";
+    ans.classList.toggle("compact", q.targets.length > 16);
+    $("quizSub").classList.toggle("hidden", q.solved);
+    $("quizTools").classList.toggle("hidden", q.solved);
+
+    pool.innerHTML = "";
+    q.pool.forEach((id) => {
+      const t = q.targets[id];
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = "pool-chip";
+      b.dataset.id = String(id);
+      b.textContent = t.display;
+      b.addEventListener("click", () => quizPlace(id));
+      pool.appendChild(b);
+    });
+    pool.classList.toggle("empty", !q.pool.length);
+    pool.classList.toggle("hidden", q.solved);
+  }
+
+  function flashQuiz(sel, cls, ms) {
+    const el = document.querySelector(sel);
+    if (!el) return;
+    el.classList.add(cls);
+    setTimeout(() => { if (el) el.classList.remove(cls); }, ms || 420);
+  }
+
+  function quizPlace(id) {
+    const q = S.quiz;
+    if (!q || q.solved) return;
+    const j = q.placed.length;
+    if (j >= q.targets.length) return;
+    if (q.pool.indexOf(id) < 0) return;
+    if (q.targets[id].norm !== q.targets[j].norm) {
+      flashQuiz('.pool-chip[data-id="' + id + '"]', "wrong", 420);
+      flashQuiz('.slot[data-j="' + j + '"]', "wrong", 420);
+      return;
+    }
+    q.pool.splice(q.pool.indexOf(id), 1);
+    q.placed.push(id);
+    renderQuiz();
+    if (q.placed.length === q.targets.length) quizComplete(false);
+    else flashQuiz('.slot[data-j="' + (q.placed.length - 1) + '"]', "drop", 320);
+  }
+
+  function quizUnplace(j) {
+    const q = S.quiz;
+    if (!q || q.solved) return;
+    if (!(j >= 0 && j < q.placed.length)) return;
+    const back = q.placed.splice(j);
+    q.pool = q.pool.concat(back);
+    renderQuiz();
+  }
+
+  function quizHint() {
+    const q = S.quiz;
+    if (!q || q.solved) return;
+    const j = q.placed.length;
+    const t = q.targets[j];
+    if (!t) return;
+    const id = q.pool.filter((x) => q.targets[x].norm === t.norm)[0];
+    if (id == null) return;
+    q.pool.splice(q.pool.indexOf(id), 1);
+    q.placed.push(id);
+    renderQuiz();
+    flashQuiz('.slot[data-j="' + j + '"]', "hint", 700);
+    if (q.placed.length === q.targets.length) quizComplete(false);
+  }
+
+  function quizReset() {
+    const q = S.quiz;
+    if (!q || q.solved) return;
+    q.placed = [];
+    q.pool = shuffle(q.targets.map((t) => t.id));
+    renderQuiz();
+  }
+
+  function quizShowAnswer() {
+    const q = S.quiz;
+    if (!q || q.solved) return;
+    q.placed = q.targets.map((t) => t.id);
+    q.pool = [];
+    quizComplete(true);
+  }
+
+  function quizComplete(instant) {
+    const q = S.quiz;
+    if (!q) return;
+    q.solved = true;
+    renderQuiz();
+    markDone();
+    setTimeout(() => {
+      S.revealed = true;
+      renderStage();
+      const el = $("captionStage");
+      if (el && el.getBoundingClientRect().top < 0) {
+        el.scrollIntoView({ behavior: "smooth", block: "center" });
+      }
+    }, instant ? 380 : 680);
+  }
+
+  function restartQuiz() {
+    const s = cur();
+    if (!s) return;
+    buildQuiz(s);
+    S.revealed = false;
+    renderQuiz();
+    renderStage();
+    if (!S.playing) playSentence();
+    window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
   function renderChunks() {
@@ -598,14 +794,6 @@ window.addEventListener("unhandledrejection", function (e) {
     if (!v || !v.sentences.length) return;
     S.idx = (i + v.sentences.length) % v.sentences.length;
     renderSentence(autoplay !== false);
-  }
-
-  function reveal() {
-    const s = cur();
-    if (!s) return;
-    S.revealed = true;
-    markDone();
-    renderStage();
   }
 
   function markDone() {
@@ -977,9 +1165,11 @@ window.addEventListener("unhandledrejection", function (e) {
       if (S.playerReady) { try { S.player.setPlaybackRate(S.rate); } catch (err) {} }
     });
 
-    $("replayBtn").addEventListener("click", playSentence);
-    $("revealBtn").addEventListener("click", reveal);
-    $("hideBtn").addEventListener("click", () => { S.revealed = false; renderStage(); });
+    $("quizReplayBtn").addEventListener("click", playSentence);
+    $("quizHintBtn").addEventListener("click", quizHint);
+    $("quizResetBtn").addEventListener("click", quizReset);
+    $("quizAnswerBtn").addEventListener("click", quizShowAnswer);
+    $("againBtn").addEventListener("click", restartQuiz);
     $("curtainBtn").addEventListener("click", () => setCurtain(!S.curtain));
 
     $("bookmarkBtn").addEventListener("click", () => {

@@ -337,20 +337,84 @@ button { cursor: pointer; border: none; background: none; color: inherit; }
 }
 .step-hint { font-size: 10.5px; font-weight: 800; color: var(--dim); letter-spacing: .2px; }
 
-/* 1단계 */
-.listen-stage {
-  border-radius: 14px;
-  border: 1px dashed rgba(124, 108, 255, .45);
-  background: linear-gradient(160deg, rgba(26, 32, 48, .85), rgba(16, 20, 28, .9));
-  padding: 18px 14px 14px;
-  text-align: center;
-  animation: fadeIn .2s ease-out;
-}
+/* 1단계: 단어 배치 */
+.quiz-stage { animation: fadeIn .2s ease-out; }
 @keyframes fadeIn { from { opacity: 0; transform: scale(.99); } to { opacity: 1; transform: none; } }
-.listen-msg { margin: 0 0 6px; font-size: 15px; font-weight: 800; color: #d6d1ff; }
-.listen-sub { margin: 0 0 14px; font-size: 12px; line-height: 1.6; color: var(--muted); }
-.listen-tools { display: flex; gap: 8px; }
-.listen-tools .wide-btn { flex: 1; padding: 13px 10px; }
+.quiz-msg { margin: 0 0 4px; font-size: 14.5px; font-weight: 800; color: #d6d1ff; }
+.quiz-sub { margin: 0 0 12px; font-size: 11.8px; line-height: 1.6; color: var(--muted); }
+
+.quiz-answer {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 6px;
+  min-height: 54px;
+  padding: 10px;
+  border-radius: 14px;
+  border: 1px dashed rgba(124, 108, 255, .42);
+  background: linear-gradient(160deg, rgba(26, 32, 48, .82), rgba(16, 20, 28, .9));
+}
+.quiz-answer:empty::before {
+  content: "여기에 단어가 쌓입니다";
+  font-size: 11.5px; color: var(--dim);
+}
+
+.slot {
+  display: inline-flex; align-items: center; justify-content: center;
+  padding: 7px 9px; border-radius: 10px;
+  font-size: 13.5px; font-weight: 650; line-height: 1.25;
+  border: 1px solid transparent;
+  transition: background .15s ease, border-color .15s ease, transform .12s ease;
+}
+.slot.empty {
+  color: #4d5768;
+  background: rgba(255, 255, 255, .02);
+  border-color: rgba(124, 108, 255, .22);
+  border-style: dashed;
+  letter-spacing: 1px;
+  overflow: hidden;
+  text-overflow: clip;
+  white-space: nowrap;
+}
+.slot.filled {
+  color: #eef1f7;
+  background: var(--card-2);
+  border-color: var(--line);
+}
+.slot.filled:active { transform: scale(.95); }
+.slot.drop { animation: slotDrop .28s ease-out; }
+@keyframes slotDrop { from { transform: scale(.82); opacity: .4; } to { transform: none; opacity: 1; } }
+.slot.hint { border-color: rgba(124, 108, 255, .7); background: rgba(124, 108, 255, .28); }
+.slot.wrong { border-color: rgba(248, 113, 113, .8); background: rgba(248, 113, 113, .18); animation: shake .32s ease-in-out; }
+@keyframes shake { 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }
+.slot.ok {
+  color: #0b2419;
+  background: rgba(52, 211, 153, .92);
+  border-color: rgba(52, 211, 153, 1);
+}
+
+.quiz-sep { font-size: 13px; font-weight: 800; color: var(--dim); padding: 0 1px; }
+
+.quiz-answer.compact { gap: 5px; padding: 8px; }
+.quiz-answer.compact .slot { font-size: 12.3px; padding: 5px 7px; border-radius: 9px; }
+
+.quiz-pool {
+  display: flex; flex-wrap: wrap; gap: 7px;
+  margin-top: 10px; padding: 10px;
+  min-height: 46px;
+  border-radius: 14px;
+  background: var(--bg-soft);
+  border: 1px solid var(--line);
+}
+.quiz-pool.empty::before { content: "단어를 다 놓았어요"; font-size: 11.5px; color: var(--dim); }
+.pool-chip {
+  padding: 8px 11px; border-radius: 11px;
+  background: var(--card-2); border: 1px solid var(--line);
+  font-size: 13.5px; font-weight: 650; color: #dfe4ee;
+  transition: transform .1s ease, border-color .12s ease, background .12s ease;
+}
+.pool-chip:active { transform: scale(.94); border-color: var(--accent); }
+.pool-chip.wrong { border-color: rgba(248, 113, 113, .8); background: rgba(248, 113, 113, .16); color: #fecaca; animation: shake .32s ease-in-out; }
+
+.quiz-tools { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; }
+.quiz-tools .wide-btn { padding: 11px 8px; font-size: 12.3px; }
 
 /* 2단계 */
 .caption-stage { animation: fadeIn .2s ease-out; }
