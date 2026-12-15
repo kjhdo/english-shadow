@@ -311,9 +311,10 @@ window.addEventListener("unhandledrejection", function (e) {
       body.appendChild(pct);
     }
 
+    const completed = total > 0 && done >= total;
     const cta = document.createElement("button");
     cta.className = "hero-cta";
-    cta.textContent = inProgress ? "이어서 연습하기" : "오늘의 연습 시작";
+    cta.textContent = completed ? "✓ 오늘 완료 · 다시 보기" : (inProgress ? "이어서 연습하기" : "오늘의 연습 시작");
     cta.addEventListener("click", (e) => { e.stopPropagation(); openVideo(v.id); });
     body.appendChild(cta);
 
@@ -558,7 +559,7 @@ window.addEventListener("unhandledrejection", function (e) {
     $("bookmarkBtn").textContent = isBook(v, S.idx) ? "★" : "☆";
 
     buildQuiz(s);
-    if (!S.quiz || !S.quiz.targets.length) S.revealed = true; /* 배치할 단어가 없으면 바로 자막 확인 */
+    if (!S.quiz || !S.quiz.targets.length || isDone(v, S.idx)) S.revealed = true; /* 완료한 문장 또는 단어가 없으면 바로 자막 확인 */
     renderQuiz();
     renderChunks();
     renderStage();
