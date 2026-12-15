@@ -46,6 +46,20 @@ window.VIDEOS = [
             "end": 7.44,
             "en": "and junior congress at noon."
           }
+        ],
+        "vocab": [
+          {
+            "expr": "I'm in",
+            "meaning": "나도 낄게 / 나도 갈게",
+            "pos": "구문",
+            "blank": "____. Okay, well, Alex has a cello lesson at 11 and junior congress at noon."
+          },
+          {
+            "expr": "at noon",
+            "meaning": "정오에, 낮 12시에",
+            "pos": "구문",
+            "blank": "I'm in. Okay, well, Alex has a cello lesson at 11 and junior congress ____."
+          }
         ]
       },
       {
@@ -70,6 +84,20 @@ window.VIDEOS = [
             "end": 19.16,
             "en": "I'm meeting my friend Denise for a drink."
           }
+        ],
+        "vocab": [
+          {
+            "expr": "that's no good",
+            "meaning": "그건 안 돼",
+            "pos": "구문",
+            "blank": "Oh, actually, ____. I'm meeting my friend Denise for a drink."
+          },
+          {
+            "expr": "for a drink",
+            "meaning": "한잔하러",
+            "pos": "구문",
+            "blank": "Oh, actually, that's no good. I'm meeting my friend Denise ____."
+          }
         ]
       },
       {
@@ -84,6 +112,14 @@ window.VIDEOS = [
             "end": 20.56,
             "en": "Denise? Do I know Denise?"
           }
+        ],
+        "vocab": [
+          {
+            "expr": "Do I know",
+            "meaning": "내가 아는 사람인가",
+            "pos": "구문",
+            "blank": "Denise? ____ Denise?"
+          }
         ]
       },
       {
@@ -97,6 +133,14 @@ window.VIDEOS = [
             "start": 20.6,
             "end": 21.88,
             "en": "Yeah. You know my old girlfriend."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "old girlfriend",
+            "meaning": "옛 여자친구",
+            "pos": "표현",
+            "blank": "Yeah. You know my ____."
           }
         ]
       },
@@ -122,6 +166,20 @@ window.VIDEOS = [
             "end": 40.04,
             "en": "for a cosmetics company."
           }
+        ],
+        "vocab": [
+          {
+            "expr": "travels around",
+            "meaning": "돌아다니며 다니다",
+            "pos": "구문",
+            "blank": "So, uh, I guess she ____ selling makeup for a cosmetics company."
+          },
+          {
+            "expr": "cosmetics company",
+            "meaning": "화장품 회사",
+            "pos": "단어",
+            "blank": "So, uh, I guess she travels around selling makeup for a ____."
+          }
         ]
       },
       {
@@ -135,6 +193,14 @@ window.VIDEOS = [
             "start": 40.2,
             "end": 41.28,
             "en": "She's in town for a week."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "in town",
+            "meaning": "이 도시에 와 있다",
+            "pos": "구문",
+            "blank": "She's ____ for a week."
           }
         ]
       },
@@ -154,6 +220,20 @@ window.VIDEOS = [
             "start": 41.99,
             "end": 43.24,
             "en": "like a door to door salesman?"
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "door to door",
+            "meaning": "집집마다 찾아다니는",
+            "pos": "표현",
+            "blank": "You mean she's like a ____ salesman?"
+          },
+          {
+            "expr": "You mean",
+            "meaning": "그러니까 ~라는 거야?",
+            "pos": "구문",
+            "blank": "____ she's like a door to door salesman?"
           }
         ]
       },
@@ -179,6 +259,20 @@ window.VIDEOS = [
             "end": 47.44,
             "en": "a dork-to-dork salesman."
           }
+        ],
+        "vocab": [
+          {
+            "expr": "If you were doing it",
+            "meaning": "네가 그 일을 한다면",
+            "pos": "구문",
+            "blank": "____, they'd call it a dork-to-dork salesman."
+          },
+          {
+            "expr": "a dork-to-dork salesman",
+            "meaning": "찐따 대 찐따 세일즈맨",
+            "pos": "표현",
+            "blank": "If you were doing it, they'd call it ____."
+          }
         ]
       },
       {
@@ -203,6 +297,20 @@ window.VIDEOS = [
             "end": 58.44,
             "en": "Come on. It's time for your lesson."
           }
+        ],
+        "vocab": [
+          {
+            "expr": "Come on",
+            "meaning": "자, 어서",
+            "pos": "구문",
+            "blank": "Wow. All right, well, we can see the movie tomorrow. ____. It's time for your lesson."
+          },
+          {
+            "expr": "It's time for",
+            "meaning": "~할 시간이야",
+            "pos": "구문",
+            "blank": "Wow. All right, well, we can see the movie tomorrow. Come on. ____ your lesson."
+          }
         ]
       },
       {
@@ -216,6 +324,14 @@ window.VIDEOS = [
             "start": 69.72,
             "end": 71.48,
             "en": "Denise isn't married."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "isn't married",
+            "meaning": "결혼하지 않았다",
+            "pos": "구문",
+            "blank": "Denise ____."
           }
         ]
       },
@@ -236,6 +352,20 @@ window.VIDEOS = [
             "end": 73.93,
             "en": "What's the big deal?"
           }
+        ],
+        "vocab": [
+          {
+            "expr": "What's the big deal?",
+            "meaning": "그게 뭐 대단하다고?",
+            "pos": "구문",
+            "blank": "Recently divorced. ____"
+          },
+          {
+            "expr": "Recently divorced",
+            "meaning": "최근에 이혼했다",
+            "pos": "구문",
+            "blank": "____. What's the big deal?"
+          }
         ]
       },
       {
@@ -254,6 +384,20 @@ window.VIDEOS = [
             "start": 74.78,
             "end": 76.09,
             "en": "you can't be that naive."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "can't be that naive",
+            "meaning": "설마 그렇게 순진하진 않겠지",
+            "pos": "구문",
+            "blank": "Come on, Phil, you ____."
+          },
+          {
+            "expr": "naive",
+            "meaning": "순진한, 세상 물정 모르는",
+            "pos": "단어",
+            "blank": "Come on, Phil, you can't be that ____."
           }
         ]
       },
@@ -279,6 +423,20 @@ window.VIDEOS = [
             "end": 80.3,
             "en": "they're like ninjas."
           }
+        ],
+        "vocab": [
+          {
+            "expr": "in their 30s",
+            "meaning": "30대인",
+            "pos": "구문",
+            "blank": "Seriously, women ____ on the internet are like... they're like ninjas."
+          },
+          {
+            "expr": "Seriously",
+            "meaning": "진심으로, 정말로",
+            "pos": "단어",
+            "blank": "____, women in their 30s on the internet are like... they're like ninjas."
+          }
         ]
       },
       {
@@ -303,6 +461,20 @@ window.VIDEOS = [
             "end": 83.57,
             "en": "into your marriage."
           }
+        ],
+        "vocab": [
+          {
+            "expr": "sneak their way into",
+            "meaning": "몰래 파고들다",
+            "pos": "구문",
+            "blank": "They get in their little black outfits and try and ____ your marriage."
+          },
+          {
+            "expr": "outfits",
+            "meaning": "옷차림, 의상",
+            "pos": "단어",
+            "blank": "They get in their little black ____ and try and sneak their way into your marriage."
+          }
         ]
       },
       {
@@ -326,6 +498,20 @@ window.VIDEOS = [
             "start": 108.33,
             "end": 109.53,
             "en": "her over here for drinks."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "invite her over",
+            "meaning": "그녀를 집으로 초대하다",
+            "pos": "구문",
+            "blank": "Okay. Just to prove how wrong you are, I'm gonna ____ here for drinks."
+          },
+          {
+            "expr": "Just to prove",
+            "meaning": "~을 증명하려고",
+            "pos": "구문",
+            "blank": "Okay. ____ how wrong you are, I'm gonna invite her over here for drinks."
           }
         ]
       }
@@ -365,6 +551,20 @@ window.VIDEOS = [
             "end": 3.64,
             "en": "and pencils with crayons.\""
           }
+        ],
+        "vocab": [
+          {
+            "expr": "in your own words",
+            "meaning": "네 말로 직접",
+            "pos": "구문",
+            "blank": "Okay, so, Dwight, ____, \"Someone replaced all my pens and pencils with crayons.\""
+          },
+          {
+            "expr": "replaced",
+            "meaning": "다른 것으로 바꿔 놓다",
+            "pos": "단어",
+            "blank": "Okay, so, Dwight, in your own words, \"Someone ____ all my pens and pencils with crayons.\""
+          }
         ]
       },
       {
@@ -378,6 +578,14 @@ window.VIDEOS = [
             "start": 3.67,
             "end": 5.74,
             "en": "I suspect Jim Halpert."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "suspect",
+            "meaning": "의심하다",
+            "pos": "단어",
+            "blank": "I ____ Jim Halpert."
           }
         ]
       },
@@ -393,6 +601,14 @@ window.VIDEOS = [
             "end": 8.61,
             "en": "\"Everyone has called me Dwayne all day."
           }
+        ],
+        "vocab": [
+          {
+            "expr": "all day",
+            "meaning": "하루 종일",
+            "pos": "구문",
+            "blank": "\"Everyone has called me Dwayne ____."
+          }
         ]
       },
       {
@@ -406,6 +622,14 @@ window.VIDEOS = [
             "start": 8.64,
             "end": 11.35,
             "en": "I think Jim Halpert paid them to.\""
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "paid them to",
+            "meaning": "돈을 줘서 그렇게 하게 했다",
+            "pos": "구문",
+            "blank": "I think Jim Halpert ____.\""
           }
         ]
       },
@@ -425,6 +649,20 @@ window.VIDEOS = [
             "start": 13.2,
             "end": 15.65,
             "en": "And it was totally worth it."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "worth it",
+            "meaning": "그럴 만한 가치가 있다",
+            "pos": "구문",
+            "blank": "Yes. Five bucks each. And it was totally ____."
+          },
+          {
+            "expr": "bucks",
+            "meaning": "달러(미국 구어)",
+            "pos": "단어",
+            "blank": "Yes. Five ____ each. And it was totally worth it."
           }
         ]
       },
@@ -470,6 +708,20 @@ window.VIDEOS = [
             "end": 24.69,
             "en": "I think he may be the real murderer."
           }
+        ],
+        "vocab": [
+          {
+            "expr": "tried to convince me",
+            "meaning": "나를 설득하려 했다",
+            "pos": "구문",
+            "blank": "This morning, I found a bloody glove in my desk drawer, and Jim Halpert ____ I committed murder. I think he may be the real murderer."
+          },
+          {
+            "expr": "committed murder",
+            "meaning": "살인을 저질렀다",
+            "pos": "구문",
+            "blank": "This morning, I found a bloody glove in my desk drawer, and Jim Halpert tried to convince me I ____. I think he may be the real murderer."
+          }
         ]
       },
       {
@@ -514,6 +766,20 @@ window.VIDEOS = [
             "end": 32.2,
             "en": "on the can.\""
           }
+        ],
+        "vocab": [
+          {
+            "expr": "abandoned infant",
+            "meaning": "버려진 아기",
+            "pos": "단어",
+            "blank": "\"Jim Halpert said there was an ____ in the women's room. When I went to save the child, I saw Meredith on the can.\""
+          },
+          {
+            "expr": "on the can",
+            "meaning": "변기에 앉아 있는(속어)",
+            "pos": "구문",
+            "blank": "\"Jim Halpert said there was an abandoned infant in the women's room. When I went to save the child, I saw Meredith ____.\""
+          }
         ]
       },
       {
@@ -542,6 +808,14 @@ window.VIDEOS = [
             "start": 38.17,
             "end": 39.54,
             "en": "with the phone.\""
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "knocked myself in the head",
+            "meaning": "내 머리를 쳤다",
+            "pos": "구문",
+            "blank": "\"This morning, I ____ with the phone.\""
           }
         ]
       },
@@ -592,6 +866,20 @@ window.VIDEOS = [
             "end": 49.12,
             "en": "just took them all out."
           }
+        ],
+        "vocab": [
+          {
+            "expr": "took a while",
+            "meaning": "시간이 좀 걸렸다",
+            "pos": "구문",
+            "blank": "That actually ____. I had to put more and more nickels into his handset until he got used to the weight, and then I just took them all out."
+          },
+          {
+            "expr": "got used to",
+            "meaning": "~에 익숙해지다",
+            "pos": "구문",
+            "blank": "That actually took a while. I had to put more and more nickels into his handset until he ____ the weight, and then I just took them all out."
+          }
         ]
       },
       {
@@ -611,6 +899,14 @@ window.VIDEOS = [
             "end": 55.32,
             "en": "it said 'diapers.'\""
           }
+        ],
+        "vocab": [
+          {
+            "expr": "Every time",
+            "meaning": "~할 때마다",
+            "pos": "구문",
+            "blank": "\"____ I typed my name, it said 'diapers.'\""
+          }
         ]
       },
       {
@@ -624,6 +920,14 @@ window.VIDEOS = [
             "start": 55.35,
             "end": 57.53,
             "en": "Just a simple macro."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "macro",
+            "meaning": "매크로(자동 반복 기능)",
+            "pos": "단어",
+            "blank": "Just a simple ____."
           }
         ]
       },
@@ -648,6 +952,20 @@ window.VIDEOS = [
             "start": 60.16,
             "end": 62.2,
             "en": "that funny one after another."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "one after another",
+            "meaning": "하나씩 이어서",
+            "pos": "구문",
+            "blank": "You know, these actually don't sound that funny ____."
+          },
+          {
+            "expr": "don't sound that funny",
+            "meaning": "그렇게 웃기게 들리지 않는다",
+            "pos": "구문",
+            "blank": "You know, these actually ____ one after another."
           }
         ]
       },
@@ -678,6 +996,20 @@ window.VIDEOS = [
             "end": 68.67,
             "en": "feet closer to the copier.\""
           }
+        ],
+        "vocab": [
+          {
+            "expr": "deserve it",
+            "meaning": "그럴 만하다",
+            "pos": "구문",
+            "blank": "But he does ____, though. \"By the end of the day, my desk was about two feet closer to the copier.\""
+          },
+          {
+            "expr": "By the end of the day",
+            "meaning": "하루가 끝날 무렵",
+            "pos": "구문",
+            "blank": "But he does deserve it, though. \"____, my desk was about two feet closer to the copier.\""
+          }
         ]
       },
       {
@@ -702,6 +1034,20 @@ window.VIDEOS = [
             "end": 73.21,
             "en": "he went to the bathroom."
           }
+        ],
+        "vocab": [
+          {
+            "expr": "an inch",
+            "meaning": "1인치(약 2.5cm)",
+            "pos": "단어",
+            "blank": "Yeah. I just moved it ____ every time he went to the bathroom."
+          },
+          {
+            "expr": "went to the bathroom",
+            "meaning": "화장실에 갔다",
+            "pos": "구문",
+            "blank": "Yeah. I just moved it an inch every time he ____."
+          }
         ]
       },
       {
@@ -720,6 +1066,20 @@ window.VIDEOS = [
             "start": 75.25,
             "end": 77.28,
             "en": "my entire day that day."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "spent my entire day",
+            "meaning": "하루를 통째로 보냈다",
+            "pos": "구문",
+            "blank": "And that's how I ____ that day."
+          },
+          {
+            "expr": "that's how",
+            "meaning": "그렇게 해서",
+            "pos": "구문",
+            "blank": "And ____ I spent my entire day that day."
           }
         ]
       }
@@ -754,6 +1114,14 @@ window.VIDEOS = [
             "end": 7.75,
             "en": "The one down your trousers."
           }
+        ],
+        "vocab": [
+          {
+            "expr": "down your trousers",
+            "meaning": "바지 속에 넣은",
+            "pos": "구문",
+            "blank": "What book? / The one ____."
+          }
         ]
       },
       {
@@ -767,6 +1135,14 @@ window.VIDEOS = [
             "start": 7.83,
             "end": 10.41,
             "en": "I don't have a book down my trousers."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "I don't have",
+            "meaning": "나는 ~이 없다",
+            "pos": "구문",
+            "blank": "____ a book down my trousers."
           }
         ]
       },
@@ -812,6 +1188,20 @@ window.VIDEOS = [
             "end": 20.21,
             "en": "I really apologize."
           }
+        ],
+        "vocab": [
+          {
+            "expr": "I tell you what",
+            "meaning": "이렇게 하죠",
+            "pos": "구문",
+            "blank": "Right. ____. I'll call the police, and if I'm wrong about the whole \"book down the trousers\" scenario, I really apologize."
+          },
+          {
+            "expr": "I really apologize",
+            "meaning": "정말 사과할게요",
+            "pos": "구문",
+            "blank": "Right. I tell you what. I'll call the police, and if I'm wrong about the whole \"book down the trousers\" scenario, ____."
+          }
         ]
       },
       {
@@ -835,6 +1225,20 @@ window.VIDEOS = [
             "start": 23.06,
             "end": 25.68,
             "en": "a book down my trousers?"
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "What if",
+            "meaning": "만약 ~라면?",
+            "pos": "구문",
+            "blank": "Okay. ____ I did have a book down my trousers?"
+          },
+          {
+            "expr": "did have",
+            "meaning": "정말로 가지고 있었다면(did 강조)",
+            "pos": "구문",
+            "blank": "Okay. What if I ____ a book down my trousers?"
           }
         ]
       },
@@ -870,6 +1274,20 @@ window.VIDEOS = [
             "end": 33.77,
             "en": "to Bali from your trousers..."
           }
+        ],
+        "vocab": [
+          {
+            "expr": "ideally",
+            "meaning": "이상적으로는",
+            "pos": "단어",
+            "blank": "Well, ____, when I went back to the desk, you'd remove the Cadogan Guide to Bali from your trousers..."
+          },
+          {
+            "expr": "remove",
+            "meaning": "꺼내다, 치우다",
+            "pos": "단어",
+            "blank": "Well, ideally, when I went back to the desk, you'd ____ the Cadogan Guide to Bali from your trousers..."
+          }
         ]
       },
       {
@@ -893,6 +1311,20 @@ window.VIDEOS = [
             "start": 36.38,
             "end": 37.06,
             "en": "or buy it."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "put it back",
+            "meaning": "제자리에 돌려놓다",
+            "pos": "구문",
+            "blank": "...and either wipe it and ____ or buy it."
+          },
+          {
+            "expr": "wipe it",
+            "meaning": "그것을 닦다",
+            "pos": "구문",
+            "blank": "...and either ____ and put it back or buy it."
           }
         ]
       },
@@ -918,6 +1350,20 @@ window.VIDEOS = [
             "end": 48.62,
             "en": "changed my mind."
           }
+        ],
+        "vocab": [
+          {
+            "expr": "changed my mind",
+            "meaning": "마음을 바꿨다",
+            "pos": "구문",
+            "blank": "I was gonna steal one, but now I've ____."
+          },
+          {
+            "expr": "was gonna",
+            "meaning": "~하려고 했다",
+            "pos": "구문",
+            "blank": "I ____ steal one, but now I've changed my mind."
+          }
         ]
       },
       {
@@ -936,6 +1382,20 @@ window.VIDEOS = [
             "start": 51.06,
             "end": 51.63,
             "en": "I see."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "signed by the author",
+            "meaning": "작가 사인이 있는",
+            "pos": "구문",
+            "blank": "Oh, ____, I see."
+          },
+          {
+            "expr": "I see",
+            "meaning": "그렇군요",
+            "pos": "구문",
+            "blank": "Oh, signed by the author, ____."
           }
         ]
       },
@@ -960,6 +1420,20 @@ window.VIDEOS = [
             "start": 55.68,
             "end": 57.0,
             "en": "it's worth an absolute fortune."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "worth an absolute fortune",
+            "meaning": "엄청난 값어치가 있다",
+            "pos": "구문",
+            "blank": "If you can find an unsigned one, it's ____."
+          },
+          {
+            "expr": "unsigned",
+            "meaning": "사인이 없는",
+            "pos": "단어",
+            "blank": "If you can find an ____ one, it's worth an absolute fortune."
           }
         ]
       },
@@ -995,6 +1469,20 @@ window.VIDEOS = [
             "end": 70.52,
             "en": "Rufus."
           }
+        ],
+        "vocab": [
+          {
+            "expr": "Can I have your autograph?",
+            "meaning": "사인 좀 받을 수 있을까요?",
+            "pos": "구문",
+            "blank": "Excuse me. / Yes? / ____ / What's your name? / Rufus."
+          },
+          {
+            "expr": "Excuse me",
+            "meaning": "실례합니다",
+            "pos": "구문",
+            "blank": "____. / Yes? / Can I have your autograph? / What's your name? / Rufus."
+          }
         ]
       },
       {
@@ -1029,6 +1517,20 @@ window.VIDEOS = [
             "end": 82.37,
             "en": "you belong in jail.\""
           }
+        ],
+        "vocab": [
+          {
+            "expr": "signature",
+            "meaning": "서명, 사인",
+            "pos": "단어",
+            "blank": "That's my ____. And above it, it says, \"Dear Rufus, you belong in jail.\""
+          },
+          {
+            "expr": "you belong in jail",
+            "meaning": "넌 감옥에 가야 해",
+            "pos": "구문",
+            "blank": "That's my signature. And above it, it says, \"Dear Rufus, ____.\""
+          }
         ]
       },
       {
@@ -1057,6 +1559,20 @@ window.VIDEOS = [
             "start": 91.6,
             "end": 92.76,
             "en": "Thank you."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "Tempting",
+            "meaning": "솔깃하네요",
+            "pos": "단어",
+            "blank": "Do you want my phone number? / ____. But... no. Thank you."
+          },
+          {
+            "expr": "phone number",
+            "meaning": "전화번호",
+            "pos": "단어",
+            "blank": "Do you want my ____? / Tempting. But... no. Thank you."
           }
         ]
       },
@@ -1092,6 +1608,20 @@ window.VIDEOS = [
             "end": 106.19,
             "en": "after all."
           }
+        ],
+        "vocab": [
+          {
+            "expr": "on second thoughts",
+            "meaning": "다시 생각해 보니",
+            "pos": "구문",
+            "blank": "Oh, right, right. So, uh-- Well, ____, maybe it's not that bad after all."
+          },
+          {
+            "expr": "after all",
+            "meaning": "결국, 어쨌든",
+            "pos": "구문",
+            "blank": "Oh, right, right. So, uh-- Well, on second thoughts, maybe it's not that bad ____."
+          }
         ]
       },
       {
@@ -1126,6 +1656,20 @@ window.VIDEOS = [
             "end": 112.82,
             "en": "these days."
           }
+        ],
+        "vocab": [
+          {
+            "expr": "a sort of",
+            "meaning": "일종의",
+            "pos": "구문",
+            "blank": "Actually, it's ____ a classic, really. None of those childish kebab stories you find in so many books these days."
+          },
+          {
+            "expr": "childish",
+            "meaning": "유치한, 아이 같은",
+            "pos": "단어",
+            "blank": "Actually, it's a sort of a classic, really. None of those ____ kebab stories you find in so many books these days."
+          }
         ]
       },
       {
@@ -1149,6 +1693,20 @@ window.VIDEOS = [
             "start": 119.88,
             "end": 122.5,
             "en": "wrapping fish, that sort of thing."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "throw in",
+            "meaning": "덤으로 끼워 주다",
+            "pos": "구문",
+            "blank": "I'll ____ one of those for free. Useful for lighting fires, wrapping fish, that sort of thing."
+          },
+          {
+            "expr": "that sort of thing",
+            "meaning": "그런 종류의 것",
+            "pos": "구문",
+            "blank": "I'll throw in one of those for free. Useful for lighting fires, wrapping fish, ____."
           }
         ]
       }
@@ -1187,6 +1745,20 @@ window.VIDEOS = [
             "start": 5.08,
             "end": 8.64,
             "en": "Everywhere else is full."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "Do you mind?",
+            "meaning": "괜찮을까요?",
+            "pos": "구문",
+            "blank": "Excuse me. ____ Everywhere else is full."
+          },
+          {
+            "expr": "Everywhere else is full",
+            "meaning": "다른 곳은 다 찼다",
+            "pos": "구문",
+            "blank": "Excuse me. Do you mind? ____."
           }
         ]
       },
@@ -1227,6 +1799,20 @@ window.VIDEOS = [
             "end": 16.92,
             "en": "Harry Potter."
           }
+        ],
+        "vocab": [
+          {
+            "expr": "Not at all",
+            "meaning": "그럼요, 천만에요",
+            "pos": "구문",
+            "blank": "____. I'm Ron, by the way. Ron Weasley. I'm Harry. Harry Potter."
+          },
+          {
+            "expr": "by the way",
+            "meaning": "참, 그런데",
+            "pos": "구문",
+            "blank": "Not at all. I'm Ron, ____. Ron Weasley. I'm Harry. Harry Potter."
+          }
         ]
       },
       {
@@ -1261,6 +1847,20 @@ window.VIDEOS = [
             "end": 27.41,
             "en": "the what?"
           }
+        ],
+        "vocab": [
+          {
+            "expr": "is it true?",
+            "meaning": "그거 사실이야?",
+            "pos": "구문",
+            "blank": "So... so ____ I mean... do you really have the... the what?"
+          },
+          {
+            "expr": "I mean",
+            "meaning": "그러니까, 내 말은",
+            "pos": "구문",
+            "blank": "So... so is it true? ____... do you really have the... the what?"
+          }
         ]
       },
       {
@@ -1279,6 +1879,14 @@ window.VIDEOS = [
             "start": 30.57,
             "end": 31.96,
             "en": "Yeah."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "scar",
+            "meaning": "흉터",
+            "pos": "단어",
+            "blank": "The ____? ... Yeah."
           }
         ]
       },
@@ -1299,6 +1907,14 @@ window.VIDEOS = [
             "end": 42.53,
             "en": "I'm all set."
           }
+        ],
+        "vocab": [
+          {
+            "expr": "I'm all set",
+            "meaning": "준비 다 됐어요",
+            "pos": "구문",
+            "blank": "No, thanks. ____."
+          }
         ]
       },
       {
@@ -1312,6 +1928,14 @@ window.VIDEOS = [
             "start": 42.56,
             "end": 50.52,
             "en": "We'll take the lot."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "the lot",
+            "meaning": "전부, 모두",
+            "pos": "구문",
+            "blank": "We'll take ____."
           }
         ]
       },
@@ -1331,6 +1955,14 @@ window.VIDEOS = [
             "start": 59.2,
             "end": 61.77,
             "en": "They mean every flavour."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "Every Flavour",
+            "meaning": "모든 맛",
+            "pos": "구문",
+            "blank": "Bertie Botts ____ Beans! They mean every flavour."
           }
         ]
       },
@@ -1355,6 +1987,20 @@ window.VIDEOS = [
             "start": 69.02,
             "end": 71.04,
             "en": "liver and tripe."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "spinach",
+            "meaning": "시금치",
+            "pos": "단어",
+            "blank": "There's chocolate and peppermint, and there's also ____, liver and tripe."
+          },
+          {
+            "expr": "tripe",
+            "meaning": "곱창, 내장",
+            "pos": "단어",
+            "blank": "There's chocolate and peppermint, and there's also spinach, liver and ____."
           }
         ]
       },
@@ -1385,6 +2031,20 @@ window.VIDEOS = [
             "end": 100.76,
             "en": "in them to begin with."
           }
+        ],
+        "vocab": [
+          {
+            "expr": "rotten luck",
+            "meaning": "운이 나쁘다",
+            "pos": "구문",
+            "blank": "Ah, that's ____. They've only got one good jump in them to begin with."
+          },
+          {
+            "expr": "to begin with",
+            "meaning": "애초에, 처음부터",
+            "pos": "구문",
+            "blank": "Ah, that's rotten luck. They've only got one good jump in them ____."
+          }
         ]
       },
       {
@@ -1414,6 +2074,20 @@ window.VIDEOS = [
             "end": 112.28,
             "en": "can you?"
           }
+        ],
+        "vocab": [
+          {
+            "expr": "hang around",
+            "meaning": "머물러 있다, 어슬렁거리다",
+            "pos": "구문",
+            "blank": "Oh, he's gone! Well, you can't expect him to ____ all day, can you?"
+          },
+          {
+            "expr": "can't expect him to",
+            "meaning": "그가 ~하길 기대할 순 없다",
+            "pos": "구문",
+            "blank": "Oh, he's gone! Well, you ____ hang around all day, can you?"
+          }
         ]
       },
       {
@@ -1432,6 +2106,20 @@ window.VIDEOS = [
             "start": 131.94,
             "end": 135.2,
             "en": "A boy named Neville has lost one."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "Has anyone seen",
+            "meaning": "혹시 ~ 본 사람 있어요?",
+            "pos": "구문",
+            "blank": "____ a toad? A boy named Neville has lost one."
+          },
+          {
+            "expr": "toad",
+            "meaning": "두꺼비",
+            "pos": "단어",
+            "blank": "Has anyone seen a ____? A boy named Neville has lost one."
           }
         ]
       },
@@ -1452,6 +2140,20 @@ window.VIDEOS = [
             "end": 140.32,
             "en": "Let's see then."
           }
+        ],
+        "vocab": [
+          {
+            "expr": "doing magic",
+            "meaning": "마법을 하다",
+            "pos": "구문",
+            "blank": "Oh! Are you ____? Let's see then."
+          },
+          {
+            "expr": "Let's see then",
+            "meaning": "그럼 한번 보자",
+            "pos": "구문",
+            "blank": "Oh! Are you doing magic? ____."
+          }
         ]
       },
       {
@@ -1465,6 +2167,20 @@ window.VIDEOS = [
             "start": 151.48,
             "end": 156.9,
             "en": "Are you sure that's a real spell?"
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "a real spell",
+            "meaning": "진짜 주문",
+            "pos": "구문",
+            "blank": "Are you sure that's ____?"
+          },
+          {
+            "expr": "Are you sure",
+            "meaning": "확실해?",
+            "pos": "구문",
+            "blank": "____ that's a real spell?"
           }
         ]
       },
@@ -1495,6 +2211,20 @@ window.VIDEOS = [
             "end": 189.04,
             "en": "And you are?"
           }
+        ],
+        "vocab": [
+          {
+            "expr": "Holy cricket",
+            "meaning": "세상에(놀람 감탄)",
+            "pos": "구문",
+            "blank": "____. You're Harry Potter! I'm Hermione Granger. And you are?"
+          },
+          {
+            "expr": "And you are?",
+            "meaning": "그쪽은 누구세요?",
+            "pos": "구문",
+            "blank": "Holy cricket. You're Harry Potter! I'm Hermione Granger. ____"
+          }
         ]
       },
       {
@@ -1518,6 +2248,20 @@ window.VIDEOS = [
             "start": 203.48,
             "end": 205.2,
             "en": "Did you know?"
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "dirt",
+            "meaning": "흙, 때",
+            "pos": "단어",
+            "blank": "You've got ____ on your nose, by the way. Did you know?"
+          },
+          {
+            "expr": "Did you know?",
+            "meaning": "알고 있었어?",
+            "pos": "구문",
+            "blank": "You've got dirt on your nose, by the way. ____"
           }
         ]
       }

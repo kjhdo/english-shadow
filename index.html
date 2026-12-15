@@ -12,7 +12,7 @@
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
 <link rel="icon" href="icons/icon-192.png">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 
@@ -32,6 +32,7 @@
   <div class="summary-bar">
     <span class="sum-done"><strong id="statDone">0</strong>문장 완료</span>
     <button id="openReview" class="chip-btn" aria-label="복습 문장 보기">☆ 복습 <b id="statBook">0</b></button>
+    <button id="openVocab" class="chip-btn vocab-open" aria-label="단어장 열기">📚 단어장 <b id="statVocab">0</b></button>
   </div>
 
   <div id="heroSlot"></div>
@@ -129,6 +130,7 @@
       <div class="tip-box">
         <span class="tip-label">💡 핵심 표현</span>
         <p id="tipBody" class="tip-body"></p>
+        <div id="vocabRow" class="vocab-row hidden"></div>
       </div>
       <button id="againBtn" class="text-btn">🔁 단어 배치 다시 풀기</button>
     </div>
@@ -174,6 +176,27 @@
   <p id="reviewEmpty" class="empty-note hidden">아직 북마크한 문장이 없어요. 연습 중 문장 위 ☆ 버튼을 눌러 모아 두세요.</p>
 </section>
 
+<!-- ============ 단어장 ============ -->
+<section id="vocab" class="view hidden">
+  <header class="app-head">
+    <button id="vocabBack" class="ghost-btn small" aria-label="뒤로">←</button>
+    <div class="brand"><div><h1>단어장</h1><p>핵심 구문·단어를 4지선다로</p></div></div>
+  </header>
+
+  <div class="vocab-scope" role="group" aria-label="단어장 범위">
+    <button id="tabMine" class="scope-btn on">내 단어장 <b id="tabMineN">0</b></button>
+    <button id="tabAll" class="scope-btn">전체 표현 <b id="tabAllN">0</b></button>
+  </div>
+
+  <div class="vocab-mode" role="group" aria-label="공부 방식">
+    <button id="modeQuiz" class="mode-btn on">▶ 퀴즈로 공부하기</button>
+    <button id="modeList" class="mode-btn">목록 보기</button>
+  </div>
+
+  <main id="vocabQuiz" class="vocab-quiz"></main>
+  <main id="vocabList" class="card-list hidden"></main>
+</section>
+
 <!-- ============ 문장 목록 시트 ============ -->
 <div id="listSheet" class="sheet hidden">
   <div class="sheet-body tall">
@@ -206,7 +229,7 @@
   </div>
 </div>
 
-<script src="data.js?v=14"></script>
-<script src="app.js?v=14"></script>
+<script src="data.js?v=15"></script>
+<script src="app.js?v=15"></script>
 </body>
 </html>
