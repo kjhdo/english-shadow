@@ -60,7 +60,7 @@ def main():
         ])
         ctx = browser.new_context(viewport={"width": 390, "height": 844}, device_scale_factor=2,
                                   is_mobile=True, has_touch=True, locale="ko-KR")
-        ctx.grant_permissions(["microphone"], origin=url.split("/index.html")[0] if not live else LIVE)
+        ctx.grant_permissions(["microphone"], origin="https://kjhdo.github.io" if live else url.split("/index.html")[0])
         page = ctx.new_page()
         console = []
         page.on("console", lambda m: console.append((m.type, m.text)))
@@ -178,6 +178,11 @@ def main():
             "during": recState,
             "after": page.evaluate("() => ({label: document.getElementById('recordBtn').textContent, previewVisible: !document.getElementById('recPreview').classList.contains('hidden'), hasUrl: !!window.__shadow.recUrl})"),
         }
+
+        if page.evaluate("() => !document.getElementById('listenStage').classList.contains('hidden')"):
+            page.click("#revealBtn")
+            page.wait_for_timeout(500)
+        shot(page, "practice-speak")
 
         # 발음 체크 버튼 존재/상태
         report["speech"] = page.evaluate("() => ({fallback: !document.getElementById('speechFallback').classList.contains('hidden'), disabled: document.getElementById('speakCheckBtn').disabled, lang: window.__shadow.lang})")
