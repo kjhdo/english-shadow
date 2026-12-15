@@ -614,6 +614,7 @@ window.addEventListener("unhandledrejection", function (e) {
       } else {
         b.textContent = "_".repeat(Math.min(Math.max(t.display.length, 2), 11));
         b.setAttribute("aria-label", "빈 칸");
+        if (j === q.placed.length && !q.solved) b.className += " next";
         b.style.minWidth = Math.min(96, Math.max(30, 12 + t.display.length * 6.4)) + "px";
       }
       ans.appendChild(b);

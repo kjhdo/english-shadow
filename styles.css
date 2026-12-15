@@ -373,6 +373,13 @@ button { cursor: pointer; border: none; background: none; color: inherit; }
   text-overflow: clip;
   white-space: nowrap;
 }
+.slot.empty.next {
+  color: #b4aaff;
+  background: rgba(124, 108, 255, .13);
+  border-color: rgba(124, 108, 255, .75);
+  border-style: solid;
+  box-shadow: 0 0 0 3px rgba(124, 108, 255, .12);
+}
 .slot.filled {
   color: #eef1f7;
   background: var(--card-2);
