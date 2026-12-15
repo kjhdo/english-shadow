@@ -669,15 +669,18 @@ window.addEventListener("unhandledrejection", function (e) {
     pool.innerHTML = "";
     q.pool.forEach((id) => {
       const t = q.targets[id];
+      const used = q.placed.indexOf(id) >= 0;
       const b = document.createElement("button");
       b.type = "button";
-      b.className = "pool-chip";
+      b.className = "pool-chip" + (used ? " used" : "");
       b.dataset.id = String(id);
       b.textContent = t.display;
+      b.disabled = used;
+      if (used) b.setAttribute("aria-hidden", "true");
       b.addEventListener("click", () => quizPlace(id));
       pool.appendChild(b);
     });
-    pool.classList.toggle("empty", !q.pool.length);
+    pool.classList.toggle("empty", q.placed.length >= q.targets.length);
     pool.classList.toggle("hidden", q.solved);
   }
 
@@ -693,13 +696,12 @@ window.addEventListener("unhandledrejection", function (e) {
     if (!q || q.solved) return;
     const j = q.placed.length;
     if (j >= q.targets.length) return;
-    if (q.pool.indexOf(id) < 0) return;
+    if (q.pool.indexOf(id) < 0 || q.placed.indexOf(id) >= 0) return;
     if (q.targets[id].norm !== q.targets[j].norm) {
       flashQuiz('.pool-chip[data-id="' + id + '"]', "wrong", 420);
       flashQuiz('.slot[data-j="' + j + '"]', "wrong", 420);
       return;
     }
-    q.pool.splice(q.pool.indexOf(id), 1);
     q.placed.push(id);
     renderQuiz();
     if (q.placed.length === q.targets.length) quizComplete(false);
@@ -710,8 +712,7 @@ window.addEventListener("unhandledrejection", function (e) {
     const q = S.quiz;
     if (!q || q.solved) return;
     if (!(j >= 0 && j < q.placed.length)) return;
-    const back = q.placed.splice(j);
-    q.pool = q.pool.concat(back);
+    q.placed.splice(j);
     renderQuiz();
   }
 
@@ -721,9 +722,8 @@ window.addEventListener("unhandledrejection", function (e) {
     const j = q.placed.length;
     const t = q.targets[j];
     if (!t) return;
-    const id = q.pool.filter((x) => q.targets[x].norm === t.norm)[0];
+    const id = q.pool.filter((x) => q.placed.indexOf(x) < 0 && q.targets[x].norm === t.norm)[0];
     if (id == null) return;
-    q.pool.splice(q.pool.indexOf(id), 1);
     q.placed.push(id);
     renderQuiz();
     flashQuiz('.slot[data-j="' + j + '"]', "hint", 700);
@@ -742,7 +742,6 @@ window.addEventListener("unhandledrejection", function (e) {
     const q = S.quiz;
     if (!q || q.solved) return;
     q.placed = q.targets.map((t) => t.id);
-    q.pool = [];
     quizComplete(true);
   }
 
