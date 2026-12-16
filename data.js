@@ -375,7 +375,7 @@ window.VIDEOS = [
       },
       {
         "start": 133.82,
-        "end": 139.78,
+        "end": 141.6,
         "en": "Okay, but we might have missed the real lesson here. The biggest lesson, if you noticed -- did you catch it? -- is that leadership is over-glorified.",
         "ko": "자, 그런데 우리가 진짜 교훈을 놓쳤을 수도 있습니다. 가장 큰 교훈은, 눈치채셨는지 모르겠지만, 리더십이 과도하게 미화된다는 겁니다.",
         "tip": "might have p.p. = ~했을지도 모른다. did you catch it? = 알아채셨나요? over-glorified = 지나치게 미화된.",
@@ -387,12 +387,12 @@ window.VIDEOS = [
           },
           {
             "start": 136.36,
-            "end": 138.24,
+            "end": 139.0,
             "en": "The biggest lesson, if you noticed -- did you catch it? --"
           },
           {
-            "start": 138.26,
-            "end": 139.78,
+            "start": 139.02,
+            "end": 141.6,
             "en": "is that leadership is over-glorified."
           }
         ],
@@ -413,7 +413,7 @@ window.VIDEOS = [
       },
       {
         "start": 155.64,
-        "end": 161.24,
+        "end": 161.4,
         "en": "If you really care about starting a movement, have the courage to follow and show others how to follow.",
         "ko": "정말로 어떤 움직임을 시작하고 싶다면, 기꺼이 따라 하고 다른 사람들에게도 따르는 법을 보여줄 용기를 가지세요.",
         "tip": "care about + -ing = ~에 진심이다, ~를 중요하게 여기다. have the courage to V = ~할 용기를 내다.",
@@ -425,7 +425,7 @@ window.VIDEOS = [
           },
           {
             "start": 158.07,
-            "end": 161.24,
+            "end": 161.4,
             "en": "have the courage to follow and show others how to follow."
           }
         ],

@@ -1,5 +1,5 @@
 /* FluentLab 서비스 워커 — 셸은 캐시, 문서는 네트워크 우선(업데이트가 바로 반영되도록) */
-const CACHE = "fluent-v26";
+const CACHE = "fluent-v27";
 const SHELL = [
   "./",
   "./index.html",
