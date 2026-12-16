@@ -3,6 +3,730 @@
    accent: US(미국식) / UK(영국식) — 홈 필터와 발음 체크 언어(en-US / en-GB)에 쓰입니다. */
 window.VIDEOS = [
   {
+    "id": "left-on-read",
+    "date": "2026-12-17",
+    "videoId": "fidjyJOjcXA",
+    "title": "BBC 영어 표현: 읽씹, 'left on read'",
+    "channel": "BBC Learning English · The English We Speak",
+    "level": "중급",
+    "topic": "일상 회화 · 문자와 읽씹",
+    "accent": "UK",
+    "duration": 194,
+    "desc": "메시지를 읽고도 답장 안 하는 '읽씹'을 뜻하는 영국식 표현. 두 진행자의 짧은 주고받기로 문자·연락에 관한 실전 구어를 익히는 3분 클립입니다.",
+    "sentences": [
+      {
+        "start": 14.12,
+        "end": 22.34,
+        "en": "In this programme, we have an expression which describes when someone has read the message you've sent them, but hasn't replied.",
+        "ko": "이 프로그램에서는, 누군가 당신이 보낸 메시지를 읽고도 답장하지 않았을 때를 가리키는 표현을 다룹니다.",
+        "tip": "an expression which describes when ~ = '~한 상황을 설명하는 표현'. has read는 '메시지를 읽어 버린' 상태, you've sent them의 them은 앞의 the message를 가리켜요.",
+        "chunks": [
+          {
+            "start": 14.12,
+            "end": 15.19,
+            "en": "In this programme,"
+          },
+          {
+            "start": 15.19,
+            "end": 16.8,
+            "en": "we have an expression which"
+          },
+          {
+            "start": 16.8,
+            "end": 18.24,
+            "en": "describes when someone"
+          },
+          {
+            "start": 18.24,
+            "end": 19.56,
+            "en": "has read the message"
+          },
+          {
+            "start": 19.56,
+            "end": 20.87,
+            "en": "you've sent them,"
+          },
+          {
+            "start": 20.87,
+            "end": 22.34,
+            "en": "but hasn't replied."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "expression",
+            "meaning": "표현",
+            "pos": "명사",
+            "blank": "In this programme, we have an ____ which describes when someone has read the message you've sent them, but hasn't replied."
+          },
+          {
+            "expr": "hasn't replied",
+            "meaning": "답장하지 않았다",
+            "pos": "구문",
+            "blank": "In this programme, we have an expression which describes when someone has read the message you've sent them, but ____."
+          }
+        ]
+      },
+      {
+        "start": 22.34,
+        "end": 25.18,
+        "en": "That reminds me, Roy - did you get my message yesterday?",
+        "ko": "그 얘기 나와서 말인데, 로이 - 어제 내가 보낸 메시지 받았어?",
+        "tip": "That reminds me = 방금 말을 듣고 생각났다는 뜻의 '그 얘기 나와서 말인데'. 메시지를 받았는지 물을 때는 get을 씁니다.",
+        "chunks": [
+          {
+            "start": 22.34,
+            "end": 23.48,
+            "en": "That reminds me, Roy -"
+          },
+          {
+            "start": 23.48,
+            "end": 25.18,
+            "en": "did you get my message yesterday?"
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "That reminds me",
+            "meaning": "그 얘기 나와서 말인데",
+            "pos": "회화표현",
+            "blank": "____, Roy - did you get my message yesterday?"
+          },
+          {
+            "expr": "get my message",
+            "meaning": "내 메시지를 받다",
+            "pos": "구문",
+            "blank": "That reminds me, Roy - did you ____ yesterday?"
+          }
+        ]
+      },
+      {
+        "start": 25.18,
+        "end": 32.76,
+        "en": "Oh... yes, I did. I read it and then totally forgot to answer you. Was it something important?",
+        "ko": "아... 응, 받았지. 읽고 나서 너한테 답장하는 걸 완전히 까먹었어. 중요한 거였어?",
+        "tip": "forget to + 동사 = ~하는 걸 까먹다. answer someone = 상대에게 답하다. Was it something important? = '중요한 거였어?'",
+        "chunks": [
+          {
+            "start": 25.18,
+            "end": 26.85,
+            "en": "Oh... yes, I did."
+          },
+          {
+            "start": 26.85,
+            "end": 29.3,
+            "en": "I read it and then"
+          },
+          {
+            "start": 29.3,
+            "end": 30.93,
+            "en": "totally forgot to answer you."
+          },
+          {
+            "start": 30.93,
+            "end": 32.76,
+            "en": "Was it something important?"
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "totally forgot",
+            "meaning": "완전히 까먹었다",
+            "pos": "구문",
+            "blank": "Oh... yes, I did. I read it and then ____ to answer you. Was it something important?"
+          },
+          {
+            "expr": "answer you",
+            "meaning": "너에게 답하다",
+            "pos": "구문",
+            "blank": "Oh... yes, I did. I read it and then totally forgot to ____. Was it something important?"
+          }
+        ]
+      },
+      {
+        "start": 32.76,
+        "end": 39.62,
+        "en": "I can't believe it! You completely ignored my message. I got left on read!",
+        "ko": "믿을 수가 없네! 내 메시지를 완전히 무시한 거야. 나 읽씹당했어!",
+        "tip": "get left on read = 메시지를 읽고도 답장이 없어 '읽씹당하다'(수동). ignore = 무시하다.",
+        "chunks": [
+          {
+            "start": 32.76,
+            "end": 34.32,
+            "en": "I can't believe it!"
+          },
+          {
+            "start": 34.32,
+            "end": 37.54,
+            "en": "You completely ignored my message."
+          },
+          {
+            "start": 37.54,
+            "end": 39.62,
+            "en": "I got left on read!"
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "completely ignored",
+            "meaning": "완전히 무시했다",
+            "pos": "구문",
+            "blank": "I can't believe it! You ____ my message. I got left on read!"
+          },
+          {
+            "expr": "got left on read",
+            "meaning": "읽씹당했다",
+            "pos": "숙어",
+            "blank": "I can't believe it! You completely ignored my message. I ____!"
+          }
+        ]
+      },
+      {
+        "start": 51.38,
+        "end": 60.93,
+        "en": "Ahhh, got you. Sorry, I didn't mean to leave you on read. It's just I was in the middle of something ... and then I got distracted... and then...",
+        "ko": "아아, 무슨 말인지 알겠어. 미안, 일부러 읽씹한 건 아니야. 그냥 뭐 좀 하던 중이었는데... 정신이 팔려서... 그러다가...",
+        "tip": "got you = '아, 무슨 말인지 알겠어'. didn't mean to ~ = '~할 의도는 아니었어'. in the middle of something = '뭐 좀 하던 중에'. get distracted = 정신이 팔리다.",
+        "chunks": [
+          {
+            "start": 51.38,
+            "end": 52.55,
+            "en": "Ahhh, got you."
+          },
+          {
+            "start": 52.55,
+            "end": 54.52,
+            "en": "Sorry, I didn't mean to"
+          },
+          {
+            "start": 54.52,
+            "end": 55.8,
+            "en": "leave you on read."
+          },
+          {
+            "start": 55.8,
+            "end": 57.56,
+            "en": "It's just I was in the middle"
+          },
+          {
+            "start": 57.56,
+            "end": 58.43,
+            "en": "of something ..."
+          },
+          {
+            "start": 58.43,
+            "end": 59.93,
+            "en": "and then I got distracted..."
+          },
+          {
+            "start": 59.93,
+            "end": 60.93,
+            "en": "and then..."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "didn't mean to",
+            "meaning": "~할 의도는 아니었다",
+            "pos": "구문",
+            "blank": "Ahhh, got you. Sorry, I ____ leave you on read. It's just I was in the middle of something ... and then I got distracted... and then..."
+          },
+          {
+            "expr": "in the middle of something",
+            "meaning": "뭐 좀 하던 중에",
+            "pos": "구문",
+            "blank": "Ahhh, got you. Sorry, I didn't mean to leave you on read. It's just I was ____ ... and then I got distracted... and then..."
+          }
+        ]
+      },
+      {
+        "start": 60.93,
+        "end": 66.52,
+        "en": "OK. Roy. I understand! What was so important that you couldn't reply?",
+        "ko": "알았어, 로이. 이해했어! 도대체 뭐가 그렇게 중요해서 답장을 못 한 거야?",
+        "tip": "What was so important that ~? = '도대체 뭐가 그렇게 중요해서 ~?' so ~ that ... 강조 구문입니다.",
+        "chunks": [
+          {
+            "start": 60.93,
+            "end": 62.9,
+            "en": "OK. Roy. I understand!"
+          },
+          {
+            "start": 62.9,
+            "end": 65.06,
+            "en": "What was so important"
+          },
+          {
+            "start": 65.06,
+            "end": 66.52,
+            "en": "that you couldn't reply?"
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "so important that",
+            "meaning": "너무 중요해서 ~",
+            "pos": "구문",
+            "blank": "OK. Roy. I understand! What was ____ you couldn't reply?"
+          },
+          {
+            "expr": "couldn't reply",
+            "meaning": "답장할 수 없었다",
+            "pos": "구문",
+            "blank": "OK. Roy. I understand! What was so important that you ____?"
+          }
+        ]
+      },
+      {
+        "start": 66.52,
+        "end": 73.7,
+        "en": "I was eating a really nice banana, and then I just forgot... sorry.",
+        "ko": "그냥 맛있는 바나나를 먹고 있었는데, 그러다 그냥 까먹었어... 미안.",
+        "tip": "and then = '그러고 나서'. just는 '그냥(별 이유 없이)'를 강조하는 구어 부사예요.",
+        "chunks": [
+          {
+            "start": 66.52,
+            "end": 68.14,
+            "en": "I was eating"
+          },
+          {
+            "start": 68.14,
+            "end": 70.75,
+            "en": "a really nice banana,"
+          },
+          {
+            "start": 70.75,
+            "end": 73.11,
+            "en": "and then I just forgot..."
+          },
+          {
+            "start": 73.11,
+            "end": 73.7,
+            "en": "sorry."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "was eating",
+            "meaning": "먹고 있었다",
+            "pos": "구문",
+            "blank": "I ____ a really nice banana, and then I just forgot... sorry."
+          },
+          {
+            "expr": "just forgot",
+            "meaning": "그냥 까먹었다",
+            "pos": "구문",
+            "blank": "I was eating a really nice banana, and then I ____... sorry."
+          }
+        ]
+      },
+      {
+        "start": 73.7,
+        "end": 82.1,
+        "en": "That's a terrible excuse - it's a good thing we're friends or I might think you were ignoring me. Anyway, let's listen to these examples...",
+        "ko": "그건 형편없는 변명이야 - 우리가 친구라서 다행이지, 아니면 네가 날 무시하는 건 줄 알겠어. 어쨌든, 예문 몇 개 들어 보자...",
+        "tip": "a good thing (that) ~ = '~라서 다행이다'. or I might think ~ = '아니면 ~라고 생각했을 거야'. ignore = 무시하다.",
+        "chunks": [
+          {
+            "start": 73.7,
+            "end": 75.47,
+            "en": "That's a terrible excuse -"
+          },
+          {
+            "start": 75.47,
+            "end": 76.49,
+            "en": "it's a good thing"
+          },
+          {
+            "start": 76.49,
+            "end": 78.22,
+            "en": "we're friends or I might think"
+          },
+          {
+            "start": 78.22,
+            "end": 79.49,
+            "en": "you were ignoring me."
+          },
+          {
+            "start": 79.49,
+            "end": 80.64,
+            "en": "Anyway, let's listen"
+          },
+          {
+            "start": 80.64,
+            "end": 82.1,
+            "en": "to these examples..."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "a terrible excuse",
+            "meaning": "형편없는 변명",
+            "pos": "명사구",
+            "blank": "That's ____ - it's a good thing we're friends or I might think you were ignoring me. Anyway, let's listen to these examples..."
+          },
+          {
+            "expr": "a good thing",
+            "meaning": "다행인 일",
+            "pos": "구문",
+            "blank": "That's a terrible excuse - it's ____ we're friends or I might think you were ignoring me. Anyway, let's listen to these examples..."
+          }
+        ]
+      },
+      {
+        "start": 85.93,
+        "end": 95.32,
+        "en": "I can't believe I was left on read. I sent him a message and I can see he's looked at it, but he hasn't replied!",
+        "ko": "읽씹당했다니 믿을 수가 없어. 걔한테 메시지를 보냈는데, 걔가 본 건 알겠는데 답장을 안 한 거야!",
+        "tip": "I can see (that) ~ = '~한 게 보이다/알겠다'. look at it = 메시지를 보다. be left on read = 읽씹당하다(수동태).",
+        "chunks": [
+          {
+            "start": 85.93,
+            "end": 86.98,
+            "en": "I can't believe"
+          },
+          {
+            "start": 86.98,
+            "end": 88.31,
+            "en": "I was left on read."
+          },
+          {
+            "start": 88.31,
+            "end": 89.75,
+            "en": "I sent him a message"
+          },
+          {
+            "start": 89.75,
+            "end": 90.71,
+            "en": "and I can see"
+          },
+          {
+            "start": 90.71,
+            "end": 92.32,
+            "en": "he's looked at it,"
+          },
+          {
+            "start": 92.32,
+            "end": 95.32,
+            "en": "but he hasn't replied!"
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "was left on read",
+            "meaning": "읽씹당했다",
+            "pos": "숙어",
+            "blank": "I can't believe I ____. I sent him a message and I can see he's looked at it, but he hasn't replied!"
+          },
+          {
+            "expr": "looked at it",
+            "meaning": "그걸 봤다",
+            "pos": "구문",
+            "blank": "I can't believe I was left on read. I sent him a message and I can see he's ____, but he hasn't replied!"
+          }
+        ]
+      },
+      {
+        "start": 95.32,
+        "end": 102.68,
+        "en": "My partner always leaves me on read. They get really distracted and then don't message me back.",
+        "ko": "내 연인은 항상 나를 읽씹해. 정신이 팔려 버리면 답장을 안 하거든.",
+        "tip": "leave someone on read = ~를 읽씹하다(능동형). get distracted = 정신이 팔리다. message someone back = ~에게 답장을 보내다.",
+        "chunks": [
+          {
+            "start": 95.32,
+            "end": 96.67,
+            "en": "My partner always"
+          },
+          {
+            "start": 96.67,
+            "end": 98.02,
+            "en": "leaves me on read."
+          },
+          {
+            "start": 98.02,
+            "end": 99.82,
+            "en": "They get really distracted"
+          },
+          {
+            "start": 99.82,
+            "end": 102.68,
+            "en": "and then don't message me back."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "leaves me on read",
+            "meaning": "나를 읽씹한다",
+            "pos": "숙어",
+            "blank": "My partner always ____. They get really distracted and then don't message me back."
+          },
+          {
+            "expr": "message me back",
+            "meaning": "나에게 답장하다",
+            "pos": "구문",
+            "blank": "My partner always leaves me on read. They get really distracted and then don't ____."
+          }
+        ]
+      },
+      {
+        "start": 104.16,
+        "end": 112.74,
+        "en": "You shouldn't assume the worst if you get left on read. If someone reads your message and doesn't reply, they might be really busy and planning to respond later.",
+        "ko": "읽씹당했다고 해서 무조건 최악으로 생각하지는 마세요. 누군가 메시지를 읽고 답장하지 않았더라도, 정말 바빠서 나중에 답하려고 준비 중일 수도 있으니까요.",
+        "tip": "assume the worst = 최악을 가정하다. might be ~ing = '~하고 있을지도 모른다'. respond later = 나중에 답하다.",
+        "chunks": [
+          {
+            "start": 104.16,
+            "end": 105.56,
+            "en": "You shouldn't assume the worst"
+          },
+          {
+            "start": 105.56,
+            "end": 106.69,
+            "en": "if you get left on read."
+          },
+          {
+            "start": 106.69,
+            "end": 108.09,
+            "en": "If someone reads your message"
+          },
+          {
+            "start": 108.09,
+            "end": 109.2,
+            "en": "and doesn't reply,"
+          },
+          {
+            "start": 109.2,
+            "end": 110.89,
+            "en": "they might be really busy"
+          },
+          {
+            "start": 110.89,
+            "end": 112.74,
+            "en": "and planning to respond later."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "assume the worst",
+            "meaning": "최악으로 생각하다",
+            "pos": "숙어",
+            "blank": "You shouldn't ____ if you get left on read. If someone reads your message and doesn't reply, they might be really busy and planning to respond later."
+          },
+          {
+            "expr": "planning to respond",
+            "meaning": "답장할 계획인",
+            "pos": "구문",
+            "blank": "You shouldn't assume the worst if you get left on read. If someone reads your message and doesn't reply, they might be really busy and ____ later."
+          }
+        ]
+      },
+      {
+        "start": 116.64,
+        "end": 127.72,
+        "en": "This is The English We Speak from BBC Learning English and we're talking about the expression 'left on read'. We use this when someone has read a message, but hasn't replied.",
+        "ko": "BBC Learning English의 The English We Speak입니다. 오늘은 'left on read'라는 표현을 다루고 있어요. 누군가 메시지를 읽고도 답장하지 않았을 때 쓰는 말입니다.",
+        "tip": "we're talking about ~ = '~에 대해 이야기하고 있다'. be left on read(수동)와 leave someone on read(능동) 둘 다 씁니다.",
+        "chunks": [
+          {
+            "start": 116.64,
+            "end": 118.34,
+            "en": "This is The English We Speak"
+          },
+          {
+            "start": 118.34,
+            "end": 119.85,
+            "en": "from BBC Learning English"
+          },
+          {
+            "start": 119.85,
+            "end": 121.15,
+            "en": "and we're talking about"
+          },
+          {
+            "start": 121.15,
+            "end": 122.99,
+            "en": "the expression 'left on read'."
+          },
+          {
+            "start": 122.99,
+            "end": 124.9,
+            "en": "We use this when someone"
+          },
+          {
+            "start": 124.9,
+            "end": 126.35,
+            "en": "has read a message,"
+          },
+          {
+            "start": 126.35,
+            "end": 127.72,
+            "en": "but hasn't replied."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "we're talking about",
+            "meaning": "~에 대해 이야기하고 있다",
+            "pos": "구문",
+            "blank": "This is The English We Speak from BBC Learning English and ____ the expression 'left on read'. We use this when someone has read a message, but hasn't replied."
+          },
+          {
+            "expr": "We use this when",
+            "meaning": "이럴 때 쓰는 표현",
+            "pos": "구문",
+            "blank": "This is The English We Speak from BBC Learning English and we're talking about the expression 'left on read'. ____ someone has read a message, but hasn't replied."
+          }
+        ]
+      },
+      {
+        "start": 138.79,
+        "end": 150.26,
+        "en": "Haha - I knew it! Well the next time I want to offer you free tickets to the 'Rob's Rolling Biscuit' rock concert, hopefully you'll reply and not just leave me on read!",
+        "ko": "하하, 거봐 내가 알았지! 다음번에 내가 너한테 '롭의 롤링 비스킷' 록 콘서트 무료 티켓을 주려고 할 때는, 부디 답장하고 그냥 읽씹하지는 말아 줘!",
+        "tip": "I knew it! = '거봐, 내가 알았지!'. the next time ~ = '다음번 ~할 때'. hopefully = '바라건대'. not just ~ = '그냥 ~만 하지는 말고'.",
+        "chunks": [
+          {
+            "start": 138.79,
+            "end": 140.17,
+            "en": "Haha - I knew it!"
+          },
+          {
+            "start": 140.17,
+            "end": 141.7,
+            "en": "Well the next time"
+          },
+          {
+            "start": 141.7,
+            "end": 143.09,
+            "en": "I want to offer you"
+          },
+          {
+            "start": 143.09,
+            "end": 143.92,
+            "en": "free tickets"
+          },
+          {
+            "start": 143.92,
+            "end": 145.8,
+            "en": "to the 'Rob's Rolling Biscuit'"
+          },
+          {
+            "start": 145.8,
+            "end": 146.7,
+            "en": "rock concert,"
+          },
+          {
+            "start": 146.7,
+            "end": 148.22,
+            "en": "hopefully you'll reply"
+          },
+          {
+            "start": 148.22,
+            "end": 150.26,
+            "en": "and not just leave me on read!"
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "I knew it",
+            "meaning": "거봐, 내가 알았지",
+            "pos": "회화표현",
+            "blank": "Haha - ____! Well the next time I want to offer you free tickets to the 'Rob's Rolling Biscuit' rock concert, hopefully you'll reply and not just leave me on read!"
+          },
+          {
+            "expr": "offer you free tickets",
+            "meaning": "너에게 무료 티켓을 주다",
+            "pos": "구문",
+            "blank": "Haha - I knew it! Well the next time I want to ____ to the 'Rob's Rolling Biscuit' rock concert, hopefully you'll reply and not just leave me on read!"
+          }
+        ]
+      },
+      {
+        "start": 150.26,
+        "end": 158.1,
+        "en": "What!?! Free tickets?! Let me read the message again! Can I still have the tickets?",
+        "ko": "뭐라고!?! 무료 티켓?!! 메시지를 다시 한 번 읽어 볼게! 나 아직 티켓 받을 수 있어?",
+        "tip": "Let me ~ = '내가 ~해 볼게'. Can I still ~? = '아직도 ~할 수 있어?' still은 '여전히, 아직'.",
+        "chunks": [
+          {
+            "start": 150.26,
+            "end": 151.98,
+            "en": "What!?! Free tickets?!"
+          },
+          {
+            "start": 151.98,
+            "end": 154.93,
+            "en": "Let me read the message again!"
+          },
+          {
+            "start": 154.93,
+            "end": 158.1,
+            "en": "Can I still have the tickets?"
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "Let me read",
+            "meaning": "내가 한번 읽어 볼게",
+            "pos": "구문",
+            "blank": "What!?! Free tickets?! ____ the message again! Can I still have the tickets?"
+          },
+          {
+            "expr": "still have",
+            "meaning": "아직도 가지다",
+            "pos": "구문",
+            "blank": "What!?! Free tickets?! Let me read the message again! Can I ____ the tickets?"
+          }
+        ]
+      },
+      {
+        "start": 158.1,
+        "end": 165.08,
+        "en": "Sorry, it's too late now. I gave them to Neil. He didn't leave me on read. Bye, Roy. Bye.",
+        "ko": "미안, 이미 너무 늦었어. 닐한테 줘 버렸거든. 닐은 나를 읽씹하지 않았어. 잘 가, 로이. 바이.",
+        "tip": "too late now = '이제 너무 늦었다'. gave는 give의 과거형(give something to someone). leave me on read = 나를 읽씹하다.",
+        "chunks": [
+          {
+            "start": 158.1,
+            "end": 159.56,
+            "en": "Sorry, it's too late now."
+          },
+          {
+            "start": 159.56,
+            "end": 160.95,
+            "en": "I gave them to Neil."
+          },
+          {
+            "start": 160.95,
+            "end": 163.16,
+            "en": "He didn't leave me on read."
+          },
+          {
+            "start": 163.16,
+            "end": 165.08,
+            "en": "Bye, Roy. Bye."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "too late now",
+            "meaning": "이제 너무 늦었다",
+            "pos": "구문",
+            "blank": "Sorry, it's ____. I gave them to Neil. He didn't leave me on read. Bye, Roy. Bye."
+          },
+          {
+            "expr": "gave them to",
+            "meaning": "그것들을 ~에게 줬다",
+            "pos": "구문",
+            "blank": "Sorry, it's too late now. I ____ Neil. He didn't leave me on read. Bye, Roy. Bye."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "ted-movement",
     "date": "2026-12-16",
     "videoId": "V74AxCqOTvg",
@@ -1264,14 +1988,14 @@ window.VIDEOS = [
         ]
       },
       {
-        "start": 40.70,
+        "start": 40.7,
         "end": 49.12,
         "en": "That actually took a while. I had to put more and more nickels into his handset until he got used to the weight, and then I just took them all out.",
         "ko": "그건 사실 시간이 좀 걸렸어. 수화기에 동전을 점점 더 넣어 무게에 익숙해지게 만든 다음, 그걸 몽땅 빼 버렸거든.",
         "tip": "take a while = '시간이 걸리다'. get used to + 명사 = '~에 익숙해지다'.",
         "chunks": [
           {
-            "start": 40.70,
+            "start": 40.7,
             "end": 42.19,
             "en": "That actually took a while."
           },
@@ -1281,17 +2005,17 @@ window.VIDEOS = [
             "en": "I had to put more"
           },
           {
-            "start": 43.30,
+            "start": 43.3,
             "end": 44.24,
             "en": "and more nickels"
           },
           {
-            "start": 44.30,
+            "start": 44.3,
             "end": 45.24,
             "en": "into his handset"
           },
           {
-            "start": 45.30,
+            "start": 45.3,
             "end": 46.29,
             "en": "until he got used"
           },
