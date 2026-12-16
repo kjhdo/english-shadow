@@ -2508,30 +2508,30 @@ window.VIDEOS = [
         ]
       },
       {
-        "start": 105.0,
-        "end": 112.5,
+        "start": 106.6,
+        "end": 112.28,
         "en": "Hey, he's gone! Well, you can't expect him to hang around all day, can you?",
         "ko": "어, 사라졌네! 뭐, 하루 종일 거기 머물러 있길 기대할 순 없잖아?",
         "tip": "expect A to ~ = 'A가 ~하길 기대하다'. hang around = '어슬렁거리며 머물다'.",
         "chunks": [
           {
-            "start": 105.0,
-            "end": 107.2,
+            "start": 106.6,
+            "end": 107.57,
             "en": "Hey, he's gone!"
           },
           {
-            "start": 107.2,
-            "end": 109.5,
+            "start": 107.64,
+            "end": 109.65,
             "en": "Well, you can't expect him"
           },
           {
-            "start": 109.5,
-            "end": 111.5,
+            "start": 109.72,
+            "end": 111.57,
             "en": "to hang around all day,"
           },
           {
-            "start": 111.5,
-            "end": 112.5,
+            "start": 111.64,
+            "end": 112.28,
             "en": "can you?"
           }
         ],
@@ -2551,20 +2551,20 @@ window.VIDEOS = [
         ]
       },
       {
-        "start": 123.0,
-        "end": 132.5,
+        "start": 129.6,
+        "end": 135.2,
         "en": "Has anyone seen a toad? A boy named Neville has lost one.",
         "ko": "혹시 두꺼비 본 사람? 네빌이라는 애가 한 마리 잃어버렸대.",
         "tip": "Has anyone seen ~? = '~ 본 사람 있나요?'. a boy named Neville처럼 과거분사가 명사를 꾸밉니다.",
         "chunks": [
           {
-            "start": 123.0,
-            "end": 127.0,
+            "start": 129.6,
+            "end": 131.87,
             "en": "Has anyone seen a toad?"
           },
           {
-            "start": 127.0,
-            "end": 132.5,
+            "start": 131.94,
+            "end": 135.2,
             "en": "A boy named Neville has lost one."
           }
         ],
@@ -2584,20 +2584,20 @@ window.VIDEOS = [
         ]
       },
       {
-        "start": 134.5,
-        "end": 140.0,
+        "start": 136.0,
+        "end": 140.32,
         "en": "Oh! Are you doing magic? Let's see then.",
         "ko": "오! 너 마법 할 줄 알아? 그럼 한번 해 봐.",
         "tip": "Let's see then = '그럼 어디 한번 보자'. then이 '그럼'의 뜻으로 붙었습니다.",
         "chunks": [
           {
-            "start": 134.5,
-            "end": 137.8,
+            "start": 136.0,
+            "end": 138.64,
             "en": "Oh! Are you doing magic?"
           },
           {
-            "start": 137.8,
-            "end": 140.0,
+            "start": 138.71,
+            "end": 140.32,
             "en": "Let's see then."
           }
         ],
@@ -2617,15 +2617,15 @@ window.VIDEOS = [
         ]
       },
       {
-        "start": 150.8,
-        "end": 155.5,
+        "start": 151.48,
+        "end": 156.9,
         "en": "Are you sure that's a real spell?",
         "ko": "그게 진짜 주문인지는 확실해?",
         "tip": "Are you sure (that) ~? = '~라는 게 확실해?' 상대 말을 부드럽게 의심하는 표현입니다.",
         "chunks": [
           {
-            "start": 150.8,
-            "end": 155.5,
+            "start": 151.48,
+            "end": 156.9,
             "en": "Are you sure that's a real spell?"
           }
         ],
@@ -2645,30 +2645,30 @@ window.VIDEOS = [
         ]
       },
       {
-        "start": 177.5,
-        "end": 186.5,
+        "start": 177.32,
+        "end": 189.04,
         "en": "Holy cricket. You're Harry Potter! I'm Hermione Granger. And you are?",
         "ko": "세상에. 너 해리 포터구나! 난 헤르미온느 그레인저야. 그쪽은?",
         "tip": "Holy cricket은 놀랄 때 쓰는 영국식 감탄. And you are?는 이름을 묻는 정중한 한마디입니다.",
         "chunks": [
           {
-            "start": 177.5,
-            "end": 179.5,
+            "start": 177.32,
+            "end": 179.66,
             "en": "Holy cricket."
           },
           {
-            "start": 179.5,
-            "end": 182.0,
+            "start": 179.73,
+            "end": 183.15,
             "en": "You're Harry Potter!"
           },
           {
-            "start": 182.0,
-            "end": 184.6,
+            "start": 183.22,
+            "end": 186.81,
             "en": "I'm Hermione Granger."
           },
           {
-            "start": 184.6,
-            "end": 186.5,
+            "start": 186.88,
+            "end": 189.04,
             "en": "And you are?"
           }
         ],
@@ -2688,25 +2688,25 @@ window.VIDEOS = [
         ]
       },
       {
-        "start": 197.8,
-        "end": 203.5,
+        "start": 198.2,
+        "end": 205.2,
         "en": "You've got dirt on your nose, by the way. Did you know?",
         "ko": "참, 코에 흙 묻었어. 알고 있었어?",
         "tip": "have got = have의 영국식 구어. Did you know?를 덧붙이면 '혹시 알았어?'의 가벼운 느낌이 납니다.",
         "chunks": [
           {
-            "start": 197.8,
-            "end": 200.8,
+            "start": 198.2,
+            "end": 201.89,
             "en": "You've got dirt on your nose,"
           },
           {
-            "start": 200.8,
-            "end": 202.0,
+            "start": 201.96,
+            "end": 203.41,
             "en": "by the way."
           },
           {
-            "start": 202.0,
-            "end": 203.5,
+            "start": 203.48,
+            "end": 205.2,
             "en": "Did you know?"
           }
         ],
