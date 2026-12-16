@@ -1264,49 +1264,49 @@ window.VIDEOS = [
         ]
       },
       {
-        "start": 39.57,
+        "start": 40.70,
         "end": 49.12,
         "en": "That actually took a while. I had to put more and more nickels into his handset until he got used to the weight, and then I just took them all out.",
         "ko": "그건 사실 시간이 좀 걸렸어. 수화기에 동전을 점점 더 넣어 무게에 익숙해지게 만든 다음, 그걸 몽땅 빼 버렸거든.",
         "tip": "take a while = '시간이 걸리다'. get used to + 명사 = '~에 익숙해지다'.",
         "chunks": [
           {
-            "start": 39.57,
-            "end": 41.26,
+            "start": 40.70,
+            "end": 42.19,
             "en": "That actually took a while."
           },
           {
-            "start": 41.33,
-            "end": 42.45,
+            "start": 42.25,
+            "end": 43.24,
             "en": "I had to put more"
           },
           {
-            "start": 42.52,
-            "end": 43.58,
+            "start": 43.30,
+            "end": 44.24,
             "en": "and more nickels"
           },
           {
-            "start": 43.65,
-            "end": 44.72,
+            "start": 44.30,
+            "end": 45.24,
             "en": "into his handset"
           },
           {
-            "start": 44.79,
-            "end": 45.91,
+            "start": 45.30,
+            "end": 46.29,
             "en": "until he got used"
           },
           {
-            "start": 45.98,
-            "end": 46.86,
+            "start": 46.35,
+            "end": 47.13,
             "en": "to the weight,"
           },
           {
-            "start": 46.93,
-            "end": 47.61,
+            "start": 47.19,
+            "end": 47.79,
             "en": "and then I"
           },
           {
-            "start": 47.68,
+            "start": 47.85,
             "end": 49.12,
             "en": "just took them all out."
           }
