@@ -286,6 +286,7 @@ window.WEAK = {
       "ko": "재택으로 일하다",
       "answers": ["work remotely", "work from home"],
       "point": "remote는 형용사 — 동사를 꾸미면 remotely. 집에서 일한다는 뜻을 분명히 하려면 work from home.",
+      "hint": "work + 부사(-ly) 또는 집에서 일하다(from home).",
       "src": "09.17 튜터 교정"
     },
     {
@@ -294,6 +295,7 @@ window.WEAK = {
       "ko": "예상치 못한 일에 대처하다",
       "answers": ["deal with unexpected situations", "deal with unexpected things"],
       "point": "'대처하다'는 deal with. stand는 '서다·견디다'라 뜻이 어긋납니다.",
+      "hint": "d___ w___ + unexpected situations",
       "src": "09.17 튜터 교정"
     },
     {
@@ -302,6 +304,7 @@ window.WEAK = {
       "ko": "규칙적으로 운동하다",
       "answers": ["exercise regularly", "work out regularly"],
       "point": "문법은 맞아도 'do + 형용사 + 명사' 어순이 한국어식입니다. '규칙적으로'는 부사 regularly로 뒤에 붙입니다.",
+      "hint": "동사(exercise / work out) + 부사(-ly).",
       "src": "09.17 튜터 교정"
     },
     {
@@ -310,6 +313,7 @@ window.WEAK = {
       "ko": "아내와 좋은 시간을 보내다",
       "answers": ["spend quality time with my wife", "have a good time with my wife"],
       "point": "문장은 맞지만 어색합니다. 원어민이 즐겨 쓰는 덩어리는 spend quality time with + 사람.",
+      "hint": "s____ q______ time with my wife",
       "src": "10.23 튜터 교정"
     },
     {
@@ -318,6 +322,7 @@ window.WEAK = {
       "ko": "몸이 예전 같지 않다",
       "answers": ["my body doesn't feel the way it used to", "my body doesn't feel the same as it used to"],
       "point": "condition을 몸 상태로 쓰면 어색합니다. '예전 같지 않다'는 doesn't feel the way it used to.",
+      "hint": "my body + doesn't f___ the w__ it u___ to",
       "src": "09.22 튜터 교정"
     },
     {
@@ -326,6 +331,7 @@ window.WEAK = {
       "ko": "늦은 때는 없다",
       "answers": ["it's never too late", "it is never too late"],
       "point": "관용 표현은 it's never too late.",
+      "hint": "it's n____ t__ l___",
       "src": "09.22 튜터 교정"
     },
     {
@@ -334,6 +340,7 @@ window.WEAK = {
       "ko": "지금부터 (앞으로)",
       "answers": ["from this moment forward", "from now on"],
       "point": "from now alone은 어색합니다. from now on(앞으로) 또는 격식 있는 from this moment forward.",
+      "hint": "from t___ m_____ f______ 또는 from now o_",
       "src": "10.14 튜터 교정"
     },
     {
@@ -342,6 +349,7 @@ window.WEAK = {
       "ko": "이해하는 데 많이 애먹다",
       "answers": ["have a lot of trouble understanding"],
       "point": "trouble은 불가산 — many trouble ✗, a lot of trouble. 뒤에는 -ing.",
+      "hint": "have a l__ o_ trouble understanding",
       "src": "11.13 튜터 교정"
     },
     {
@@ -350,6 +358,7 @@ window.WEAK = {
       "ko": "출시를 준비하다",
       "answers": ["prepare to launch", "prepare for the launch"],
       "point": "launch를 명사로 쓰면 the launch — prepare for the launch. 동사로 쓰면 prepare to launch.",
+      "hint": "prepare + to 동사원형 또는 for t__ launch",
       "src": "10.12 튜터 교정"
     },
     {
@@ -358,6 +367,7 @@ window.WEAK = {
       "ko": "의료 AI를 개발하다",
       "answers": ["develop a medical AI product", "develop medical AI"],
       "point": "기술·제품은 make보다 develop. 제품 단위면 a medical AI product.",
+      "hint": "make 대신 d______ + a medical AI product",
       "src": "10.12 튜터 교정"
     },
     {
@@ -366,6 +376,7 @@ window.WEAK = {
       "ko": "회식 자리를 마련하다",
       "answers": ["organize a team dinner", "arrange a team dinner"],
       "point": "'자리를 만들다'를 make로 옮기면 어색합니다. 행사를 준비해 마련하는 건 organize / arrange.",
+      "hint": "o_______ (또는 a______) a team dinner",
       "src": "11.18 튜터 교정"
     },
     {
@@ -374,6 +385,7 @@ window.WEAK = {
       "ko": "3일 휴가",
       "answers": ["a three-day break", "three days off"],
       "point": "하이픈 형용사 three-day + 명사, 또는 three days off.",
+      "hint": "a t____-d__ b____ 또는 three days o__",
       "src": "10.12 튜터 교정"
     },
     {
@@ -382,6 +394,7 @@ window.WEAK = {
       "ko": "(대회를) 뛰었다 · 참가했다",
       "answers": ["ran the race", "ran a race", "participated in a race"],
       "point": "'대회를 하다'를 그대로 옮긴 do a race보다 ran a race / participated in a race가 자연스럽습니다.",
+      "hint": "do의 과거 대신 r__ (또는 p___________ in) a/the race",
       "src": "10.12 튜터 교정"
     },
     {
@@ -390,6 +403,7 @@ window.WEAK = {
       "ko": "전문 분야",
       "answers": ["specialized field", "area of expertise"],
       "point": "'전문 분야'는 specialized field, 또는 area of expertise. domain은 주로 시스템·영역 단위에 씁니다.",
+      "hint": "s__________ f____ 또는 area of e________",
       "src": "10.12 튜터 교정"
     },
     {
@@ -398,6 +412,7 @@ window.WEAK = {
       "ko": "토요일마다 강의한다",
       "answers": ["I teach every Saturday", "I teach on Saturdays"],
       "point": "강의는 teach. every 뒤에는 단수 명사(Saturdays ✗).",
+      "hint": "I t____ every S_______",
       "src": "10.12 튜터 교정"
     },
     {
@@ -406,6 +421,7 @@ window.WEAK = {
       "ko": "그들은 도무지 이해를 못 했다 (받아들이지 못했다)",
       "answers": ["they couldn't wrap their heads around it", "they couldn't get their heads around it"],
       "point": "원어민이 즐겨 쓰는 관용구 wrap one's head around = 이해하다. 부정이면 '도무지 이해 못 하다'.",
+      "hint": "they couldn't w___ their h____ around it",
       "src": "10.23 튜터 교정"
     },
     {
@@ -414,6 +430,7 @@ window.WEAK = {
       "ko": "아주 예의 바르게 하고 싶다",
       "answers": ["I really want to be polite"],
       "point": "very는 동사를 꾸미지 못합니다 → really / so.",
+      "hint": "very 대신 r_____",
       "src": "11.18 튜터 교정"
     },
     {
@@ -422,6 +439,7 @@ window.WEAK = {
       "ko": "끝까지 해내다",
       "answers": ["follow through", "see it through"],
       "point": "시작한 일을 끝까지 밀고 나가는 건 follow through / see it through. 구동사 하나로 끝납니다.",
+      "hint": "구동사 f_____ t______ (또는 s__ i_ t______)",
       "src": "09.16 튜터 교정"
     }
   ],

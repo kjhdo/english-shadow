@@ -337,9 +337,18 @@
     }
     input.id = "wkInput";
     card.appendChild(input);
+    var shapeHint = "";
+    if (W.kind === "chunk" && it.answers && it.answers[0]) {
+      var ws = it.answers[0].trim().split(/\s+/);
+      var bars = ws.map(function (w) {
+        var len = w.replace(/[^a-zA-Z0-9]/g, "").length;
+        return len <= 3 ? "___" : len <= 6 ? "_____" : "_______";
+      }).join("  ");
+      shapeHint = "기본 힌트 · " + ws.length + "단어  " + bars;
+    }
     card.appendChild(el("p", "wk-hintline",
       W.kind === "fix" ? "틀린 부분만 바꿔도 됩니다. 대소문자·구두점 차이는 채점에서 무시해요."
-        : "두세 단어짜리 덩어리로 답해 보세요."));
+        : (shapeHint || "두세 단어짜리 덩어리로 답해 보세요.")));
 
     var acts = el("div", "wk-acts");
     var check = el("button", "wide-btn accent", "확인");
@@ -351,7 +360,8 @@
     hint.id = "wkHint";
     hint.addEventListener("click", function () {
       if (!W.q || W.q.answered) return;
-      note("힌트 · " + it.hint, "hint");
+      var h = it.hint || it.point || "대표 표현의 첫 단어와 시제·전치사를 떠올려 보세요.";
+      note("힌트 · " + h, "hint");
     });
     var show = el("button", "wide-btn", "정답 보기");
     show.type = "button";
