@@ -2346,19 +2346,24 @@ window.VIDEOS = [
         ]
       },
       {
-        "start": 34.5,
+        "start": 31.5,
         "end": 42.2,
-        "en": "No, thanks. I'm all set.",
-        "ko": "아뇨, 괜찮아요. 준비 다 됐어요.",
-        "tip": "I'm all set = '난 다 됐어요, 필요 없어요'. 권유를 거절할 때 아주 자연스러운 표현.",
+        "en": "Anything off the trolley, dears? No, thanks. I'm all set.",
+        "ko": "카트에서 뭐 필요한 거 없니? 아뇨, 괜찮아요. 준비 다 됐어요.",
+        "tip": "I'm all set = '난 다 됐어요, 필요 없어요'. trolley는 영국식 간식 카트입니다.",
         "chunks": [
           {
-            "start": 34.5,
-            "end": 37.5,
+            "start": 31.5,
+            "end": 36.2,
+            "en": "Anything off the trolley, dears?"
+          },
+          {
+            "start": 36.7,
+            "end": 39.4,
             "en": "No, thanks."
           },
           {
-            "start": 37.5,
+            "start": 39.4,
             "end": 42.2,
             "en": "I'm all set."
           }
@@ -2368,7 +2373,7 @@ window.VIDEOS = [
             "expr": "I'm all set",
             "meaning": "준비 다 됐어요",
             "pos": "구문",
-            "blank": "No, thanks. ____."
+            "blank": "Anything off the trolley, dears? No, thanks. ____."
           }
         ]
       },
