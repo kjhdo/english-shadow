@@ -2169,25 +2169,25 @@ window.VIDEOS = [
     "desc": "기차 안 첫 대화. 또박또박한 영국식 발음과 짧은 문장이라 영국식 입문으로 좋습니다.",
     "sentences": [
       {
-        "start": 1.68,
-        "end": 8.64,
+        "start": 1.0,
+        "end": 8.6,
         "en": "Excuse me. Do you mind? Everywhere else is full.",
         "ko": "실례합니다. 괜찮을까요? 다른 칸은 다 찼거든요.",
         "tip": "Do you mind? = '괜찮으세요?' 자리를 비켜 달라거나 양해를 구할 때 쓰는 정중한 표현.",
         "chunks": [
           {
-            "start": 1.68,
-            "end": 3.16,
+            "start": 1.0,
+            "end": 2.6,
             "en": "Excuse me."
           },
           {
-            "start": 3.23,
-            "end": 5.01,
+            "start": 2.6,
+            "end": 4.4,
             "en": "Do you mind?"
           },
           {
-            "start": 5.08,
-            "end": 8.64,
+            "start": 4.4,
+            "end": 8.6,
             "en": "Everywhere else is full."
           }
         ],
@@ -2207,40 +2207,40 @@ window.VIDEOS = [
         ]
       },
       {
-        "start": 10.44,
-        "end": 16.92,
+        "start": 8.8,
+        "end": 16.9,
         "en": "Not at all. I'm Ron, by the way. Ron Weasley. I'm Harry. Harry Potter.",
         "ko": "그럼요. 참, 난 론이야. 론 위즐리. 난 해리야. 해리 포터.",
         "tip": "Not at all = '전혀요, 괜찮아요'. by the way = '참, 그런데'(화제 전환).",
         "chunks": [
           {
-            "start": 10.44,
-            "end": 11.51,
+            "start": 8.8,
+            "end": 10.6,
             "en": "Not at all."
           },
           {
-            "start": 11.58,
-            "end": 12.26,
+            "start": 10.8,
+            "end": 12.1,
             "en": "I'm Ron,"
           },
           {
-            "start": 12.33,
-            "end": 13.4,
+            "start": 12.1,
+            "end": 13.2,
             "en": "by the way."
           },
           {
-            "start": 13.47,
-            "end": 14.64,
+            "start": 13.2,
+            "end": 14.4,
             "en": "Ron Weasley."
           },
           {
-            "start": 14.71,
-            "end": 15.59,
+            "start": 14.4,
+            "end": 15.5,
             "en": "I'm Harry."
           },
           {
-            "start": 15.66,
-            "end": 16.92,
+            "start": 15.5,
+            "end": 16.9,
             "en": "Harry Potter."
           }
         ],
@@ -2260,35 +2260,35 @@ window.VIDEOS = [
         ]
       },
       {
-        "start": 17.2,
-        "end": 27.41,
+        "start": 17.0,
+        "end": 25.4,
         "en": "So... so is it true? I mean... do you really have the... the what?",
         "ko": "그러니까… 그거 사실이야? 그러니까… 진짜로 그… 그 뭐 있잖아?",
         "tip": "Is it true? = '사실이야?'. 말끝을 what으로 흐리는 더듬는 말투가 이 장면의 포인트입니다.",
         "chunks": [
           {
-            "start": 17.2,
-            "end": 17.73,
+            "start": 17.0,
+            "end": 17.8,
             "en": "So..."
           },
           {
             "start": 17.8,
-            "end": 20.28,
+            "end": 20.0,
             "en": "so is it true?"
           },
           {
-            "start": 20.35,
-            "end": 21.6,
+            "start": 20.0,
+            "end": 21.5,
             "en": "I mean..."
           },
           {
-            "start": 21.67,
-            "end": 25.74,
+            "start": 21.5,
+            "end": 24.0,
             "en": "do you really have the..."
           },
           {
-            "start": 25.81,
-            "end": 27.41,
+            "start": 24.0,
+            "end": 25.4,
             "en": "the what?"
           }
         ],
@@ -2308,21 +2308,26 @@ window.VIDEOS = [
         ]
       },
       {
-        "start": 27.44,
-        "end": 31.96,
-        "en": "The scar? ... Yeah.",
-        "ko": "그 흉터? … 응.",
-        "tip": "scar = '흉터'. 짧은 Yeah.에 무게를 두고 따라 해 보세요.",
+        "start": 25.4,
+        "end": 30.5,
+        "en": "The scar? Oh. Wicked.",
+        "ko": "그 흉터? 어. 대단하다.",
+        "tip": "scar = '흉터'. wicked는 영국 구어로 '멋지다, 대단하다'라는 감탄입니다.",
         "chunks": [
           {
-            "start": 27.44,
-            "end": 30.5,
-            "en": "The scar? ..."
+            "start": 25.4,
+            "end": 28.0,
+            "en": "The scar?"
           },
           {
-            "start": 30.57,
-            "end": 31.96,
-            "en": "Yeah."
+            "start": 28.0,
+            "end": 29.0,
+            "en": "Oh."
+          },
+          {
+            "start": 29.0,
+            "end": 30.5,
+            "en": "Wicked."
           }
         ],
         "vocab": [
@@ -2330,25 +2335,31 @@ window.VIDEOS = [
             "expr": "scar",
             "meaning": "흉터",
             "pos": "단어",
-            "blank": "The ____? ... Yeah."
+            "blank": "The ____? Oh. Wicked."
+          },
+          {
+            "expr": "Wicked",
+            "meaning": "멋지다, 대단하다",
+            "pos": "단어",
+            "blank": "The scar? Oh. ____."
           }
         ]
       },
       {
-        "start": 36.72,
-        "end": 42.53,
+        "start": 34.5,
+        "end": 42.2,
         "en": "No, thanks. I'm all set.",
         "ko": "아뇨, 괜찮아요. 준비 다 됐어요.",
         "tip": "I'm all set = '난 다 됐어요, 필요 없어요'. 권유를 거절할 때 아주 자연스러운 표현.",
         "chunks": [
           {
-            "start": 36.72,
-            "end": 39.45,
+            "start": 34.5,
+            "end": 37.5,
             "en": "No, thanks."
           },
           {
-            "start": 39.52,
-            "end": 42.53,
+            "start": 37.5,
+            "end": 42.2,
             "en": "I'm all set."
           }
         ],
@@ -2492,30 +2503,30 @@ window.VIDEOS = [
         ]
       },
       {
-        "start": 106.6,
-        "end": 112.28,
-        "en": "Oh, he's gone! Well, you can't expect him to hang around all day, can you?",
-        "ko": "아, 사라졌네! 뭐, 하루 종일 거기 머물러 있길 기대할 순 없잖아?",
+        "start": 105.0,
+        "end": 112.5,
+        "en": "Hey, he's gone! Well, you can't expect him to hang around all day, can you?",
+        "ko": "어, 사라졌네! 뭐, 하루 종일 거기 머물러 있길 기대할 순 없잖아?",
         "tip": "expect A to ~ = 'A가 ~하길 기대하다'. hang around = '어슬렁거리며 머물다'.",
         "chunks": [
           {
-            "start": 106.6,
-            "end": 107.57,
-            "en": "Oh, he's gone!"
+            "start": 105.0,
+            "end": 107.2,
+            "en": "Hey, he's gone!"
           },
           {
-            "start": 107.64,
-            "end": 109.65,
+            "start": 107.2,
+            "end": 109.5,
             "en": "Well, you can't expect him"
           },
           {
-            "start": 109.72,
-            "end": 111.57,
+            "start": 109.5,
+            "end": 111.5,
             "en": "to hang around all day,"
           },
           {
-            "start": 111.64,
-            "end": 112.28,
+            "start": 111.5,
+            "end": 112.5,
             "en": "can you?"
           }
         ],
@@ -2524,31 +2535,31 @@ window.VIDEOS = [
             "expr": "hang around",
             "meaning": "머물러 있다, 어슬렁거리다",
             "pos": "구문",
-            "blank": "Oh, he's gone! Well, you can't expect him to ____ all day, can you?"
+            "blank": "Hey, he's gone! Well, you can't expect him to ____ all day, can you?"
           },
           {
             "expr": "can't expect him to",
             "meaning": "그가 ~하길 기대할 순 없다",
             "pos": "구문",
-            "blank": "Oh, he's gone! Well, you ____ hang around all day, can you?"
+            "blank": "Hey, he's gone! Well, you ____ hang around all day, can you?"
           }
         ]
       },
       {
-        "start": 129.6,
-        "end": 135.2,
+        "start": 123.0,
+        "end": 132.5,
         "en": "Has anyone seen a toad? A boy named Neville has lost one.",
         "ko": "혹시 두꺼비 본 사람? 네빌이라는 애가 한 마리 잃어버렸대.",
         "tip": "Has anyone seen ~? = '~ 본 사람 있나요?'. a boy named Neville처럼 과거분사가 명사를 꾸밉니다.",
         "chunks": [
           {
-            "start": 129.6,
-            "end": 131.87,
+            "start": 123.0,
+            "end": 127.0,
             "en": "Has anyone seen a toad?"
           },
           {
-            "start": 131.94,
-            "end": 135.2,
+            "start": 127.0,
+            "end": 132.5,
             "en": "A boy named Neville has lost one."
           }
         ],
@@ -2568,20 +2579,20 @@ window.VIDEOS = [
         ]
       },
       {
-        "start": 136.0,
-        "end": 140.32,
+        "start": 134.5,
+        "end": 140.0,
         "en": "Oh! Are you doing magic? Let's see then.",
         "ko": "오! 너 마법 할 줄 알아? 그럼 한번 해 봐.",
         "tip": "Let's see then = '그럼 어디 한번 보자'. then이 '그럼'의 뜻으로 붙었습니다.",
         "chunks": [
           {
-            "start": 136.0,
-            "end": 138.64,
+            "start": 134.5,
+            "end": 137.8,
             "en": "Oh! Are you doing magic?"
           },
           {
-            "start": 138.71,
-            "end": 140.32,
+            "start": 137.8,
+            "end": 140.0,
             "en": "Let's see then."
           }
         ],
@@ -2601,15 +2612,15 @@ window.VIDEOS = [
         ]
       },
       {
-        "start": 151.48,
-        "end": 156.9,
+        "start": 150.8,
+        "end": 155.5,
         "en": "Are you sure that's a real spell?",
         "ko": "그게 진짜 주문인지는 확실해?",
         "tip": "Are you sure (that) ~? = '~라는 게 확실해?' 상대 말을 부드럽게 의심하는 표현입니다.",
         "chunks": [
           {
-            "start": 151.48,
-            "end": 156.9,
+            "start": 150.8,
+            "end": 155.5,
             "en": "Are you sure that's a real spell?"
           }
         ],
@@ -2629,30 +2640,30 @@ window.VIDEOS = [
         ]
       },
       {
-        "start": 177.32,
-        "end": 189.04,
+        "start": 177.5,
+        "end": 186.5,
         "en": "Holy cricket. You're Harry Potter! I'm Hermione Granger. And you are?",
         "ko": "세상에. 너 해리 포터구나! 난 헤르미온느 그레인저야. 그쪽은?",
         "tip": "Holy cricket은 놀랄 때 쓰는 영국식 감탄. And you are?는 이름을 묻는 정중한 한마디입니다.",
         "chunks": [
           {
-            "start": 177.32,
-            "end": 179.66,
+            "start": 177.5,
+            "end": 179.5,
             "en": "Holy cricket."
           },
           {
-            "start": 179.73,
-            "end": 183.15,
+            "start": 179.5,
+            "end": 182.0,
             "en": "You're Harry Potter!"
           },
           {
-            "start": 183.22,
-            "end": 186.81,
+            "start": 182.0,
+            "end": 184.6,
             "en": "I'm Hermione Granger."
           },
           {
-            "start": 186.88,
-            "end": 189.04,
+            "start": 184.6,
+            "end": 186.5,
             "en": "And you are?"
           }
         ],
@@ -2672,25 +2683,25 @@ window.VIDEOS = [
         ]
       },
       {
-        "start": 198.2,
-        "end": 205.2,
+        "start": 197.8,
+        "end": 203.5,
         "en": "You've got dirt on your nose, by the way. Did you know?",
         "ko": "참, 코에 흙 묻었어. 알고 있었어?",
         "tip": "have got = have의 영국식 구어. Did you know?를 덧붙이면 '혹시 알았어?'의 가벼운 느낌이 납니다.",
         "chunks": [
           {
-            "start": 198.2,
-            "end": 201.89,
+            "start": 197.8,
+            "end": 200.8,
             "en": "You've got dirt on your nose,"
           },
           {
-            "start": 201.96,
-            "end": 203.41,
+            "start": 200.8,
+            "end": 202.0,
             "en": "by the way."
           },
           {
-            "start": 203.48,
-            "end": 205.2,
+            "start": 202.0,
+            "end": 203.5,
             "en": "Did you know?"
           }
         ],
