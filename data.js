@@ -3,6 +3,403 @@
    accent: US(미국식) / UK(영국식) — 홈 필터와 발음 체크 언어(en-US / en-GB)에 쓰입니다. */
 window.VIDEOS = [
   {
+    "id": "ted-friendship-brain",
+    "date": "2026-12-18",
+    "videoId": "YmVpwXH4jhA",
+    "title": "TED-Ed: 우정이 뇌에 미치는 놀라운 영향",
+    "channel": "TED-Ed · Shannon Odell",
+    "level": "중급",
+    "topic": "우정 · 뇌과학과 일상 비유",
+    "accent": "US",
+    "duration": 244,
+    "desc": "단짝 친구와 있을 때 왜 마음이 잘 통하는지, 10대 시절 우정이 왜 유독 깊게 느껴지는지 뇌과학으로 풀어낸 4분짜리 미국식 애니메이션 강연입니다.",
+    "sentences": [
+      {
+        "start": 11.05,
+        "end": 14.14,
+        "en": "What is it about these connections that make them so unique?",
+        "ko": "이런 관계의 어떤 점이 그토록 특별하게 만드는 걸까요?",
+        "tip": "What is it about A that ~? = 'A의 도대체 어떤 점이 ~하게 만드는 걸까?' 이유나 매력을 콕 집어 물을 때 자주 쓰는 구문이에요.",
+        "chunks": [
+          {
+            "start": 11.05,
+            "end": 12.1,
+            "en": "What is it about"
+          },
+          {
+            "start": 12.1,
+            "end": 13.05,
+            "en": "these connections"
+          },
+          {
+            "start": 13.05,
+            "end": 14.14,
+            "en": "that make them so unique?"
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "unique",
+            "meaning": "독특한, 특별한",
+            "pos": "형용사",
+            "blank": "What is it about these connections that make them so ____?"
+          }
+        ]
+      },
+      {
+        "start": 20.35,
+        "end": 29.69,
+        "en": "If I could somehow design a best friend, you know, put together all the ideal qualities of my perfect match, that person would pale in comparison to Priya.",
+        "ko": "어떻게든 단짝을 직접 설계해서 완벽한 짝의 이상적인 자질을 다 모은다고 해도, 그 사람은 프리야에 비하면 빛이 바랠 거예요.",
+        "tip": "pale in comparison to ~ = '~에 비하면 빛이 바래다 / 비교가 안 되다'. put together = '(요소들을) 하나로 모으다'.",
+        "chunks": [
+          {
+            "start": 20.35,
+            "end": 23.27,
+            "en": "If I could somehow design a best friend, you know,"
+          },
+          {
+            "start": 23.27,
+            "end": 26.19,
+            "en": "put together all the ideal qualities of my perfect match,"
+          },
+          {
+            "start": 26.48,
+            "end": 29.69,
+            "en": "that person would pale in comparison to Priya."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "put together",
+            "meaning": "모으다, 조합하다",
+            "pos": "구동사",
+            "blank": "If I could somehow design a best friend, ____ all the ideal qualities of my perfect match."
+          },
+          {
+            "expr": "pale in comparison to",
+            "meaning": "~에 비하면 빛이 바래다",
+            "pos": "표현",
+            "blank": "That person would ____ Priya."
+          }
+        ]
+      },
+      {
+        "start": 29.9,
+        "end": 34.91,
+        "en": "She can turn any situation into a good time— chemistry lab, band practice.",
+        "ko": "그녀는 화학 실험이든 밴드 연습이든 어떤 상황도 즐거운 시간으로 바꿔 버려요.",
+        "tip": "turn A into B = 'A를 B로 바꾸다'. turn any situation into a good time은 분위기를 잘 띄우는 친구를 묘사할 때 딱 좋아요.",
+        "chunks": [
+          {
+            "start": 29.9,
+            "end": 31.35,
+            "en": "She can turn any situation"
+          },
+          {
+            "start": 31.35,
+            "end": 32.82,
+            "en": "into a good time—"
+          },
+          {
+            "start": 32.82,
+            "end": 34.91,
+            "en": "chemistry lab, band practice."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "turn into",
+            "meaning": "~로 바꾸다",
+            "pos": "구동사",
+            "blank": "She can ____ any situation ____ a good time."
+          }
+        ]
+      },
+      {
+        "start": 39.24,
+        "end": 41.0,
+        "en": "And she's always there for me.",
+        "ko": "그리고 그녀는 언제나 내 곁을 지켜 줘요.",
+        "tip": "be there for someone = '누군가 힘들 때 곁에 있어 주다, 든든히 편이 돼 주다'. 일상 회화에서 정말 많이 씁니다.",
+        "chunks": [
+          {
+            "start": 39.24,
+            "end": 40.05,
+            "en": "And she's always"
+          },
+          {
+            "start": 40.05,
+            "end": 41.0,
+            "en": "there for me."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "be there for",
+            "meaning": "~의 곁을 지켜 주다",
+            "pos": "표현",
+            "blank": "And she's always ____ me."
+          }
+        ]
+      },
+      {
+        "start": 46.04,
+        "end": 48.42,
+        "en": "It felt like my whole world was crashing down.",
+        "ko": "온 세상이 무너져 내리는 것 같은 기분이었어요.",
+        "tip": "crash down = '와르르 무너지다'. It felt like ~ = '마치 ~인 것 같았다'. 감정 묘사에 아주 자연스러운 비유예요.",
+        "chunks": [
+          {
+            "start": 46.04,
+            "end": 47.15,
+            "en": "It felt like my whole world"
+          },
+          {
+            "start": 47.15,
+            "end": 48.42,
+            "en": "was crashing down."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "crash down",
+            "meaning": "무너져 내리다",
+            "pos": "구동사",
+            "blank": "It felt like my whole world was ____."
+          }
+        ]
+      },
+      {
+        "start": 48.75,
+        "end": 52.34,
+        "en": "But as soon as I told Priya, boom, she was at my door.",
+        "ko": "하지만 프리야한테 말하자마자, 딱 그 순간 우리 집 문 앞에 와 있었어요.",
+        "tip": "as soon as ~ = '~하자마자'. boom은 이야기의 전환을 살릴 때 '짠, 바로 그때!' 느낌으로 넣는 구어체 감탄사예요.",
+        "chunks": [
+          {
+            "start": 48.75,
+            "end": 50.45,
+            "en": "But as soon as I told Priya,"
+          },
+          {
+            "start": 50.45,
+            "end": 52.34,
+            "en": "boom, she was at my door."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "as soon as",
+            "meaning": "~하자마자",
+            "pos": "접속사",
+            "blank": "But ____ I told Priya, boom, she was at my door."
+          }
+        ]
+      },
+      {
+        "start": 52.8,
+        "end": 56.72,
+        "en": "I was a wreck, but she sat there with me and listened.",
+        "ko": "나는 완전히 엉망이었는데, 그녀는 내 옆에 앉아서 이야기를 들어줬어요.",
+        "tip": "I was a wreck = '멘붕이었다 / 완전히 엉망진창이었다'. 감정적·체력적으로 망가진 상태를 뜻하는 흔한 구어 표현입니다.",
+        "chunks": [
+          {
+            "start": 52.8,
+            "end": 54.4,
+            "en": "I was a wreck,"
+          },
+          {
+            "start": 54.4,
+            "end": 56.72,
+            "en": "but she sat there with me and listened."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "be a wreck",
+            "meaning": "완전히 엉망이다, 멘붕이다",
+            "pos": "표현",
+            "blank": "I ____, but she sat there with me and listened."
+          }
+        ]
+      },
+      {
+        "start": 56.72,
+        "end": 60.6,
+        "en": "We're always on the same page; it's as if we can read each other's minds!",
+        "ko": "우리는 언제나 뜻이 잘 맞아요. 마치 서로의 마음을 읽을 수 있는 것처럼요!",
+        "tip": "on the same page = '생각·입장이 같다, 죽이 잘 맞다'. read someone's mind = '남의 속마음을 읽다'.",
+        "chunks": [
+          {
+            "start": 56.72,
+            "end": 58.39,
+            "en": "We're always on the same page;"
+          },
+          {
+            "start": 58.39,
+            "end": 60.6,
+            "en": "it's as if we can read each other's minds!"
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "on the same page",
+            "meaning": "생각이 같은, 뜻이 맞는",
+            "pos": "표현",
+            "blank": "We're always ____; it's as if we can read each other's minds!"
+          },
+          {
+            "expr": "read each other's minds",
+            "meaning": "서로의 마음을 읽다",
+            "pos": "표현",
+            "blank": "It's as if we can ____!"
+          }
+        ]
+      },
+      {
+        "start": 60.6,
+        "end": 62.98,
+        "en": "And we can talk for hours— about anything.",
+        "ko": "그리고 무슨 주제로든 몇 시간이고 수다를 떨 수 있어요.",
+        "tip": "talk for hours = '몇 시간이고 이야기하다'. for + 시간 복수형(hours)으로 오랜 시간 지속됨을 강조합니다.",
+        "chunks": [
+          {
+            "start": 60.6,
+            "end": 61.85,
+            "en": "And we can talk for hours—"
+          },
+          {
+            "start": 61.85,
+            "end": 62.98,
+            "en": "about anything."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "for hours",
+            "meaning": "몇 시간 동안이나",
+            "pos": "부사구",
+            "blank": "And we can talk ____— about anything."
+          }
+        ]
+      },
+      {
+        "start": 63.18,
+        "end": 66.06,
+        "en": "I know my mom would say she has the phone bills to prove it.",
+        "ko": "엄마라면 그걸 증명할 전화 요금 고지서가 있다고 말하실 거예요.",
+        "tip": "have A to prove it = '그걸 증명할 A(증거)가 있다'. would say는 '아마 그렇게 말하실 거다'라는 가벼운 추측/농담 톤이에요.",
+        "chunks": [
+          {
+            "start": 63.18,
+            "end": 64.55,
+            "en": "I know my mom would say"
+          },
+          {
+            "start": 64.55,
+            "end": 66.06,
+            "en": "she has the phone bills to prove it."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "prove",
+            "meaning": "증명하다",
+            "pos": "동사",
+            "blank": "I know my mom would say she has the phone bills to ____ it."
+          }
+        ]
+      },
+      {
+        "start": 94.26,
+        "end": 96.72,
+        "en": "Teenage friends can seem attached at the hip.",
+        "ko": "십 대 친구들은 껌딱지처럼 한 몸처럼 붙어 다니는 것처럼 보일 수 있어요.",
+        "tip": "attached at the hip = '엉덩이가 붙은 것처럼 늘 붙어 다니는, 껌딱지 같은'. 친한 친구 사이를 묘사할 때 자주 쓰는 이디엄입니다.",
+        "chunks": [
+          {
+            "start": 94.26,
+            "end": 95.35,
+            "en": "Teenage friends can seem"
+          },
+          {
+            "start": 95.35,
+            "end": 96.72,
+            "en": "attached at the hip."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "attached at the hip",
+            "meaning": "늘 붙어 다니는, 껌딱지 같은",
+            "pos": "표현",
+            "blank": "Teenage friends can seem ____."
+          }
+        ]
+      },
+      {
+        "start": 231.69,
+        "end": 236.44,
+        "en": "Often without consciously thinking, you stroll at the same pace and follow the same path.",
+        "ko": "종종 의식적으로 생각하지도 않은 채, 같은 속도로 걷고 같은 길을 따라가죠.",
+        "tip": "stroll = '느긋하게 걷다, 산책하다'. at the same pace = '같은 보폭/속도로'.",
+        "chunks": [
+          {
+            "start": 231.69,
+            "end": 233.48,
+            "en": "Often without consciously thinking,"
+          },
+          {
+            "start": 233.48,
+            "end": 234.95,
+            "en": "you stroll at the same pace"
+          },
+          {
+            "start": 234.95,
+            "end": 236.44,
+            "en": "and follow the same path."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "at the same pace",
+            "meaning": "같은 속도로",
+            "pos": "부사구",
+            "blank": "You stroll ____ and follow the same path."
+          }
+        ]
+      },
+      {
+        "start": 236.44,
+        "end": 243.24,
+        "en": "You and your best friend may not be only on the same page, but also scientifically, in step.",
+        "ko": "당신과 단짝 친구는 마음만 통하는 게 아니라, 과학적으로도 발걸음이 딱 맞을지도 모릅니다.",
+        "tip": "not only A, but also B = 'A뿐만 아니라 B도'. in step = '발걸음이 맞는, 보조가 일치하는'. 앞의 on the same page를 멋지게 되받아치는 마무리예요.",
+        "chunks": [
+          {
+            "start": 236.44,
+            "end": 239.99,
+            "en": "You and your best friend may not be only on the same page,"
+          },
+          {
+            "start": 239.99,
+            "end": 243.24,
+            "en": "but also scientifically, in step."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "in step",
+            "meaning": "발걸음이 맞는, 보조를 맞춘",
+            "pos": "표현",
+            "blank": "You and your best friend may not be only on the same page, but also scientifically, ____."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "left-on-read",
     "date": "2026-12-17",
     "videoId": "fidjyJOjcXA",
