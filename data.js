@@ -2266,20 +2266,20 @@ window.VIDEOS = [
     "desc": "휴 그랜트의 영국식 말투가 가득한 서점 장면. 짧은 주고받기로 연음과 억양을 익히기 좋습니다.",
     "sentences": [
       {
-        "start": 3.54,
-        "end": 7.75,
+        "start": 5.76,
+        "end": 10.24,
         "en": "What book? / The one down your trousers.",
         "ko": "무슨 책이요? / 바지 속에 넣은 그 책이요.",
         "tip": "trousers는 영국식 '바지'(미국식은 pants). down your trousers의 리듬을 그대로 따라 해 보세요.",
         "chunks": [
           {
-            "start": 3.54,
-            "end": 4.66,
+            "start": 5.76,
+            "end": 7.37,
             "en": "What book? /"
           },
           {
-            "start": 4.73,
-            "end": 7.75,
+            "start": 7.44,
+            "end": 10.24,
             "en": "The one down your trousers."
           }
         ],
@@ -2293,15 +2293,15 @@ window.VIDEOS = [
         ]
       },
       {
-        "start": 7.83,
-        "end": 10.41,
+        "start": 10.32,
+        "end": 13.92,
         "en": "I don't have a book down my trousers.",
         "ko": "난 바지 속에 책 같은 거 없어요.",
         "tip": "I don't have + 명사 = '~이 없다'. 부정문에서도 a book을 그대로 두면 자연스럽습니다.",
         "chunks": [
           {
-            "start": 7.83,
-            "end": 10.41,
+            "start": 10.32,
+            "end": 13.92,
             "en": "I don't have a book down my trousers."
           }
         ],
@@ -2315,45 +2315,45 @@ window.VIDEOS = [
         ]
       },
       {
-        "start": 10.5,
-        "end": 20.21,
+        "start": 14.0,
+        "end": 22.8,
         "en": "Right. I tell you what. I'll call the police, and if I'm wrong about the whole \"book down the trousers\" scenario, I really apologize.",
         "ko": "그래요. 이렇게 하죠. 경찰을 부를게요. 그리고 '바지 속 책' 상황에 대해 내가 틀렸다면 정말 사과할게요.",
         "tip": "I tell you what = '이렇게 하자'(제안). the whole ~ scenario = '~라는 상황 전체'.",
         "chunks": [
           {
-            "start": 10.5,
-            "end": 10.95,
+            "start": 14.0,
+            "end": 14.49,
             "en": "Right."
           },
           {
-            "start": 11.02,
-            "end": 12.21,
+            "start": 14.56,
+            "end": 15.45,
             "en": "I tell you what."
           },
           {
-            "start": 12.28,
-            "end": 13.76,
+            "start": 15.52,
+            "end": 16.25,
             "en": "I'll call the police,"
           },
           {
-            "start": 13.83,
-            "end": 15.02,
+            "start": 16.32,
+            "end": 18.65,
             "en": "and if I'm wrong"
           },
           {
-            "start": 15.09,
-            "end": 16.28,
+            "start": 18.72,
+            "end": 19.69,
             "en": "about the whole"
           },
           {
-            "start": 16.35,
-            "end": 18.73,
+            "start": 19.76,
+            "end": 21.13,
             "en": "\"book down the trousers\" scenario,"
           },
           {
-            "start": 18.8,
-            "end": 20.21,
+            "start": 21.2,
+            "end": 22.8,
             "en": "I really apologize."
           }
         ],
@@ -2373,25 +2373,25 @@ window.VIDEOS = [
         ]
       },
       {
-        "start": 20.3,
-        "end": 25.68,
+        "start": 22.88,
+        "end": 27.68,
         "en": "Okay. What if I did have a book down my trousers?",
         "ko": "좋아요. 만약 내가 진짜 바지 속에 책을 넣고 있었다면요?",
         "tip": "What if + 과거형 = '만약 ~라면?' 상상을 던질 때 씁니다. did have로 강조한 형태도 눈여겨보세요.",
         "chunks": [
           {
-            "start": 20.3,
-            "end": 20.85,
+            "start": 22.88,
+            "end": 23.61,
             "en": "Okay."
           },
           {
-            "start": 20.92,
-            "end": 22.99,
+            "start": 23.68,
+            "end": 25.85,
             "en": "What if I did have"
           },
           {
-            "start": 23.06,
-            "end": 25.68,
+            "start": 25.92,
+            "end": 27.68,
             "en": "a book down my trousers?"
           }
         ],
@@ -2411,35 +2411,35 @@ window.VIDEOS = [
         ]
       },
       {
-        "start": 25.77,
-        "end": 33.77,
+        "start": 27.76,
+        "end": 34.16,
         "en": "Well, ideally, when I went back to the desk, you'd remove the Cadogan Guide to Bali from your trousers...",
         "ko": "글쎄, 이상적으로는 내가 계산대로 돌아갔을 때, 당신이 바지에서 『발리 여행 가이드』를 꺼내서…",
         "tip": "ideally = '이상적으로는'. you'd = you would, 가정의 결과를 나타냅니다.",
         "chunks": [
           {
-            "start": 25.77,
-            "end": 26.78,
+            "start": 27.76,
+            "end": 28.89,
             "en": "Well, ideally,"
           },
           {
-            "start": 26.85,
-            "end": 28.18,
+            "start": 28.96,
+            "end": 29.69,
             "en": "when I went back"
           },
           {
-            "start": 28.25,
-            "end": 29.19,
+            "start": 29.76,
+            "end": 30.41,
             "en": "to the desk,"
           },
           {
-            "start": 29.26,
-            "end": 31.59,
+            "start": 30.48,
+            "end": 32.89,
             "en": "you'd remove the Cadogan Guide"
           },
           {
-            "start": 31.66,
-            "end": 33.77,
+            "start": 32.96,
+            "end": 34.16,
             "en": "to Bali from your trousers..."
           }
         ],
@@ -2459,25 +2459,25 @@ window.VIDEOS = [
         ]
       },
       {
-        "start": 33.86,
-        "end": 37.06,
+        "start": 34.24,
+        "end": 39.04,
         "en": "...and either wipe it and put it back or buy it.",
         "ko": "…닦아서 제자리에 두거나, 아니면 사 가시면 됩니다.",
         "tip": "either A or B = 'A 또는 B'. wipe(닦다), put back(제자리에 두다)을 한 호흡에.",
         "chunks": [
           {
-            "start": 33.86,
-            "end": 35.15,
+            "start": 34.24,
+            "end": 36.57,
             "en": "...and either wipe it"
           },
           {
-            "start": 35.22,
-            "end": 36.31,
+            "start": 36.64,
+            "end": 37.21,
             "en": "and put it back"
           },
           {
-            "start": 36.38,
-            "end": 37.06,
+            "start": 37.28,
+            "end": 39.04,
             "en": "or buy it."
           }
         ],
@@ -2497,25 +2497,25 @@ window.VIDEOS = [
         ]
       },
       {
-        "start": 44.75,
-        "end": 48.62,
+        "start": 46.88,
+        "end": 51.04,
         "en": "I was gonna steal one, but now I've changed my mind.",
         "ko": "하나 훔치려고 했는데, 마음이 바뀌었어요.",
         "tip": "be gonna = be going to의 구어. change one's mind = '마음을 바꾸다'.",
         "chunks": [
           {
-            "start": 44.75,
-            "end": 46.39,
+            "start": 46.88,
+            "end": 47.93,
             "en": "I was gonna steal one,"
           },
           {
-            "start": 46.46,
-            "end": 47.36,
+            "start": 48.0,
+            "end": 48.49,
             "en": "but now I've"
           },
           {
-            "start": 47.43,
-            "end": 48.62,
+            "start": 48.56,
+            "end": 51.04,
             "en": "changed my mind."
           }
         ],
@@ -2535,20 +2535,20 @@ window.VIDEOS = [
         ]
       },
       {
-        "start": 48.71,
-        "end": 51.63,
+        "start": 51.12,
+        "end": 53.6,
         "en": "Oh, signed by the author, I see.",
         "ko": "아, 작가 사인이 들어 있네요.",
         "tip": "I see = '그렇군요'. signed by the author는 명사를 뒤에서 꾸미는 과거분사입니다.",
         "chunks": [
           {
-            "start": 48.71,
-            "end": 50.99,
+            "start": 51.12,
+            "end": 52.33,
             "en": "Oh, signed by the author,"
           },
           {
-            "start": 51.06,
-            "end": 51.63,
+            "start": 52.4,
+            "end": 53.6,
             "en": "I see."
           }
         ],
@@ -2568,25 +2568,25 @@ window.VIDEOS = [
         ]
       },
       {
-        "start": 54.13,
-        "end": 57.0,
+        "start": 55.76,
+        "end": 61.44,
         "en": "If you can find an unsigned one, it's worth an absolute fortune.",
         "ko": "사인 안 된 걸 찾으면, 그건 엄청난 값어치가 있어요.",
         "tip": "be worth a fortune = '큰돈이 된다'. absolute를 붙이면 '엄청난'의 느낌이 살아납니다.",
         "chunks": [
           {
-            "start": 54.13,
-            "end": 54.83,
+            "start": 55.76,
+            "end": 56.89,
             "en": "If you can find"
           },
           {
-            "start": 54.9,
-            "end": 55.61,
+            "start": 56.96,
+            "end": 57.69,
             "en": "an unsigned one,"
           },
           {
-            "start": 55.68,
-            "end": 57.0,
+            "start": 57.76,
+            "end": 61.44,
             "en": "it's worth an absolute fortune."
           }
         ],
@@ -2606,35 +2606,40 @@ window.VIDEOS = [
         ]
       },
       {
-        "start": 59.06,
-        "end": 70.52,
-        "en": "Excuse me. / Yes? / Can I have your autograph? / What's your name? / Rufus.",
-        "ko": "실례합니다. / 네? / 사인 좀 받을 수 있을까요? / 이름이 뭐예요? / 루퍼스요.",
+        "start": 61.52,
+        "end": 73.32,
+        "en": "Excuse me. / Yes? / Can I have your autograph? / Uh, sure. / What's your name? / Rufus.",
+        "ko": "실례합니다. / 네? / 사인 좀 받을 수 있을까요? / 어, 그래요. / 이름이 뭐예요? / 루퍼스요.",
         "tip": "Can I have + 명사? = '~을 받을 수 있을까요?' 가장 부드러운 요청 표현입니다.",
         "chunks": [
           {
-            "start": 59.06,
-            "end": 60.86,
+            "start": 61.52,
+            "end": 62.41,
             "en": "Excuse me. /"
           },
           {
-            "start": 60.93,
-            "end": 61.65,
+            "start": 62.48,
+            "end": 62.89,
             "en": "Yes? /"
           },
           {
-            "start": 61.72,
-            "end": 66.41,
+            "start": 62.96,
+            "end": 64.41,
             "en": "Can I have your autograph? /"
           },
           {
-            "start": 66.48,
-            "end": 69.37,
+            "start": 64.48,
+            "end": 69.29,
+            "en": "Uh, sure. /"
+          },
+          {
+            "start": 69.36,
+            "end": 70.25,
             "en": "What's your name? /"
           },
           {
-            "start": 69.44,
-            "end": 70.52,
+            "start": 70.32,
+            "end": 73.32,
             "en": "Rufus."
           }
         ],
@@ -2643,46 +2648,46 @@ window.VIDEOS = [
             "expr": "Can I have your autograph?",
             "meaning": "사인 좀 받을 수 있을까요?",
             "pos": "구문",
-            "blank": "Excuse me. / Yes? / ____ / What's your name? / Rufus."
+            "blank": "Excuse me. / Yes? / ____ / Uh, sure. / What's your name? / Rufus."
           },
           {
             "expr": "Excuse me",
             "meaning": "실례합니다",
             "pos": "구문",
-            "blank": "____. / Yes? / Can I have your autograph? / What's your name? / Rufus."
+            "blank": "____. / Yes? / Can I have your autograph? / Uh, sure. / What's your name? / Rufus."
           }
         ]
       },
       {
-        "start": 77.33,
-        "end": 82.37,
+        "start": 80.16,
+        "end": 84.8,
         "en": "That's my signature. And above it, it says, \"Dear Rufus, you belong in jail.\"",
         "ko": "이게 내 사인이에요. 그 위에는 '루퍼스에게, 넌 감옥에 가야 해'라고 적혀 있네요.",
         "tip": "belong in ~ = '~에 있어야 한다'. 여기서는 '감옥이 어울린다'는 농담입니다.",
         "chunks": [
           {
-            "start": 77.33,
-            "end": 78.62,
+            "start": 80.16,
+            "end": 81.05,
             "en": "That's my signature."
           },
           {
-            "start": 78.69,
-            "end": 79.58,
+            "start": 81.12,
+            "end": 81.53,
             "en": "And above it,"
           },
           {
-            "start": 79.65,
-            "end": 80.19,
+            "start": 81.6,
+            "end": 81.85,
             "en": "it says,"
           },
           {
-            "start": 80.26,
-            "end": 81.01,
+            "start": 81.92,
+            "end": 82.73,
             "en": "\"Dear Rufus,"
           },
           {
-            "start": 81.08,
-            "end": 82.37,
+            "start": 82.8,
+            "end": 84.8,
             "en": "you belong in jail.\""
           }
         ],
@@ -2702,30 +2707,30 @@ window.VIDEOS = [
         ]
       },
       {
-        "start": 86.29,
-        "end": 92.76,
+        "start": 87.84,
+        "end": 97.64,
         "en": "Do you want my phone number? / Tempting. But... no. Thank you.",
         "ko": "내 전화번호 알려줄까요? / 솔깃하네요. 하지만… 아니에요. 고마워요.",
         "tip": "Tempting = '솔깃하다'. But... no. Thank you.처럼 한 박자 쉬면 영국식 완곡한 거절이 됩니다.",
         "chunks": [
           {
-            "start": 86.29,
-            "end": 89.54,
+            "start": 87.84,
+            "end": 90.41,
             "en": "Do you want my phone number? /"
           },
           {
-            "start": 89.61,
-            "end": 90.65,
+            "start": 90.48,
+            "end": 91.61,
             "en": "Tempting."
           },
           {
-            "start": 90.72,
-            "end": 91.53,
+            "start": 91.68,
+            "end": 94.33,
             "en": "But... no."
           },
           {
-            "start": 91.6,
-            "end": 92.76,
+            "start": 94.4,
+            "end": 97.64,
             "en": "Thank you."
           }
         ],
@@ -2745,35 +2750,35 @@ window.VIDEOS = [
         ]
       },
       {
-        "start": 99.6,
-        "end": 106.19,
+        "start": 101.52,
+        "end": 108.0,
         "en": "Oh, right, right. So, uh-- Well, on second thoughts, maybe it's not that bad after all.",
         "ko": "아, 그러니까. 음… 아니, 다시 생각해 보니 그렇게 나쁘지도 않네요.",
         "tip": "on second thoughts = '다시 생각해 보니'(영국식, 미국식은 second thought). after all = '결국'.",
         "chunks": [
           {
-            "start": 99.6,
-            "end": 100.81,
+            "start": 101.52,
+            "end": 102.57,
             "en": "Oh, right, right."
           },
           {
-            "start": 100.88,
-            "end": 101.77,
+            "start": 102.64,
+            "end": 104.57,
             "en": "So, uh-- Well,"
           },
           {
-            "start": 101.84,
-            "end": 103.38,
+            "start": 104.64,
+            "end": 105.69,
             "en": "on second thoughts,"
           },
           {
-            "start": 103.45,
-            "end": 105.31,
+            "start": 105.76,
+            "end": 106.65,
             "en": "maybe it's not that bad"
           },
           {
-            "start": 105.38,
-            "end": 106.19,
+            "start": 106.72,
+            "end": 108.0,
             "en": "after all."
           }
         ],
@@ -2793,35 +2798,35 @@ window.VIDEOS = [
         ]
       },
       {
-        "start": 106.27,
-        "end": 112.82,
+        "start": 108.08,
+        "end": 114.8,
         "en": "Actually, it's a sort of a classic, really. None of those childish kebab stories you find in so many books these days.",
         "ko": "사실 이건 거의 고전이에요. 요즘 책들에 흔한 그 유치한 케밥 타령 같은 건 없죠.",
         "tip": "a sort of = '일종의'. kebab stories는 책 내용을 놀리는 표현입니다.",
         "chunks": [
           {
-            "start": 106.27,
-            "end": 108.47,
+            "start": 108.08,
+            "end": 110.73,
             "en": "Actually, it's a sort of a classic, really."
           },
           {
-            "start": 108.54,
-            "end": 109.81,
+            "start": 110.8,
+            "end": 111.77,
             "en": "None of those childish"
           },
           {
-            "start": 109.88,
-            "end": 111.14,
+            "start": 111.84,
+            "end": 112.81,
             "en": "kebab stories you find"
           },
           {
-            "start": 111.21,
-            "end": 112.14,
+            "start": 112.88,
+            "end": 113.45,
             "en": "in so many books"
           },
           {
-            "start": 112.21,
-            "end": 112.82,
+            "start": 113.52,
+            "end": 114.8,
             "en": "these days."
           }
         ],
@@ -2841,25 +2846,25 @@ window.VIDEOS = [
         ]
       },
       {
-        "start": 114.91,
-        "end": 122.5,
+        "start": 117.04,
+        "end": 126.28,
         "en": "I'll throw in one of those for free. Useful for lighting fires, wrapping fish, that sort of thing.",
         "ko": "그것도 하나 덤으로 끼워 드릴게요. 불 피우거나 생선 싸는 데 쓰면 됩니다, 그런 쓸모로요.",
         "tip": "throw in = '덤으로 끼워 주다'. that sort of thing = '그런 종류의 것'.",
         "chunks": [
           {
-            "start": 114.91,
-            "end": 117.68,
+            "start": 117.04,
+            "end": 118.81,
             "en": "I'll throw in one of those for free."
           },
           {
-            "start": 117.75,
-            "end": 119.81,
+            "start": 118.88,
+            "end": 121.77,
             "en": "Useful for lighting fires,"
           },
           {
-            "start": 119.88,
-            "end": 122.5,
+            "start": 121.84,
+            "end": 126.28,
             "en": "wrapping fish, that sort of thing."
           }
         ],
