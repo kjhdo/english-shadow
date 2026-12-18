@@ -3,6 +3,492 @@
    accent: US(미국식) / UK(영국식) — 홈 필터와 발음 체크 언어(en-US / en-GB)에 쓰입니다. */
 window.VIDEOS = [
   {
+    "id": "vox-coffee-naps",
+    "date": "2026-12-20",
+    "videoId": "CaI5LWj6ams",
+    "title": "Vox: 커피 낮잠(Coffee Nap)이 더 효과적인 이유",
+    "channel": "Vox",
+    "level": "중급",
+    "topic": "뉴스/다큐 · 수면 과학과 일상 팁",
+    "accent": "US",
+    "duration": 144,
+    "desc": "커피를 마신 직후 20분 이내로 낮잠을 자는 '커피 낮잠'의 과학적 원리와 실전 요령을 설명하는 Vox 영상입니다. 또렷한 미국식 내레이션과 일상·업무에서 바로 쓰는 동사구·설명 패턴을 14문장으로 쉐도잉합니다.",
+    "sentences": [
+      {
+        "start": 1.35,
+        "end": 5.5,
+        "en": "If you're feeling sleepy and you need a jolt of energy, there's something you should try.",
+        "ko": "졸음이 쏟아지고 에너지가 급히 필요하다면, 한 번 시도해 볼 만한 방법이 있습니다.",
+        "tip": "a jolt of energy = '갑작스러운 활력·에너지 충전'. 피곤할 때 커피나 운동 이야기를 꺼낼 때 아주 자연스러워요.",
+        "chunks": [
+          {
+            "start": 1.35,
+            "end": 2.42,
+            "en": "If you're feeling sleepy"
+          },
+          {
+            "start": 2.42,
+            "end": 4.05,
+            "en": "and you need a jolt of energy,"
+          },
+          {
+            "start": 4.05,
+            "end": 5.5,
+            "en": "there's something you should try."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "jolt of energy",
+            "meaning": "갑작스러운 활력, 에너지 충전",
+            "pos": "명사구",
+            "blank": "If you're feeling sleepy and you need a ____, there's something you should try."
+          }
+        ]
+      },
+      {
+        "start": 5.55,
+        "end": 8.8,
+        "en": "It's more effective than drinking coffee or taking a nap.",
+        "ko": "그냥 커피를 마시거나 낮잠만 자는 것보다 더 효과적입니다.",
+        "tip": "more effective than A or B = 'A나 B보다 더 효과적인'. 비교 대상을 동명사(drinking / taking)로 나란히 맞추는 리듬을 살려 보세요.",
+        "chunks": [
+          {
+            "start": 5.55,
+            "end": 6.48,
+            "en": "It's more effective than"
+          },
+          {
+            "start": 6.48,
+            "end": 7.32,
+            "en": "drinking coffee"
+          },
+          {
+            "start": 7.32,
+            "end": 8.8,
+            "en": "or taking a nap."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "take a nap",
+            "meaning": "낮잠을 자다",
+            "pos": "동사구",
+            "blank": "It's more effective than drinking coffee or ____."
+          }
+        ]
+      },
+      {
+        "start": 8.85,
+        "end": 13.15,
+        "en": "It's drinking coffee and then taking a nap. It's called a coffee nap.",
+        "ko": "커피를 마신 뒤 곧바로 낮잠을 자는 건데요. 이른바 '커피 낮잠'이라고 부릅니다.",
+        "tip": "and then = '그리고 나서'. It's called ~ = '~라고 불린다'. 새로운 개념을 소개할 때 쓰는 가장 깔끔한 패턴이에요.",
+        "chunks": [
+          {
+            "start": 8.85,
+            "end": 9.95,
+            "en": "It's drinking coffee"
+          },
+          {
+            "start": 9.95,
+            "end": 11.25,
+            "en": "and then taking a nap."
+          },
+          {
+            "start": 11.25,
+            "end": 13.15,
+            "en": "It's called a coffee nap."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "be called",
+            "meaning": "~라고 불리다",
+            "pos": "구문",
+            "blank": "It's ____ a coffee nap."
+          }
+        ]
+      },
+      {
+        "start": 13.28,
+        "end": 17.15,
+        "en": "It might sound kind of crazy because most people realize that caffeine interferes with sleep.",
+        "ko": "대부분 카페인이 수면을 방해한다는 걸 알기 때문에 좀 황당하게 들릴 수도 있습니다.",
+        "tip": "interfere with ~ = '~을 방해하다'. kind of는 구어에서 '카인다(kinda)'처럼 부드럽게 이어서 발음돼요.",
+        "chunks": [
+          {
+            "start": 13.28,
+            "end": 14.28,
+            "en": "It might sound kind of crazy"
+          },
+          {
+            "start": 14.28,
+            "end": 15.68,
+            "en": "because most people realize that"
+          },
+          {
+            "start": 15.68,
+            "end": 17.15,
+            "en": "caffeine interferes with sleep."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "interfere with",
+            "meaning": "~을 방해하다, 지장을 주다",
+            "pos": "구동사",
+            "blank": "Most people realize that caffeine ____ sleep."
+          },
+          {
+            "expr": "kind of",
+            "meaning": "좀, 약간",
+            "pos": "부사구",
+            "blank": "It might sound ____ crazy at first."
+          }
+        ]
+      },
+      {
+        "start": 17.2,
+        "end": 19.65,
+        "en": "But it takes a little while for the caffeine to affect you.",
+        "ko": "하지만 카페인이 몸에 작용하기까지는 시간이 조금 걸립니다.",
+        "tip": "it takes a little while for A to B = 'A가 B하는 데 시간이 좀 걸리다'. 일상 회화에서 빈도가 매우 높은 핵심 틀이에요.",
+        "chunks": [
+          {
+            "start": 17.2,
+            "end": 18.12,
+            "en": "But it takes a little while"
+          },
+          {
+            "start": 18.12,
+            "end": 19.65,
+            "en": "for the caffeine to affect you."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "take a little while",
+            "meaning": "시간이 좀 걸리다",
+            "pos": "동사구",
+            "blank": "But it ____ for the caffeine to affect you."
+          }
+        ]
+      },
+      {
+        "start": 24.88,
+        "end": 28.48,
+        "en": "If you spend those 20 minutes unconscious, you're going to wake up feeling pretty great.",
+        "ko": "그 20분을 잠든 채로 보내면 아주 개운한 기분으로 깨어나게 됩니다.",
+        "tip": "wake up feeling + 형용사 = '~한 기분으로 깨어나다'. going to는 자연스럽게 gonna로 연결해서 따라 말해 보세요.",
+        "chunks": [
+          {
+            "start": 24.88,
+            "end": 26.62,
+            "en": "If you spend those 20 minutes unconscious,"
+          },
+          {
+            "start": 26.62,
+            "end": 27.22,
+            "en": "you're going to wake up"
+          },
+          {
+            "start": 27.22,
+            "end": 28.48,
+            "en": "feeling pretty great."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "wake up feeling",
+            "meaning": "~한 기분으로 깨어나다",
+            "pos": "동사구",
+            "blank": "You're going to ____ pretty great."
+          }
+        ]
+      },
+      {
+        "start": 28.52,
+        "end": 32.35,
+        "en": "And to understand why, it helps to know what's making you feel groggy in the first place.",
+        "ko": "그 이유를 이해하려면 애초에 무엇이 우리를 몽롱하게 만드는지 알면 도움이 됩니다.",
+        "tip": "it helps to know ~ = '~을 알아 두면 도움이 된다'. in the first place = '애초에, 처음부터'.",
+        "chunks": [
+          {
+            "start": 28.52,
+            "end": 29.42,
+            "en": "And to understand why,"
+          },
+          {
+            "start": 29.42,
+            "end": 30.22,
+            "en": "it helps to know"
+          },
+          {
+            "start": 30.22,
+            "end": 31.44,
+            "en": "what's making you feel groggy"
+          },
+          {
+            "start": 31.44,
+            "end": 32.35,
+            "en": "in the first place."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "in the first place",
+            "meaning": "애초에, 처음부터",
+            "pos": "부사구",
+            "blank": "It helps to know what's making you feel groggy ____."
+          },
+          {
+            "expr": "groggy",
+            "meaning": "몽롱한, 비몽사몽의",
+            "pos": "형용사",
+            "blank": "What's making you feel ____ in the first place?"
+          }
+        ]
+      },
+      {
+        "start": 37.9,
+        "end": 44.15,
+        "en": "Adenosine is a byproduct of brain activity, so it builds up through the day and starts to slow down your neurons.",
+        "ko": "아데노신은 뇌 활동의 부산물이어서 하루 동안 서서히 쌓이며 신경세포의 속도를 늦추기 시작합니다.",
+        "tip": "build up = '쌓이다·축적되다', slow down = '느리게 하다'. 피로나 스트레스가 쌓인다고 말할 때도 build up을 자주 써요.",
+        "chunks": [
+          {
+            "start": 37.9,
+            "end": 40.25,
+            "en": "Adenosine is a byproduct of brain activity,"
+          },
+          {
+            "start": 40.25,
+            "end": 41.96,
+            "en": "so it builds up through the day"
+          },
+          {
+            "start": 41.96,
+            "end": 44.15,
+            "en": "and starts to slow down your neurons."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "build up",
+            "meaning": "서서히 쌓이다, 축적되다",
+            "pos": "구동사",
+            "blank": "So it ____ through the day and makes you tired."
+          },
+          {
+            "expr": "slow down",
+            "meaning": "속도를 늦추다, 둔화시키다",
+            "pos": "구동사",
+            "blank": "It starts to ____ your neurons."
+          }
+        ]
+      },
+      {
+        "start": 57.0,
+        "end": 59.55,
+        "en": "Caffeine keeps your brain from slowing itself down.",
+        "ko": "카페인은 뇌가 스스로 느려지지 못하도록 막아 줍니다.",
+        "tip": "keep A from -ing = 'A가 ~하지 못하게 막다'. stop/prevent와 바꿔 쓸 수 있는 회화 최빈출 패턴이에요.",
+        "chunks": [
+          {
+            "start": 57.0,
+            "end": 58.08,
+            "en": "Caffeine keeps your brain"
+          },
+          {
+            "start": 58.08,
+            "end": 59.55,
+            "en": "from slowing itself down."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "keep A from -ing",
+            "meaning": "A가 ~하지 못하게 막다",
+            "pos": "구문",
+            "blank": "Caffeine ____ your brain ____ slowing itself down."
+          }
+        ]
+      },
+      {
+        "start": 59.56,
+        "end": 63.9,
+        "en": "The great thing about coffee naps is that sleep naturally clears out adenosine from the brain.",
+        "ko": "커피 낮잠의 좋은 점은 잠이 뇌에서 아데노신을 자연스럽게 비워 낸다는 것입니다.",
+        "tip": "The great thing about ~ is that ... = '~의 좋은 점은 ...라는 것이다'. 장점을 강조할 때 쓰기 좋은 시작 구문이에요.",
+        "chunks": [
+          {
+            "start": 59.56,
+            "end": 61.42,
+            "en": "The great thing about coffee naps is that"
+          },
+          {
+            "start": 61.42,
+            "end": 62.74,
+            "en": "sleep naturally clears out"
+          },
+          {
+            "start": 62.74,
+            "end": 63.9,
+            "en": "adenosine from the brain."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "clear out",
+            "meaning": "말끔히 비워 내다, 제거하다",
+            "pos": "구동사",
+            "blank": "Sleep naturally ____ adenosine from the brain."
+          }
+        ]
+      },
+      {
+        "start": 67.98,
+        "end": 72.75,
+        "en": "So what's the evidence that this really works? There's not a huge body of work, but there are a few different studies.",
+        "ko": "그럼 이게 정말 효과가 있다는 근거는 뭘까요? 방대한 연구가 있는 건 아니지만, 몇 가지 연구 결과가 있습니다.",
+        "tip": "a body of work = '축적된 연구·작품군'. 근거를 차분하게 짚어 줄 때 아주 세련되게 들리는 표현이에요.",
+        "chunks": [
+          {
+            "start": 67.98,
+            "end": 69.85,
+            "en": "So what's the evidence that this really works?"
+          },
+          {
+            "start": 69.85,
+            "end": 71.04,
+            "en": "There's not a huge body of work,"
+          },
+          {
+            "start": 71.04,
+            "end": 72.75,
+            "en": "but there are a few different studies."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "body of work",
+            "meaning": "축적된 연구·작업 성과",
+            "pos": "명사구",
+            "blank": "There's not a huge ____, but there are a few different studies."
+          }
+        ]
+      },
+      {
+        "start": 97.2,
+        "end": 100.02,
+        "en": "The challenge of the coffee nap is to time it just right.",
+        "ko": "커피 낮잠에서 어려운 점은 타이밍을 딱 맞게 잡는 것입니다.",
+        "tip": "time it just right = '타이밍을 딱 맞게 맞추다'. time을 동사('시간을 맞추다')로 쓰는 원어민 감각을 익혀 보세요.",
+        "chunks": [
+          {
+            "start": 97.2,
+            "end": 98.58,
+            "en": "The challenge of the coffee nap"
+          },
+          {
+            "start": 98.58,
+            "end": 100.02,
+            "en": "is to time it just right."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "time it just right",
+            "meaning": "타이밍을 딱 맞게 잡다",
+            "pos": "동사구",
+            "blank": "The challenge of the coffee nap is to ____."
+          }
+        ]
+      },
+      {
+        "start": 115.95,
+        "end": 121.45,
+        "en": "If you have trouble falling asleep that quickly, the studies found that you can still benefit from the coffee nap.",
+        "ko": "그렇게 빨리 잠드는 게 어렵더라도, 연구에 따르면 여전히 커피 낮잠의 효과를 볼 수 있습니다.",
+        "tip": "have trouble -ing = '~하는 데 어려움을 겪다'. benefit from ~ = '~에서 효과를 얻다'.",
+        "chunks": [
+          {
+            "start": 115.95,
+            "end": 118.22,
+            "en": "If you have trouble falling asleep that quickly,"
+          },
+          {
+            "start": 118.22,
+            "end": 119.48,
+            "en": "the studies found that you can still"
+          },
+          {
+            "start": 119.48,
+            "end": 121.45,
+            "en": "benefit from the coffee nap."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "have trouble -ing",
+            "meaning": "~하는 데 어려움을 겪다",
+            "pos": "구문",
+            "blank": "If you ____ falling asleep that quickly..."
+          },
+          {
+            "expr": "benefit from",
+            "meaning": "~에서 이득·효과를 얻다",
+            "pos": "구동사",
+            "blank": "You can still ____ the coffee nap."
+          }
+        ]
+      },
+      {
+        "start": 121.55,
+        "end": 130.5,
+        "en": "Even just drinking the caffeine and getting a few minutes of restful half-sleep, half-awakeness is going to make you feel more alert when you do get up 20 minutes later.",
+        "ko": "카페인을 마시고 몇 분만이라도 편안하게 반쯤 잠든 상태로 쉬는 것만으로, 20분 뒤에 일어났을 때 훨씬 더 정신이 또렷해집니다.",
+        "tip": "when you do get up의 do는 강조('막상 일어났을 때')예요. alert = '정신이 또렷한, 기민한'.",
+        "chunks": [
+          {
+            "start": 121.55,
+            "end": 122.92,
+            "en": "Even just drinking the caffeine"
+          },
+          {
+            "start": 122.92,
+            "end": 124.48,
+            "en": "and getting a few minutes of"
+          },
+          {
+            "start": 124.48,
+            "end": 126.82,
+            "en": "restful half-sleep, half-awakeness"
+          },
+          {
+            "start": 126.82,
+            "end": 128.24,
+            "en": "is going to make you feel more alert"
+          },
+          {
+            "start": 128.24,
+            "end": 130.5,
+            "en": "when you do get up 20 minutes later."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "alert",
+            "meaning": "정신이 또렷한, 기민한",
+            "pos": "형용사",
+            "blank": "It's going to make you feel more ____ when you get up."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "ratatouille-ego-review",
     "date": "2026-12-19",
     "videoId": "FjhyXam1Je0",
