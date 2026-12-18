@@ -2082,7 +2082,7 @@ window.VIDEOS = [
       }
     ]
   },
-  {
+    {
     "id": "office",
     "date": "2026-12-14",
     "videoId": "C5JPw3qKCP8",
@@ -2095,25 +2095,25 @@ window.VIDEOS = [
     "desc": "사무실에서 쓰는 구어와 유머. 마이클이 읽어 주는 진정서에 짐의 장난이 담겨 있습니다.",
     "sentences": [
       {
-        "start": 0.27,
-        "end": 3.64,
+        "start": 0.03,
+        "end": 4.68,
         "en": "Okay, so, Dwight, in your own words, \"Someone replaced all my pens and pencils with crayons.\"",
         "ko": "자, 드와이트, 네 말로 직접 해 봐. '누군가 내 펜하고 연필을 전부 크레파스로 바꿔 놨어요.'",
         "tip": "in your own words = '네 말로 직접'. pen과 pencil을 구분해 쓰는 연습을 해 보세요.",
         "chunks": [
           {
-            "start": 0.27,
-            "end": 1.5,
+            "start": 0.03,
+            "end": 2.25,
             "en": "Okay, so, Dwight, in your own words,"
           },
           {
-            "start": 1.57,
-            "end": 2.64,
+            "start": 2.28,
+            "end": 3.98,
             "en": "\"Someone replaced all my pens"
           },
           {
-            "start": 2.71,
-            "end": 3.64,
+            "start": 4.02,
+            "end": 4.68,
             "en": "and pencils with crayons.\""
           }
         ],
@@ -2133,15 +2133,15 @@ window.VIDEOS = [
         ]
       },
       {
-        "start": 3.67,
-        "end": 5.74,
+        "start": 4.68,
+        "end": 6.75,
         "en": "I suspect Jim Halpert.",
         "ko": "짐 핼퍼트가 의심스럽습니다.",
         "tip": "suspect = '의심하다, 용의자로 보다'. 형사물에서 자주 듣는 단어입니다.",
         "chunks": [
           {
-            "start": 3.67,
-            "end": 5.74,
+            "start": 4.68,
+            "end": 6.75,
             "en": "I suspect Jim Halpert."
           }
         ],
@@ -2155,15 +2155,15 @@ window.VIDEOS = [
         ]
       },
       {
-        "start": 5.77,
-        "end": 8.61,
+        "start": 6.75,
+        "end": 9.65,
         "en": "\"Everyone has called me Dwayne all day.",
         "ko": "'모두가 하루 종일 나를 드웨인이라고 불렀어요.",
         "tip": "all day = '하루 종일'. Dwight를 Dwayne으로 부르는 장난이 포인트입니다.",
         "chunks": [
           {
-            "start": 5.77,
-            "end": 8.61,
+            "start": 6.75,
+            "end": 9.65,
             "en": "\"Everyone has called me Dwayne all day."
           }
         ],
@@ -2177,15 +2177,15 @@ window.VIDEOS = [
         ]
       },
       {
-        "start": 8.64,
-        "end": 11.35,
+        "start": 9.65,
+        "end": 12.1,
         "en": "I think Jim Halpert paid them to.\"",
         "ko": "짐 핼퍼트가 돈을 줘서 그렇게 하게 한 것 같습니다.'",
         "tip": "pay someone to do = '~에게 돈을 주고 ~하게 하다'. 문장 끝 to.는 앞의 paid them to를 받습니다.",
         "chunks": [
           {
-            "start": 8.64,
-            "end": 11.35,
+            "start": 9.65,
+            "end": 12.1,
             "en": "I think Jim Halpert paid them to.\""
           }
         ],
@@ -2199,20 +2199,20 @@ window.VIDEOS = [
         ]
       },
       {
-        "start": 11.38,
-        "end": 15.65,
+        "start": 12.1,
+        "end": 17.13,
         "en": "Yes. Five bucks each. And it was totally worth it.",
         "ko": "맞아요. 한 명당 5달러씩. 그리고 그건 완전히 그럴 만한 값어치가 있었죠.",
         "tip": "bucks는 dollar의 구어. worth it = '그만한 가치가 있다'.",
         "chunks": [
           {
-            "start": 11.38,
-            "end": 13.13,
+            "start": 12.1,
+            "end": 14.8,
             "en": "Yes. Five bucks each."
           },
           {
-            "start": 13.2,
-            "end": 15.65,
+            "start": 14.85,
+            "end": 17.13,
             "en": "And it was totally worth it."
           }
         ],
@@ -2232,45 +2232,45 @@ window.VIDEOS = [
         ]
       },
       {
-        "start": 15.68,
-        "end": 24.69,
+        "start": 17.13,
+        "end": 26.4,
         "en": "This morning, I found a bloody glove in my desk drawer, and Jim Halpert tried to convince me I committed murder. I think he may be the real murderer.",
         "ko": "오늘 아침 서랍에서 피 묻은 장갑을 발견했는데, 짐 핼퍼트가 나보고 살인을 저질렀다고 믿게 하려 했어요. 진짜 범인은 자기인 것 같습니다.",
         "tip": "convince A (that) ~ = 'A에게 ~라고 믿게 하다'. bloody glove는 O.J. 심슨 재판으로 유명한 표현입니다.",
         "chunks": [
           {
-            "start": 15.68,
-            "end": 16.44,
+            "start": 17.13,
+            "end": 18.0,
             "en": "This morning,"
           },
           {
-            "start": 16.51,
-            "end": 17.87,
+            "start": 18.05,
+            "end": 19.55,
             "en": "I found a bloody glove"
           },
           {
-            "start": 17.94,
-            "end": 19.0,
+            "start": 19.59,
+            "end": 20.65,
             "en": "in my desk drawer,"
           },
           {
-            "start": 19.07,
-            "end": 20.36,
+            "start": 20.7,
+            "end": 21.92,
             "en": "and Jim Halpert tried"
           },
           {
-            "start": 20.43,
-            "end": 21.31,
+            "start": 21.96,
+            "end": 22.85,
             "en": "to convince me"
           },
           {
-            "start": 21.38,
-            "end": 22.5,
+            "start": 22.9,
+            "end": 24.1,
             "en": "I committed murder."
           },
           {
-            "start": 22.57,
-            "end": 24.69,
+            "start": 24.15,
+            "end": 26.4,
             "en": "I think he may be the real murderer."
           }
         ],
@@ -2290,45 +2290,45 @@ window.VIDEOS = [
         ]
       },
       {
-        "start": 24.72,
-        "end": 32.2,
+        "start": 26.45,
+        "end": 33.8,
         "en": "\"Jim Halpert said there was an abandoned infant in the women's room. When I went to save the child, I saw Meredith on the can.\"",
         "ko": "'짐 핼퍼트가 여자 화장실에 버려진 아기가 있다고 했어요. 아이를 구하러 갔더니 메러디스가 변기에 앉아 있더군요.'",
         "tip": "abandoned infant = '버려진 아기'. on the can = '변기에 앉아'(속어).",
         "chunks": [
           {
-            "start": 24.72,
-            "end": 25.7,
+            "start": 26.45,
+            "end": 27.3,
             "en": "\"Jim Halpert said"
           },
           {
-            "start": 25.77,
-            "end": 27.51,
+            "start": 27.35,
+            "end": 28.75,
             "en": "there was an abandoned infant"
           },
           {
-            "start": 27.58,
-            "end": 28.68,
+            "start": 28.8,
+            "end": 29.9,
             "en": "in the women's room."
           },
           {
-            "start": 28.75,
-            "end": 29.44,
+            "start": 29.95,
+            "end": 30.58,
             "en": "When I went"
           },
           {
-            "start": 29.51,
-            "end": 30.56,
+            "start": 30.6,
+            "end": 31.8,
             "en": "to save the child,"
           },
           {
-            "start": 30.63,
-            "end": 31.49,
+            "start": 31.85,
+            "end": 32.85,
             "en": "I saw Meredith"
           },
           {
-            "start": 31.56,
-            "end": 32.2,
+            "start": 32.9,
+            "end": 33.8,
             "en": "on the can.\""
           }
         ],
@@ -2348,30 +2348,30 @@ window.VIDEOS = [
         ]
       },
       {
-        "start": 34.13,
-        "end": 39.54,
+        "start": 35.7,
+        "end": 40.6,
         "en": "\"This morning, I knocked myself in the head with the phone.\"",
         "ko": "'오늘 아침에 전화기로 내 머리를 쳤어요.'",
         "tip": "knock oneself in the head = '자기 머리를 때리다'. 당한 일을 자기 시점으로 말하는 방식입니다.",
         "chunks": [
           {
-            "start": 34.13,
-            "end": 35.32,
+            "start": 35.7,
+            "end": 36.6,
             "en": "\"This morning,"
           },
           {
-            "start": 35.39,
-            "end": 36.94,
+            "start": 36.65,
+            "end": 37.75,
             "en": "I knocked myself"
           },
           {
-            "start": 37.01,
-            "end": 38.1,
+            "start": 37.8,
+            "end": 38.65,
             "en": "in the head"
           },
           {
-            "start": 38.17,
-            "end": 39.54,
+            "start": 38.67,
+            "end": 40.6,
             "en": "with the phone.\""
           }
         ],
@@ -2385,50 +2385,50 @@ window.VIDEOS = [
         ]
       },
       {
-        "start": 40.7,
-        "end": 49.12,
+        "start": 42.0,
+        "end": 50.31,
         "en": "That actually took a while. I had to put more and more nickels into his handset until he got used to the weight, and then I just took them all out.",
         "ko": "그건 사실 시간이 좀 걸렸어. 수화기에 동전을 점점 더 넣어 무게에 익숙해지게 만든 다음, 그걸 몽땅 빼 버렸거든.",
         "tip": "take a while = '시간이 걸리다'. get used to + 명사 = '~에 익숙해지다'.",
         "chunks": [
           {
-            "start": 40.7,
-            "end": 42.19,
+            "start": 42.0,
+            "end": 43.55,
             "en": "That actually took a while."
           },
           {
-            "start": 42.25,
-            "end": 43.24,
+            "start": 43.6,
+            "end": 44.5,
             "en": "I had to put more"
           },
           {
-            "start": 43.3,
-            "end": 44.24,
+            "start": 44.55,
+            "end": 45.4,
             "en": "and more nickels"
           },
           {
-            "start": 44.3,
-            "end": 45.24,
+            "start": 45.42,
+            "end": 46.5,
             "en": "into his handset"
           },
           {
-            "start": 45.3,
-            "end": 46.29,
+            "start": 46.55,
+            "end": 47.65,
             "en": "until he got used"
           },
           {
-            "start": 46.35,
-            "end": 47.13,
+            "start": 47.7,
+            "end": 48.55,
             "en": "to the weight,"
           },
           {
-            "start": 47.19,
-            "end": 47.79,
+            "start": 48.6,
+            "end": 49.15,
             "en": "and then I"
           },
           {
-            "start": 47.85,
-            "end": 49.12,
+            "start": 49.2,
+            "end": 50.31,
             "en": "just took them all out."
           }
         ],
@@ -2448,20 +2448,20 @@ window.VIDEOS = [
         ]
       },
       {
-        "start": 49.15,
-        "end": 55.32,
+        "start": 50.31,
+        "end": 55.35,
         "en": "\"Every time I typed my name, it said 'diapers.'\"",
         "ko": "'내 이름을 칠 때마다 '기저귀'라고 나왔어요.'",
         "tip": "every time + 주어 + 동사 = '~할 때마다'. 매크로로 글자를 바꿔 놓은 장난입니다.",
         "chunks": [
           {
-            "start": 49.15,
-            "end": 52.98,
+            "start": 50.31,
+            "end": 53.6,
             "en": "\"Every time I typed my name,"
           },
           {
-            "start": 53.05,
-            "end": 55.32,
+            "start": 53.64,
+            "end": 55.35,
             "en": "it said 'diapers.'\""
           }
         ],
@@ -2475,15 +2475,15 @@ window.VIDEOS = [
         ]
       },
       {
-        "start": 55.35,
-        "end": 57.53,
+        "start": 55.6,
+        "end": 58.3,
         "en": "Just a simple macro.",
         "ko": "그냥 간단한 매크로였어.",
         "tip": "just a simple ~ = '그냥 간단한 ~일 뿐'. 잘난 척을 살짝 눅여 말할 때 씁니다.",
         "chunks": [
           {
-            "start": 55.35,
-            "end": 57.53,
+            "start": 55.6,
+            "end": 58.3,
             "en": "Just a simple macro."
           }
         ],
@@ -2497,25 +2497,25 @@ window.VIDEOS = [
         ]
       },
       {
-        "start": 57.56,
-        "end": 62.2,
+        "start": 58.8,
+        "end": 63.5,
         "en": "You know, these actually don't sound that funny one after another.",
         "ko": "근데 말이야, 이거 하나씩 이어서 들으니까 그렇게 웃기진 않네.",
         "tip": "don't sound that funny = '그렇게 웃기게 들리지 않는다'. one after another = '잇달아, 차례로'.",
         "chunks": [
           {
-            "start": 57.56,
-            "end": 58.19,
+            "start": 58.8,
+            "end": 59.65,
             "en": "You know,"
           },
           {
-            "start": 58.26,
-            "end": 60.09,
+            "start": 59.69,
+            "end": 61.7,
             "en": "these actually don't sound"
           },
           {
-            "start": 60.16,
-            "end": 62.2,
+            "start": 61.74,
+            "end": 63.5,
             "en": "that funny one after another."
           }
         ],
@@ -2535,30 +2535,30 @@ window.VIDEOS = [
         ]
       },
       {
-        "start": 62.23,
-        "end": 68.67,
+        "start": 63.6,
+        "end": 69.5,
         "en": "But he does deserve it, though. \"By the end of the day, my desk was about two feet closer to the copier.\"",
         "ko": "그래도 그는 그럴 만해. '하루가 끝날 무렵 내 책상은 복사기에서 60cm쯤 가까워져 있었어요.'",
         "tip": "deserve it = '그럴 만하다'. two feet는 약 60cm, 미국식 길이 단위입니다.",
         "chunks": [
           {
-            "start": 62.23,
-            "end": 64.1,
+            "start": 63.6,
+            "end": 65.3,
             "en": "But he does deserve it, though."
           },
           {
-            "start": 64.17,
-            "end": 65.54,
+            "start": 65.35,
+            "end": 66.58,
             "en": "\"By the end of the day,"
           },
           {
-            "start": 65.61,
-            "end": 66.98,
+            "start": 66.6,
+            "end": 67.95,
             "en": "my desk was about two"
           },
           {
-            "start": 67.05,
-            "end": 68.67,
+            "start": 68.0,
+            "end": 69.5,
             "en": "feet closer to the copier.\""
           }
         ],
@@ -2578,25 +2578,25 @@ window.VIDEOS = [
         ]
       },
       {
-        "start": 68.7,
-        "end": 73.21,
+        "start": 69.7,
+        "end": 74.8,
         "en": "Yeah. I just moved it an inch every time he went to the bathroom.",
         "ko": "응. 걔가 화장실에 갈 때마다 난 책상을 2.5cm씩 옮겼어.",
         "tip": "an inch = 약 2.5cm. every time he went처럼 과거의 습관에는 과거형을 씁니다.",
         "chunks": [
           {
-            "start": 68.7,
-            "end": 69.93,
+            "start": 69.7,
+            "end": 71.1,
             "en": "Yeah. I just moved"
           },
           {
-            "start": 70.0,
-            "end": 71.5,
+            "start": 71.15,
+            "end": 72.62,
             "en": "it an inch every time"
           },
           {
-            "start": 71.57,
-            "end": 73.21,
+            "start": 72.66,
+            "end": 74.8,
             "en": "he went to the bathroom."
           }
         ],
@@ -2616,20 +2616,20 @@ window.VIDEOS = [
         ]
       },
       {
-        "start": 73.24,
-        "end": 77.28,
+        "start": 74.9,
+        "end": 78.83,
         "en": "And that's how I spent my entire day that day.",
         "ko": "그날 하루를 그렇게 다 보냈지.",
         "tip": "That's how + 주어 + 동사 = '그렇게 ~했다'. entire day = '하루 종일'.",
         "chunks": [
           {
-            "start": 73.24,
-            "end": 75.18,
+            "start": 74.9,
+            "end": 76.8,
             "en": "And that's how I spent"
           },
           {
-            "start": 75.25,
-            "end": 77.28,
+            "start": 76.85,
+            "end": 78.83,
             "en": "my entire day that day."
           }
         ],
