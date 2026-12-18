@@ -3,6 +3,230 @@
    accent: US(미국식) / UK(영국식) — 홈 필터와 발음 체크 언어(en-US / en-GB)에 쓰입니다. */
 window.VIDEOS = [
   {
+    "id": "globe-sonnet-18-recital",
+    "date": "2026-12-19",
+    "videoId": "VzHxpQ_yXE0",
+    "title": "셰익스피어 글로브: 소네트 18번 영국 영어 낭독",
+    "channel": "Shakespeare’s Globe",
+    "level": "중상급",
+    "topic": "문학 낭독 · 영국 영어 리듬",
+    "accent": "UK",
+    "duration": 438,
+    "desc": "셰익스피어 글로브 영상의 소네트 낭독 구간(3:41-4:34)만 연습합니다. 옛 영어 표현보다는 한 행의 강세와 호흡을 따라 해보세요.",
+    "sentences": [
+      {
+        "start": 221,
+        "end": 224,
+        "en": "Shall I compare thee to a summer's day?",
+        "ko": "그대를 여름날에 비유해 볼까요?",
+        "tip": "compare A to B는 A를 B에 비유한다는 뜻이에요.",
+        "vocab": [
+          {
+            "expr": "compare",
+            "meaning": "비유하다",
+            "pos": "동사",
+            "blank": "Shall I ____ thee to a summer's day?"
+          }
+        ]
+      },
+      {
+        "start": 224,
+        "end": 227,
+        "en": "Thou art more lovely and more temperate.",
+        "ko": "그대는 더 아름답고 더 온화합니다.",
+        "tip": "Thou art는 옛 영어의 you are입니다.",
+        "vocab": [
+          {
+            "expr": "temperate",
+            "meaning": "온화한",
+            "pos": "형용사",
+            "blank": "Thou art more lovely and more ____."
+          }
+        ]
+      },
+      {
+        "start": 227,
+        "end": 230,
+        "en": "Rough winds do shake the darling buds of May,",
+        "ko": "거친 바람은 사랑스러운 5월의 꽃봉오리를 흔들고,",
+        "tip": "rough와 winds를 또렷하게 말해 보세요.",
+        "vocab": [
+          {
+            "expr": "buds",
+            "meaning": "꽃봉오리",
+            "pos": "명사",
+            "blank": "Rough winds do shake the darling ____ of May."
+          }
+        ]
+      },
+      {
+        "start": 230,
+        "end": 234,
+        "en": "And summer's lease hath all too short a date;",
+        "ko": "여름에 허락된 시간은 너무나 짧습니다.",
+        "tip": "lease는 원래 임대 기간인데, 여기서는 여름의 짧은 수명을 비유해요.",
+        "vocab": [
+          {
+            "expr": "lease",
+            "meaning": "임대 기간",
+            "pos": "명사",
+            "blank": "And summer's ____ hath all too short a date."
+          }
+        ]
+      },
+      {
+        "start": 234,
+        "end": 237,
+        "en": "Sometime too hot the eye of heaven shines,",
+        "ko": "때로는 하늘의 눈이 너무 뜨겁게 빛나고,",
+        "tip": "the eye of heaven은 태양을 가리킵니다.",
+        "vocab": [
+          {
+            "expr": "shines",
+            "meaning": "빛나다",
+            "pos": "동사",
+            "blank": "Sometime too hot the eye of heaven ____."
+          }
+        ]
+      },
+      {
+        "start": 237,
+        "end": 240,
+        "en": "And often is his gold complexion dimm'd;",
+        "ko": "그 황금빛 얼굴이 흐려질 때도 많습니다.",
+        "tip": "dim은 빛이 약해지거나 흐려진다는 뜻이에요.",
+        "vocab": [
+          {
+            "expr": "complexion",
+            "meaning": "안색",
+            "pos": "명사",
+            "blank": "And often is his gold ____ dimm'd."
+          }
+        ]
+      },
+      {
+        "start": 240,
+        "end": 243,
+        "en": "And every fair from fair sometime declines,",
+        "ko": "그리고 모든 아름다운 것은 언젠가 아름다움을 잃습니다.",
+        "tip": "첫 fair는 아름다운 것, 둘째 fair는 아름다운 상태를 가리켜요.",
+        "vocab": [
+          {
+            "expr": "declines",
+            "meaning": "쇠하다",
+            "pos": "동사",
+            "blank": "And every fair from fair sometime ____."
+          }
+        ]
+      },
+      {
+        "start": 243,
+        "end": 247,
+        "en": "By chance or nature's changing course untrimm'd;",
+        "ko": "우연이나 자연의 변화로 그 빛을 잃습니다.",
+        "tip": "by chance는 우연히라는 뜻이에요.",
+        "vocab": [
+          {
+            "expr": "by chance",
+            "meaning": "우연히",
+            "pos": "부사구",
+            "blank": "____ or nature's changing course untrimm'd."
+          }
+        ]
+      },
+      {
+        "start": 247,
+        "end": 250,
+        "en": "But thy eternal summer shall not fade,",
+        "ko": "하지만 그대의 영원한 여름은 시들지 않고,",
+        "tip": "But에서 시의 방향이 바뀝니다. eternal을 강조해 보세요.",
+        "vocab": [
+          {
+            "expr": "fade",
+            "meaning": "시들다, 희미해지다",
+            "pos": "동사",
+            "blank": "But thy eternal summer shall not ____."
+          }
+        ]
+      },
+      {
+        "start": 250,
+        "end": 253,
+        "en": "Nor lose possession of that fair thou ow'st;",
+        "ko": "그대가 지닌 아름다움을 잃지도 않을 것입니다.",
+        "tip": "thou ow'st는 여기서 you own, 곧 그대가 가진이라는 뜻이에요.",
+        "vocab": [
+          {
+            "expr": "possession",
+            "meaning": "소유",
+            "pos": "명사",
+            "blank": "Nor lose ____ of that fair thou ow'st."
+          }
+        ]
+      },
+      {
+        "start": 253,
+        "end": 258,
+        "en": "Nor shall death brag thou wand'rest in his shade,",
+        "ko": "죽음도 그대가 그 그늘에 든다고 뽐내지 못할 것입니다.",
+        "tip": "brag는 자랑하다라는 뜻입니다.",
+        "vocab": [
+          {
+            "expr": "brag",
+            "meaning": "자랑하다",
+            "pos": "동사",
+            "blank": "Nor shall death ____ thou wand'rest in his shade."
+          }
+        ]
+      },
+      {
+        "start": 258,
+        "end": 262,
+        "en": "When in eternal lines to time thou grow'st:",
+        "ko": "그대는 영원한 시구 속에서 시간을 따라 살아갈 테니까요.",
+        "tip": "lines는 시의 행을 뜻해요.",
+        "vocab": [
+          {
+            "expr": "lines",
+            "meaning": "시구, 행",
+            "pos": "명사",
+            "blank": "When in eternal ____ to time thou grow'st."
+          }
+        ]
+      },
+      {
+        "start": 262,
+        "end": 266,
+        "en": "So long as men can breathe or eyes can see,",
+        "ko": "사람들이 숨 쉬고 눈으로 볼 수 있는 한,",
+        "tip": "so long as는 여기서 ~하는 한이라는 뜻이에요.",
+        "vocab": [
+          {
+            "expr": "so long as",
+            "meaning": "~하는 한",
+            "pos": "접속 표현",
+            "blank": "____ men can breathe or eyes can see."
+          }
+        ]
+      },
+      {
+        "start": 266,
+        "end": 274,
+        "en": "So long lives this, and this gives life to thee.",
+        "ko": "이 시는 살아남아 그대에게 생명을 줄 것입니다.",
+        "tip": "마지막 this는 이 시를 가리킵니다.",
+        "vocab": [
+          {
+            "expr": "gives life",
+            "meaning": "생명을 주다",
+            "pos": "동사구",
+            "blank": "So long lives this, and this ____ to thee."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "ratatouille-ego-review",
     "date": "2026-12-19",
     "videoId": "FjhyXam1Je0",
