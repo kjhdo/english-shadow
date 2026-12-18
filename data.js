@@ -3,6 +3,485 @@
    accent: US(미국식) / UK(영국식) — 홈 필터와 발음 체크 언어(en-US / en-GB)에 쓰입니다. */
 window.VIDEOS = [
   {
+    "id": "ratatouille-ego-review",
+    "date": "2026-12-19",
+    "videoId": "FjhyXam1Je0",
+    "title": "라따뚜이: 비평가 안톤 이고의 명연설",
+    "channel": "Pixar · Ratatouille",
+    "level": "중상급",
+    "topic": "애니메이션 · 비평과 칭찬의 품격",
+    "accent": "UK",
+    "duration": 294,
+    "desc": "까칠한 음식 비평가 안톤 이고가 라따뚜이를 맛본 뒤 내놓는 명연설입니다. 또렷한 영국식 발음과 세련된 비유·고급 구문을 15문장으로 따라 말하며 익히기 좋습니다.",
+    "sentences": [
+      {
+        "start": 69.0,
+        "end": 74.0,
+        "en": "I can't remember the last time I asked a waiter to give my compliments to the chef.",
+        "ko": "웨이터에게 셰프께 감사 인사를 전해 달라고 부탁한 게 언제인지 기억조차 나지 않는군요.",
+        "tip": "give one's compliments to the chef = '셰프에게 찬사를 전하다'. 식당에서 음식이 훌륭할 때 쓰는 격식 있는 표현이에요.",
+        "chunks": [
+          {
+            "start": 69.0,
+            "end": 70.8,
+            "en": "I can't remember the last time"
+          },
+          {
+            "start": 70.8,
+            "end": 72.1,
+            "en": "I asked a waiter"
+          },
+          {
+            "start": 72.1,
+            "end": 74.0,
+            "en": "to give my compliments to the chef."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "compliments to the chef",
+            "meaning": "셰프에게 전하는 칭찬·감사 인사",
+            "pos": "명사구",
+            "blank": "I asked a waiter to give my ____."
+          }
+        ]
+      },
+      {
+        "start": 161.0,
+        "end": 171.0,
+        "en": "The following day his review appears. In many ways, the work of a critic is easy.",
+        "ko": "다음 날 그의 비평이 실립니다. 여러 면에서 비평가의 일은 쉽습니다.",
+        "tip": "In many ways = '여러 면에서'. 주제를 짚고 넘어갈 때 문장 맨 앞에 두기 좋은 전환 표현이에요.",
+        "chunks": [
+          {
+            "start": 161.0,
+            "end": 165.0,
+            "en": "The following day his review appears."
+          },
+          {
+            "start": 165.5,
+            "end": 168.0,
+            "en": "In many ways,"
+          },
+          {
+            "start": 168.0,
+            "end": 171.0,
+            "en": "the work of a critic is easy."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "in many ways",
+            "meaning": "여러 면에서",
+            "pos": "부사구",
+            "blank": "____, the work of a critic is easy."
+          }
+        ]
+      },
+      {
+        "start": 171.0,
+        "end": 180.0,
+        "en": "We risk very little, yet enjoy a position over those who offer up their work and their selves to our judgement.",
+        "ko": "우리는 거의 위험을 감수하지 않으면서도, 자신의 작품과 자아를 우리의 판단 앞에 내놓는 사람들 위에 군림하죠.",
+        "tip": "offer up A to B = 'A를 B에게 내놓다·바치다'. risk very little = '거의 잃을 게 없다'.",
+        "chunks": [
+          {
+            "start": 171.0,
+            "end": 173.8,
+            "en": "We risk very little, yet enjoy a position"
+          },
+          {
+            "start": 173.8,
+            "end": 176.8,
+            "en": "over those who offer up their work"
+          },
+          {
+            "start": 176.8,
+            "end": 180.0,
+            "en": "and their selves to our judgement."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "offer up",
+            "meaning": "내놓다, 바치다",
+            "pos": "구동사",
+            "blank": "those who ____ their work and their selves to our judgement."
+          }
+        ]
+      },
+      {
+        "start": 180.0,
+        "end": 186.0,
+        "en": "We thrive on negative criticism, which is fun to write and to read.",
+        "ko": "우리는 쓰기에도 읽기에도 재미있는 부정적 비평을 먹고 자랍니다.",
+        "tip": "thrive on ~ = '~을 발판 삼아 잘 되다, ~을 즐기며 먹고살다'.",
+        "chunks": [
+          {
+            "start": 180.0,
+            "end": 183.0,
+            "en": "We thrive on negative criticism,"
+          },
+          {
+            "start": 183.0,
+            "end": 186.0,
+            "en": "which is fun to write and to read."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "thrive on",
+            "meaning": "~을 발판 삼아 번성하다, ~을 즐기다",
+            "pos": "구동사",
+            "blank": "We ____ negative criticism, which is fun to write and to read."
+          }
+        ]
+      },
+      {
+        "start": 186.0,
+        "end": 200.0,
+        "en": "But the bitter truth we critics must face is that, in the grand scheme of things, the average piece of junk is probably more meaningful than our criticism designating it so.",
+        "ko": "하지만 비평가인 우리가 직시해야 할 씁쓸한 진실은, 큰 틀에서 보면 평범한 졸작 하나가 그것을 졸작이라 낙인찍는 우리의 비평보다 더 의미 있을지 모른다는 것입니다.",
+        "tip": "in the grand scheme of things = '큰 틀에서 보면, 전체적으로 따져 보면'. 일상 대화와 발표 모두에서 세련되게 쓰여요.",
+        "chunks": [
+          {
+            "start": 186.0,
+            "end": 190.5,
+            "en": "But the bitter truth we critics must face is that,"
+          },
+          {
+            "start": 190.5,
+            "end": 193.5,
+            "en": "in the grand scheme of things,"
+          },
+          {
+            "start": 193.5,
+            "end": 196.8,
+            "en": "the average piece of junk is probably more meaningful"
+          },
+          {
+            "start": 196.8,
+            "end": 200.0,
+            "en": "than our criticism designating it so."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "in the grand scheme of things",
+            "meaning": "큰 틀에서 보면, 전체적으로 따져 보면",
+            "pos": "관용구",
+            "blank": "____, the average piece of junk is probably more meaningful."
+          }
+        ]
+      },
+      {
+        "start": 200.0,
+        "end": 209.0,
+        "en": "But there are times when a critic truly risks something and that is in the discovery and defense of the new.",
+        "ko": "하지만 비평가가 진정으로 위험을 감수하는 순간이 있는데, 바로 새로운 것을 발견하고 옹호할 때입니다.",
+        "tip": "there are times when ~ = '~할 때가 있다'. 스피킹에서 경험을 일반화해 꺼낼 때 유용한 틀이에요.",
+        "chunks": [
+          {
+            "start": 200.0,
+            "end": 203.2,
+            "en": "But there are times when a critic"
+          },
+          {
+            "start": 203.2,
+            "end": 205.8,
+            "en": "truly risks something"
+          },
+          {
+            "start": 205.8,
+            "end": 209.0,
+            "en": "and that is in the discovery and defense of the new."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "there are times when",
+            "meaning": "~할 때가 있다",
+            "pos": "구문",
+            "blank": "But ____ a critic truly risks something."
+          }
+        ]
+      },
+      {
+        "start": 209.0,
+        "end": 216.0,
+        "en": "The world is often unkind to new talent, new creations. The new needs friends.",
+        "ko": "세상은 종종 새로운 재능과 새로운 창작물에 가혹합니다. 새로운 것에는 벗이 필요하죠.",
+        "tip": "be unkind to ~ = '~에게 가혹하다·야박하다'. 짧고 묵직한 문장 리듬을 살려 끊어 말해 보세요.",
+        "chunks": [
+          {
+            "start": 209.0,
+            "end": 212.0,
+            "en": "The world is often unkind to"
+          },
+          {
+            "start": 212.0,
+            "end": 214.0,
+            "en": "new talent, new creations."
+          },
+          {
+            "start": 214.0,
+            "end": 216.0,
+            "en": "The new needs friends."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "unkind to",
+            "meaning": "~에게 가혹한, 불친절한",
+            "pos": "형용사구",
+            "blank": "The world is often ____ new talent, new creations."
+          }
+        ]
+      },
+      {
+        "start": 216.0,
+        "end": 226.0,
+        "en": "Last night I experienced something new: an extraordinary meal from a singularly unexpected source.",
+        "ko": "어젯밤 저는 새로운 경험을 했습니다. 실로 뜻밖의 출처에서 나온 비범한 요리였죠.",
+        "tip": "unexpected source = '뜻밖의 출처·곳'. singularly = '유별나게, 실로'.",
+        "chunks": [
+          {
+            "start": 216.0,
+            "end": 219.5,
+            "en": "Last night I experienced something new:"
+          },
+          {
+            "start": 219.5,
+            "end": 222.5,
+            "en": "an extraordinary meal"
+          },
+          {
+            "start": 222.5,
+            "end": 226.0,
+            "en": "from a singularly unexpected source."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "unexpected source",
+            "meaning": "뜻밖의 출처·곳",
+            "pos": "명사구",
+            "blank": "an extraordinary meal from a singularly ____."
+          }
+        ]
+      },
+      {
+        "start": 226.0,
+        "end": 235.0,
+        "en": "To say that both the meal and its maker have challenged my preconceptions about fine cooking, is a gross understatement.",
+        "ko": "그 요리와 만든 이 모두가 고급 요리에 대한 저의 선입견에 도전했다고 말하는 건, 지나치게 축소한 표현일 겁니다.",
+        "tip": "a gross understatement = '지나치게 축소한 표현, 어림없는 말'. 강조하고 싶을 때 반어적으로 쓰기 좋아요.",
+        "chunks": [
+          {
+            "start": 226.0,
+            "end": 229.5,
+            "en": "To say that both the meal and its maker"
+          },
+          {
+            "start": 229.5,
+            "end": 232.5,
+            "en": "have challenged my preconceptions about fine cooking,"
+          },
+          {
+            "start": 232.5,
+            "end": 235.0,
+            "en": "is a gross understatement."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "gross understatement",
+            "meaning": "지나치게 축소한 표현, 어림없는 말",
+            "pos": "명사구",
+            "blank": "To say that is a ____."
+          }
+        ]
+      },
+      {
+        "start": 235.0,
+        "end": 239.0,
+        "en": "They have rocked me to my core.",
+        "ko": "그들은 제 근간을 뒤흔들어 놓았습니다.",
+        "tip": "rock someone to one's core = '~의 근간을 흔들다, 깊은 충격을 주다'.",
+        "chunks": [
+          {
+            "start": 235.0,
+            "end": 236.8,
+            "en": "They have rocked me"
+          },
+          {
+            "start": 236.8,
+            "end": 239.0,
+            "en": "to my core."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "to my core",
+            "meaning": "뼛속 깊이, 근간까지",
+            "pos": "관용구",
+            "blank": "They have rocked me ____."
+          }
+        ]
+      },
+      {
+        "start": 239.0,
+        "end": 248.0,
+        "en": "In the past, I have made no secret of my disdain for Chef Gusteau's famous motto: \"Anyone Can Cook.\"",
+        "ko": "과거에 저는 구스토 셰프의 유명한 좌우명인 '누구나 요리할 수 있다'에 대한 경멸을 숨긴 적이 없습니다.",
+        "tip": "make no secret of ~ = '~을 숨기지 않다, 공공연히 드러내다'.",
+        "chunks": [
+          {
+            "start": 239.0,
+            "end": 242.5,
+            "en": "In the past, I have made no secret of my disdain"
+          },
+          {
+            "start": 242.5,
+            "end": 245.5,
+            "en": "for Chef Gusteau's famous motto:"
+          },
+          {
+            "start": 245.5,
+            "end": 248.0,
+            "en": "\"Anyone Can Cook.\""
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "make no secret of",
+            "meaning": "~을 숨기지 않다, 공공연히 드러내다",
+            "pos": "관용구",
+            "blank": "In the past, I have ____ my disdain for his motto."
+          }
+        ]
+      },
+      {
+        "start": 248.0,
+        "end": 254.0,
+        "en": "But I realize, only now do I truly understand what he meant.",
+        "ko": "하지만 이제야 비로소 그가 무엇을 뜻했는지 진정으로 이해하게 되었습니다.",
+        "tip": "only now do I ~ = '이제야 비로소 ~하다'. only 부사구가 앞으로 오면서 do I 도치가 일어났어요.",
+        "chunks": [
+          {
+            "start": 248.0,
+            "end": 250.5,
+            "en": "But I realize, only now"
+          },
+          {
+            "start": 250.5,
+            "end": 254.0,
+            "en": "do I truly understand what he meant."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "only now",
+            "meaning": "이제야 비로소",
+            "pos": "부사구",
+            "blank": "But I realize, ____ do I truly understand what he meant."
+          }
+        ]
+      },
+      {
+        "start": 254.0,
+        "end": 263.0,
+        "en": "Not everyone can become a great artist, but a great artist can come from anywhere.",
+        "ko": "누구나 위대한 예술가가 될 수 있는 것은 아니지만, 위대한 예술가는 어디에서든 나올 수 있습니다.",
+        "tip": "Not everyone ~ = '모두가 ~인 것은 아니다(부분부정)'. 가장 유명한 대사라 리듬을 살려 통째로 외워 두기 좋아요.",
+        "chunks": [
+          {
+            "start": 254.0,
+            "end": 258.5,
+            "en": "Not everyone can become a great artist,"
+          },
+          {
+            "start": 258.5,
+            "end": 263.0,
+            "en": "but a great artist can come from anywhere."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "come from anywhere",
+            "meaning": "어디에서든 나올 수 있다",
+            "pos": "동사구",
+            "blank": "A great artist can ____."
+          }
+        ]
+      },
+      {
+        "start": 263.0,
+        "end": 278.0,
+        "en": "It is difficult to imagine more humble origins than those of the genius now cooking at Gusteau's, who is, in this critic's opinion, nothing less than the finest chef in France.",
+        "ko": "지금 구스토에서 요리하고 있는 천재보다 더 보잘것없는 출신을 상상하기란 어렵습니다. 그리고 이 비평가의 소견으로는, 그는 다름 아닌 프랑스 최고의 셰프입니다.",
+        "tip": "nothing less than ~ = '다름 아닌 바로 ~, 그야말로 ~'. humble origins = '미천한·소박한 출신'.",
+        "chunks": [
+          {
+            "start": 263.0,
+            "end": 267.0,
+            "en": "It is difficult to imagine more humble origins"
+          },
+          {
+            "start": 267.0,
+            "end": 271.0,
+            "en": "than those of the genius now cooking at Gusteau's,"
+          },
+          {
+            "start": 271.0,
+            "end": 274.2,
+            "en": "who is, in this critic's opinion,"
+          },
+          {
+            "start": 274.2,
+            "end": 278.0,
+            "en": "nothing less than the finest chef in France."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "nothing less than",
+            "meaning": "다름 아닌 바로 ~, 그야말로 ~",
+            "pos": "관용구",
+            "blank": "He is ____ the finest chef in France."
+          }
+        ]
+      },
+      {
+        "start": 278.0,
+        "end": 286.0,
+        "en": "I will be returning to Gusteau's soon, hungry for more.",
+        "ko": "저는 더 많은 것을 기대하며 머지않아 구스토에 다시 방문할 것입니다.",
+        "tip": "hungry for more = '더 많은 것을 갈망하는·기대하는'. 여운을 남기며 마무리할 때 멋진 표현이에요.",
+        "chunks": [
+          {
+            "start": 278.0,
+            "end": 282.0,
+            "en": "I will be returning to Gusteau's soon,"
+          },
+          {
+            "start": 282.0,
+            "end": 286.0,
+            "en": "hungry for more."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "hungry for more",
+            "meaning": "더 많은 것을 갈망하는, 더 기대하는",
+            "pos": "형용사구",
+            "blank": "I will be returning to Gusteau's soon, ____."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "ted-friendship-brain",
     "date": "2026-12-18",
     "videoId": "YmVpwXH4jhA",
@@ -2082,7 +2561,7 @@ window.VIDEOS = [
       }
     ]
   },
-    {
+  {
     "id": "office",
     "date": "2026-12-14",
     "videoId": "C5JPw3qKCP8",
