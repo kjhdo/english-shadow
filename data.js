@@ -3,6 +3,629 @@
    accent: US(미국식) / UK(영국식) — 홈 필터와 발음 체크 언어(en-US / en-GB)에 쓰입니다. */
 window.VIDEOS = [
   {
+    "id": "florence-pugh-first-times",
+    "date": "2026-12-21",
+    "videoId": "-gQOAvsxZgI",
+    "title": "Florence Pugh: 배우 플로렌스 퓨의 '처음' 이야기",
+    "channel": "BuzzFeed UK",
+    "level": "중급",
+    "topic": "토크쇼/인터뷰 · 일상과 커리어 회고",
+    "accent": "UK",
+    "duration": 231,
+    "desc": "영국 배우 플로렌스 퓨가 첫 영화 촬영장, 선물과 쇼핑 습관, 가족 반려견, 요리에 얽힌 '처음'을 솔직하게 들려주는 BuzzFeed UK 인터뷰입니다. 자연스러운 현대 영국식 일상 회화와 구어체 표현을 15문장으로 쉐도잉합니다.",
+    "sentences": [
+      {
+        "start": 7.14,
+        "end": 12.8,
+        "en": "I'm Florence Pugh. I'm here with BuzzFeed to talk about my first times.",
+        "ko": "안녕하세요, 플로렌스 퓨입니다. 오늘 버즈피드와 함께 제 '처음'들에 대해 이야기해 보려고 해요.",
+        "tip": "I'm here with ~ to talk about ... = '~와 함께 ...에 대해 이야기하러 왔어요'. 인터뷰나 발표를 시작할 때 아주 자연스러운 오프닝이에요.",
+        "chunks": [
+          {
+            "start": 7.14,
+            "end": 8.34,
+            "en": "I'm Florence Pugh."
+          },
+          {
+            "start": 8.34,
+            "end": 9.06,
+            "en": "I'm here with BuzzFeed"
+          },
+          {
+            "start": 9.06,
+            "end": 9.66,
+            "en": "to talk about"
+          },
+          {
+            "start": 9.66,
+            "end": 12.8,
+            "en": "my first times."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "talk about",
+            "meaning": "~에 대해 이야기하다",
+            "pos": "동사구",
+            "blank": "I'm here with BuzzFeed to ____ my first times."
+          }
+        ]
+      },
+      {
+        "start": 16.14,
+        "end": 22.16,
+        "en": "How full-on it was all day, that you could go a whole day without sitting down if you were working around the clock.",
+        "ko": "하루 종일 얼마나 정신없이 빡빡했는지, 밤낮없이 일할 때는 하루 종일 한 번도 자리에 앉지 못할 정도였어요.",
+        "tip": "full-on = '정신없이 빡빡한, 전력의'(영국식 구어 애용 표현). work around the clock = '밤낮없이 쉴 새 없이 일하다'.",
+        "chunks": [
+          {
+            "start": 16.14,
+            "end": 17.82,
+            "en": "How full-on it was all day,"
+          },
+          {
+            "start": 17.82,
+            "end": 19.32,
+            "en": "that you could go a whole day"
+          },
+          {
+            "start": 19.32,
+            "end": 20.16,
+            "en": "without sitting down"
+          },
+          {
+            "start": 20.16,
+            "end": 21.18,
+            "en": "if you were working"
+          },
+          {
+            "start": 21.18,
+            "end": 22.16,
+            "en": "around the clock."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "full-on",
+            "meaning": "정신없이 빡빡한, 전력의",
+            "pos": "형용사",
+            "blank": "I was surprised how ____ it was all day on set."
+          },
+          {
+            "expr": "around the clock",
+            "meaning": "밤낮없이, 24시간 내내",
+            "pos": "부사구",
+            "blank": "You could go a whole day without sitting down if you were working ____."
+          }
+        ]
+      },
+      {
+        "start": 22.16,
+        "end": 26.76,
+        "en": "I didn't quite realize just how many people it took to make like one scene happen.",
+        "ko": "한 장면을 만들어 내는 데 얼마나 많은 사람이 필요한지 그땐 미처 실감하지 못했어요.",
+        "tip": "I didn't quite realize ~ = '~인지 미처 다 알지 못했다'. make A happen = 'A가 이루어지게 만들다·성사시키다'.",
+        "chunks": [
+          {
+            "start": 22.16,
+            "end": 23.88,
+            "en": "I didn't quite realize"
+          },
+          {
+            "start": 23.88,
+            "end": 24.54,
+            "en": "just how many people"
+          },
+          {
+            "start": 24.54,
+            "end": 25.26,
+            "en": "it took to make"
+          },
+          {
+            "start": 25.26,
+            "end": 26.76,
+            "en": "like one scene happen."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "not quite realize",
+            "meaning": "미처 다 깨닫지 못하다",
+            "pos": "동사구",
+            "blank": "I ____ just how many people it took."
+          },
+          {
+            "expr": "make ~ happen",
+            "meaning": "~을 이루어지게 하다, 성사시키다",
+            "pos": "구문",
+            "blank": "It took so many people to ____ one scene ____."
+          }
+        ]
+      },
+      {
+        "start": 49.02,
+        "end": 55.2,
+        "en": "I love buying gifts for people, but for myself I definitely am not as like blasé.",
+        "ko": "남들에게 선물 사 주는 건 정말 좋아하는데, 제 자신한테 쓸 때는 확실히 그렇게 쿨하지는 못해요.",
+        "tip": "blasé = '무심한, 대수롭지 않게 여기는'. 대조를 말할 때 but for myself ~ 패턴으로 화제를 자기 쪽으로 자연스럽게 돌릴 수 있어요.",
+        "chunks": [
+          {
+            "start": 49.02,
+            "end": 50.58,
+            "en": "I love buying gifts for people,"
+          },
+          {
+            "start": 50.58,
+            "end": 51.98,
+            "en": "but for myself"
+          },
+          {
+            "start": 51.98,
+            "end": 53.64,
+            "en": "I definitely am"
+          },
+          {
+            "start": 53.64,
+            "end": 55.2,
+            "en": "not as like blasé."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "blasé",
+            "meaning": "무심한, 대수롭지 않게 여기는",
+            "pos": "형용사",
+            "blank": "I love buying gifts for people, but for myself I'm definitely not as ____."
+          }
+        ]
+      },
+      {
+        "start": 55.2,
+        "end": 63.2,
+        "en": "It's easier with friends and family to be like, 'Sure, I'll get you that,' and then afterwards go, 'Well, I'm not gonna buy myself shoes for another year.'",
+        "ko": "친구나 가족한테는 '그래, 내가 사 줄게'라고 선뜻 말하기 쉬운데, 그러고 나서는 '아, 앞으로 1년 동안 내 신발은 못 사겠네' 하게 되죠.",
+        "tip": "be like ... / go ... = 회화에서 '~라고 말하다'를 인용할 때 가장 많이 쓰이는 구어 표현이에요. for another year = '앞으로 1년 더'.",
+        "chunks": [
+          {
+            "start": 55.2,
+            "end": 56.88,
+            "en": "It's easier with friends and family"
+          },
+          {
+            "start": 56.88,
+            "end": 58.44,
+            "en": "to be like, 'Sure, I'll get you that,'"
+          },
+          {
+            "start": 58.44,
+            "end": 59.4,
+            "en": "and then afterwards go,"
+          },
+          {
+            "start": 59.4,
+            "end": 60.42,
+            "en": "'Well, I'm not gonna buy myself shoes"
+          },
+          {
+            "start": 60.42,
+            "end": 63.2,
+            "en": "for another year.'"
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "for another year",
+            "meaning": "앞으로 1년 더",
+            "pos": "부사구",
+            "blank": "I'm not going to buy myself new shoes ____."
+          }
+        ]
+      },
+      {
+        "start": 97.2,
+        "end": 103.16,
+        "en": "My parents kept every single clipping, and I still think we've got them somewhere in a pile.",
+        "ko": "부모님이 신문 스크랩을 하나도 빠짐없이 다 모아 두셨는데, 지금도 어딘가 한 무더기로 쌓여 있을 거예요.",
+        "tip": "every single ~ = '하나도 빠짐없이 모든 ~'. clipping = '(신문·잡지) 오려 낸 기사·스크랩'. we've got = 영국 영어에서 '가지고 있다(have)'의 아주 흔한 표현이에요.",
+        "chunks": [
+          {
+            "start": 97.2,
+            "end": 98.34,
+            "en": "My parents kept"
+          },
+          {
+            "start": 98.34,
+            "end": 99.18,
+            "en": "every single clipping,"
+          },
+          {
+            "start": 99.18,
+            "end": 99.9,
+            "en": "and I still think"
+          },
+          {
+            "start": 99.9,
+            "end": 100.74,
+            "en": "we've got them somewhere"
+          },
+          {
+            "start": 100.74,
+            "end": 103.16,
+            "en": "in a pile."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "every single",
+            "meaning": "하나도 빠짐없이 모든",
+            "pos": "한정사구",
+            "blank": "My parents kept ____ clipping from the papers."
+          }
+        ]
+      },
+      {
+        "start": 103.64,
+        "end": 110.04,
+        "en": "My first pet was our family dog, Blossom. She was a bull mastiff. She was huge.",
+        "ko": "제 첫 반려동물은 우리 집 강아지 블로섬이었어요. 불 마스티프 종이었는데 정말 거대했죠.",
+        "tip": "family dog = '가족이 함께 키우는 반려견'. 짧은 문장 세 개를 호흡을 끊어 가며 리듬감 있게 이어 말하는 톤을 따라 해 보세요.",
+        "chunks": [
+          {
+            "start": 103.64,
+            "end": 105.96,
+            "en": "My first pet was"
+          },
+          {
+            "start": 105.96,
+            "end": 108.06,
+            "en": "our family dog, Blossom."
+          },
+          {
+            "start": 108.06,
+            "end": 109.32,
+            "en": "She was a bull mastiff."
+          },
+          {
+            "start": 109.32,
+            "end": 110.04,
+            "en": "She was huge."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "family dog",
+            "meaning": "가족이 함께 키우는 반려견",
+            "pos": "명사구",
+            "blank": "My first pet was our ____, Blossom."
+          }
+        ]
+      },
+      {
+        "start": 110.04,
+        "end": 113.46,
+        "en": "I used to sometimes sit on her because I was tiny and she was just like this big cow.",
+        "ko": "제가 워낙 작았고 개는 큰 소처럼 덩치가 커서, 가끔 강아지 등에 올라타곤 했어요.",
+        "tip": "used to + 동사원형 = '(예전에) ~하곤 했다'. 영국식 회화에서는 used to sometimes처럼 빈도부사를 to 뒤에 두기도 해요.",
+        "chunks": [
+          {
+            "start": 110.04,
+            "end": 111.3,
+            "en": "I used to sometimes sit on her"
+          },
+          {
+            "start": 111.3,
+            "end": 112.08,
+            "en": "because I was tiny"
+          },
+          {
+            "start": 112.08,
+            "end": 112.62,
+            "en": "and she was just"
+          },
+          {
+            "start": 112.62,
+            "end": 113.46,
+            "en": "like this big cow."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "used to",
+            "meaning": "(예전에) ~하곤 했다",
+            "pos": "조동사구",
+            "blank": "I ____ sometimes sit on her when I was tiny."
+          }
+        ]
+      },
+      {
+        "start": 118.28,
+        "end": 122.16,
+        "en": "I still didn't really realize that I'm famous. It takes a lot longer than you think.",
+        "ko": "제가 유명해졌다는 걸 여전히 실감하지 못했어요. 생각보다 훨씬 더 오래 걸리더라고요.",
+        "tip": "It takes a lot longer than you think = '생각보다 훨씬 더 오래 걸린다'. 비교급 앞에 a lot을 붙여 '훨씬 더'라는 어감을 살려요.",
+        "chunks": [
+          {
+            "start": 118.28,
+            "end": 119.76,
+            "en": "I still didn't really"
+          },
+          {
+            "start": 119.76,
+            "end": 120.54,
+            "en": "realize that I'm famous."
+          },
+          {
+            "start": 120.54,
+            "end": 121.62,
+            "en": "It takes a lot longer"
+          },
+          {
+            "start": 121.62,
+            "end": 122.16,
+            "en": "than you think."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "a lot longer than you think",
+            "meaning": "생각보다 훨씬 더 오래",
+            "pos": "표현",
+            "blank": "It takes ____ to get used to it."
+          }
+        ]
+      },
+      {
+        "start": 136.5,
+        "end": 140.52,
+        "en": "It's only when you do bigger ones where more people come on board and they go, 'Where did you come from?'",
+        "ko": "더 큰 작품들을 할 때에야 비로소 더 많은 사람들이 관심을 갖고 합류하면서 '어디서 나타난 거야?'라고 묻게 되죠.",
+        "tip": "come on board = '새로 합류하다·팬이 되다'. It's only when ~ = '오직 ~할 때에야 비로소'라는 강조 구문이에요.",
+        "chunks": [
+          {
+            "start": 136.5,
+            "end": 137.82,
+            "en": "It's only when you do bigger ones"
+          },
+          {
+            "start": 137.82,
+            "end": 139.14,
+            "en": "where more people come on board"
+          },
+          {
+            "start": 139.14,
+            "end": 139.56,
+            "en": "and they go,"
+          },
+          {
+            "start": 139.56,
+            "end": 140.52,
+            "en": "'Where did you come from?'"
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "come on board",
+            "meaning": "새로 합류하다, 팬층으로 유입되다",
+            "pos": "구동사",
+            "blank": "When you do bigger projects, more people ____."
+          }
+        ]
+      },
+      {
+        "start": 140.52,
+        "end": 143.34,
+        "en": "You're like, 'Oh, I haven't just come from nowhere, like I've been doing this.'",
+        "ko": "그러면 '아, 저 갑자기 하늘에서 뚝 떨어진 게 아니라 계속 이 일을 해 오고 있었는데요' 하는 기분이 들죠.",
+        "tip": "come from nowhere = '갑자기 나타나다, 무명에서 불쑥 튀어나오다'. I've been doing this = '계속 이 일을 해 왔다'(현재완료진행).",
+        "chunks": [
+          {
+            "start": 140.52,
+            "end": 141.12,
+            "en": "You're like, 'Oh,"
+          },
+          {
+            "start": 141.12,
+            "end": 141.78,
+            "en": "I haven't just come"
+          },
+          {
+            "start": 141.78,
+            "end": 142.26,
+            "en": "from nowhere,"
+          },
+          {
+            "start": 142.26,
+            "end": 143.34,
+            "en": "like I've been doing this.'"
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "come from nowhere",
+            "meaning": "갑자기 나타나다, 혜성처럼 등장하다",
+            "pos": "관용구",
+            "blank": "I haven't just ____ — I've been working for years."
+          }
+        ]
+      },
+      {
+        "start": 147.66,
+        "end": 152.46,
+        "en": "So I think for me, it's taken me a long time to realize that I'm someone that people would know.",
+        "ko": "그래서 저한테는 사람들이 알아볼 만한 사람이 되었다는 걸 깨닫기까지 꽤 오랜 시간이 걸렸던 것 같아요.",
+        "tip": "it's taken me a long time to + 동사 = '내가 ~하는 데 오랜 시간이 걸렸다'. 일상에서 경험과 깨달음을 말할 때 아주 유용한 틀이에요.",
+        "chunks": [
+          {
+            "start": 147.66,
+            "end": 148.38,
+            "en": "So I think for me,"
+          },
+          {
+            "start": 148.38,
+            "end": 149.16,
+            "en": "it's taken me"
+          },
+          {
+            "start": 149.16,
+            "end": 150.12,
+            "en": "a long time"
+          },
+          {
+            "start": 150.12,
+            "end": 151.26,
+            "en": "to realize that I'm someone"
+          },
+          {
+            "start": 151.26,
+            "end": 152.46,
+            "en": "that people would know."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "take ~ a long time to",
+            "meaning": "~가 …하는 데 오랜 시간이 걸리다",
+            "pos": "구문",
+            "blank": "It's ____ me ____ realize that people know me."
+          }
+        ]
+      },
+      {
+        "start": 152.46,
+        "end": 158.06,
+        "en": "I don't want to think that everybody knows me. I like having honest chats with people.",
+        "ko": "모든 사람이 저를 안다고 생각하고 싶지는 않아요. 저는 사람들과 솔직하게 대화를 나누는 게 좋거든요.",
+        "tip": "have an honest chat with ~ = '~와 솔직하고 허심탄회한 대화를 나누다'. 영국 영어에서는 talk 대신 chat을 정말 자주 씁니다.",
+        "chunks": [
+          {
+            "start": 152.46,
+            "end": 153.6,
+            "en": "I don't want to think"
+          },
+          {
+            "start": 153.6,
+            "end": 154.38,
+            "en": "that everybody knows me."
+          },
+          {
+            "start": 154.38,
+            "end": 155.04,
+            "en": "I like having"
+          },
+          {
+            "start": 155.04,
+            "end": 158.06,
+            "en": "honest chats with people."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "have honest chats with",
+            "meaning": "~와 솔직한 대화를 나누다",
+            "pos": "동사구",
+            "blank": "I like ____ people without any pressure."
+          }
+        ]
+      },
+      {
+        "start": 200.94,
+        "end": 205.62,
+        "en": "I didn't ever really follow recipes. I was more of just like a mad scientist in the kitchen.",
+        "ko": "저는 레시피를 딱히 따라 해 본 적이 없어요. 주방에서는 거의 미친 과학자처럼 이것저것 섞는 편이었죠.",
+        "tip": "follow a recipe = '레시피를 따라 요리하다'. be more of a ~ = '차라리 ~에 가깝다'.",
+        "chunks": [
+          {
+            "start": 200.94,
+            "end": 201.96,
+            "en": "I didn't ever really"
+          },
+          {
+            "start": 201.96,
+            "end": 202.62,
+            "en": "follow recipes."
+          },
+          {
+            "start": 202.62,
+            "end": 203.58,
+            "en": "I was more of just"
+          },
+          {
+            "start": 203.58,
+            "end": 205.2,
+            "en": "like a mad scientist"
+          },
+          {
+            "start": 205.2,
+            "end": 205.62,
+            "en": "in the kitchen."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "follow recipes",
+            "meaning": "레시피를 따라 요리하다",
+            "pos": "동사구",
+            "blank": "I didn't ever really ____ when I cooked as a kid."
+          },
+          {
+            "expr": "more of a",
+            "meaning": "오히려 ~에 가까운",
+            "pos": "구문",
+            "blank": "I was ____ a mad scientist in the kitchen."
+          }
+        ]
+      },
+      {
+        "start": 213.12,
+        "end": 219.6,
+        "en": "I mean, looking back on it, I was like eight years old, was pretty sophisticated, but I still make it now sometimes.",
+        "ko": "그러니까 돌이켜 생각해 보면 여덟 살 치고는 꽤 근사한 요리였는데, 지금도 가끔 그렇게 해 먹곤 해요.",
+        "tip": "looking back on it = '돌이켜 생각해 보면'. sophisticated = '(요리나 취향 등이) 세련된, 수준 높은'.",
+        "chunks": [
+          {
+            "start": 213.12,
+            "end": 214.74,
+            "en": "I mean, looking back on it,"
+          },
+          {
+            "start": 214.74,
+            "end": 215.94,
+            "en": "I was like eight years old,"
+          },
+          {
+            "start": 215.94,
+            "end": 217.74,
+            "en": "was pretty sophisticated,"
+          },
+          {
+            "start": 217.74,
+            "end": 218.64,
+            "en": "but I still"
+          },
+          {
+            "start": 218.64,
+            "end": 219.6,
+            "en": "make it now sometimes."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "looking back on it",
+            "meaning": "돌이켜 생각해 보면",
+            "pos": "관용구",
+            "blank": "____, I was only eight years old at the time."
+          },
+          {
+            "expr": "sophisticated",
+            "meaning": "세련된, 정교한, 수준 높은",
+            "pos": "형용사",
+            "blank": "For an eight-year-old, that chickpea dish was pretty ____."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "vox-coffee-naps",
     "date": "2026-12-20",
     "videoId": "CaI5LWj6ams",
