@@ -3,6 +3,496 @@
    accent: US(미국식) / UK(영국식) — 홈 필터와 발음 체크 언어(en-US / en-GB)에 쓰입니다. */
 window.VIDEOS = [
   {
+    "id": "devil-wears-prada-interview",
+    "date": "2026-12-22",
+    "videoId": "b2f2Kqt_KcE",
+    "title": "악마는 프라다를 입는다: 앤디의 첫 면접",
+    "channel": "Movieclips · The Devil Wears Prada",
+    "level": "중급",
+    "topic": "영화 · 패션지 면접과 자기 PR",
+    "accent": "US",
+    "duration": 143,
+    "desc": "뉴욕 최고 패션 매거진 편집장 미란다 앞에서 당당하게 자신을 어필하는 앤디의 면접 장면입니다. 면접과 일상 회화에서 바로 써먹을 수 있는 실전 미국식 표현을 15문장으로 쉐도잉합니다.",
+    "sentences": [
+      {
+        "start": 7.58,
+        "end": 12.84,
+        "en": "My name is Andy Sachs. I recently graduated from Northwestern University.",
+        "ko": "제 이름은 앤디 삭스입니다. 최근 노스웨스턴 대학교를 졸업했어요.",
+        "tip": "graduate from + 학교 = '~을 졸업하다'. 자기소개할 때 recently graduated from ~ 패턴을 그대로 쓰면 자연스러워요.",
+        "chunks": [
+          {
+            "start": 7.58,
+            "end": 8.79,
+            "en": "My name is"
+          },
+          {
+            "start": 8.79,
+            "end": 10.41,
+            "en": "Andy Sachs."
+          },
+          {
+            "start": 10.41,
+            "end": 11.61,
+            "en": "I recently graduated"
+          },
+          {
+            "start": 11.61,
+            "end": 12.84,
+            "en": "from Northwestern University."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "graduate from",
+            "meaning": "~을 졸업하다",
+            "pos": "동사구",
+            "blank": "I recently ____ Northwestern University."
+          }
+        ]
+      },
+      {
+        "start": 12.84,
+        "end": 15.12,
+        "en": "And what are you doing here?",
+        "ko": "그런데 여기엔 무슨 일로 왔죠?",
+        "tip": "What are you doing here? = '여기 왜 왔어? / 무슨 일로 왔죠?'. 억양에 따라 반가움도, 까칠한 압박 면접 톤도 됩니다.",
+        "chunks": [
+          {
+            "start": 12.84,
+            "end": 13.98,
+            "en": "And what are you"
+          },
+          {
+            "start": 13.98,
+            "end": 15.12,
+            "en": "doing here?"
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "what are you doing here",
+            "meaning": "여기에 무슨 일로 온 건가요",
+            "pos": "구문",
+            "blank": "And ____?"
+          }
+        ]
+      },
+      {
+        "start": 15.46,
+        "end": 20.49,
+        "en": "Well, I think I could do a good job as your assistant.",
+        "ko": "음, 제가 비서로서 일을 잘 해낼 수 있을 거라고 생각해요.",
+        "tip": "do a good job as ~ = '~로서 일을 잘 해내다'. 면접에서 지원 동기와 자신감을 부드럽게 말할 때 자주 쓰는 표현이에요.",
+        "chunks": [
+          {
+            "start": 15.46,
+            "end": 18.45,
+            "en": "Well, I think"
+          },
+          {
+            "start": 18.45,
+            "end": 19.05,
+            "en": "I could do"
+          },
+          {
+            "start": 19.05,
+            "end": 19.41,
+            "en": "a good job"
+          },
+          {
+            "start": 19.41,
+            "end": 20.49,
+            "en": "as your assistant."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "do a good job",
+            "meaning": "일을 잘 해내다",
+            "pos": "동사구",
+            "blank": "I think I could ____ as your assistant."
+          }
+        ]
+      },
+      {
+        "start": 24.38,
+        "end": 28.41,
+        "en": "I came to New York to be a journalist and sent letters out everywhere.",
+        "ko": "기자가 되려고 뉴욕에 와서 여기저기 사방에 지원 편지를 보냈어요.",
+        "tip": "send out = '(여러 곳에) 발송하다·보내다'. 이력서나 지원서를 여러 군데 돌렸다고 말할 때 아주 유용해요.",
+        "chunks": [
+          {
+            "start": 24.38,
+            "end": 25.65,
+            "en": "I came to New York"
+          },
+          {
+            "start": 25.65,
+            "end": 26.49,
+            "en": "to be a journalist"
+          },
+          {
+            "start": 26.49,
+            "end": 27.57,
+            "en": "and sent letters"
+          },
+          {
+            "start": 27.57,
+            "end": 28.41,
+            "en": "out everywhere."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "send out",
+            "meaning": "(여러 곳에) 발송하다, 돌리다",
+            "pos": "동사구",
+            "blank": "I ____ letters ____ everywhere after moving to New York."
+          }
+        ]
+      },
+      {
+        "start": 34.22,
+        "end": 36.51,
+        "en": "Basically, it's this or Auto Universe.",
+        "ko": "한마디로 여기 아니면 <오토 유니버스>예요.",
+        "tip": "Basically, it's A or B = '결국 A 아니면 B예요'. 긴 설명을 한 줄로 요약하며 솔직하게 말할 때 쓰기 좋아요.",
+        "chunks": [
+          {
+            "start": 34.22,
+            "end": 35.61,
+            "en": "Basically, it's this"
+          },
+          {
+            "start": 35.61,
+            "end": 36.51,
+            "en": "or Auto Universe."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "basically",
+            "meaning": "요컨대, 기본적으로",
+            "pos": "부사",
+            "blank": "____, it's this or Auto Universe."
+          }
+        ]
+      },
+      {
+        "start": 36.51,
+        "end": 39.56,
+        "en": "So, you don't read Runway?",
+        "ko": "그러니까 <런웨이>를 안 읽는다는 거군요?",
+        "tip": "So, you don't ~? = '그러니까 ~ 안 한다는 거네요?'. 상대 말의 핵심을 되짚어 확인하는 추궁 톤을 살려 보세요.",
+        "chunks": [
+          {
+            "start": 36.51,
+            "end": 37.62,
+            "en": "So, you don't"
+          },
+          {
+            "start": 37.62,
+            "end": 39.56,
+            "en": "read Runway?"
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "So, you don't",
+            "meaning": "그러니까 ~하지 않는다는 거군요",
+            "pos": "구문",
+            "blank": "____ read Runway?"
+          }
+        ]
+      },
+      {
+        "start": 40.98,
+        "end": 45.64,
+        "en": "And before today, you had never heard of me?",
+        "ko": "그리고 오늘 전까지는 내 이름도 들어 본 적이 없었고요?",
+        "tip": "have/had never heard of ~ = '~에 대해 한 번도 들어 본 적이 없다'. 사람이나 브랜드를 아는지 물을 때 쓰는 단골 표현이에요.",
+        "chunks": [
+          {
+            "start": 40.98,
+            "end": 42.18,
+            "en": "And before today,"
+          },
+          {
+            "start": 42.18,
+            "end": 42.75,
+            "en": "you had never"
+          },
+          {
+            "start": 42.75,
+            "end": 45.64,
+            "en": "heard of me?"
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "hear of",
+            "meaning": "~에 대해 들어보다, 존재를 알다",
+            "pos": "동사구",
+            "blank": "Before today, you had never ____ me?"
+          }
+        ]
+      },
+      {
+        "start": 47.32,
+        "end": 50.57,
+        "en": "And you have no style or sense of fashion.",
+        "ko": "게다가 스타일도 없고 패션 감각도 전혀 없네요.",
+        "tip": "sense of fashion = '패션 감각' (sense of humor '유머 감각'과 같은 구조). no A or B로 둘 다 없음을 강조해요.",
+        "chunks": [
+          {
+            "start": 47.32,
+            "end": 47.91,
+            "en": "And you have"
+          },
+          {
+            "start": 47.91,
+            "end": 49.05,
+            "en": "no style or"
+          },
+          {
+            "start": 49.05,
+            "end": 50.57,
+            "en": "sense of fashion."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "sense of fashion",
+            "meaning": "패션 감각",
+            "pos": "명사구",
+            "blank": "You have no style or ____."
+          }
+        ]
+      },
+      {
+        "start": 55.38,
+        "end": 58.76,
+        "en": "No, no, that wasn't a question.",
+        "ko": "아니요, 그건 질문이 아니었어요.",
+        "tip": "That wasn't a question = '방금 건 질문이 아니었어요(사실을 말한 거예요)'. 단호하게 말을 끊을 때 쓰는 명대사예요.",
+        "chunks": [
+          {
+            "start": 55.38,
+            "end": 56.66,
+            "en": "No, no,"
+          },
+          {
+            "start": 56.66,
+            "end": 58.76,
+            "en": "that wasn't a question."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "wasn't a question",
+            "meaning": "질문이 아니었다",
+            "pos": "구문",
+            "blank": "No, no, that ____."
+          }
+        ]
+      },
+      {
+        "start": 61.73,
+        "end": 64.78,
+        "en": "I was editor in chief of the Daily Northwestern.",
+        "ko": "저는 <데일리 노스웨스턴>의 편집장이었어요.",
+        "tip": "editor in chief = '편집장, 주필'. 직책을 말할 때 editor in chief처럼 관사 없이 쓰는 경우가 많아요.",
+        "chunks": [
+          {
+            "start": 61.73,
+            "end": 63.48,
+            "en": "I was editor in chief"
+          },
+          {
+            "start": 63.48,
+            "end": 64.78,
+            "en": "of the Daily Northwestern."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "editor in chief",
+            "meaning": "편집장, 주필",
+            "pos": "명사구",
+            "blank": "I was ____ of the college newspaper."
+          }
+        ]
+      },
+      {
+        "start": 64.78,
+        "end": 69.57,
+        "en": "I also won a national competition for college journalists.",
+        "ko": "또 전국 대학생 기자 대회에서 우승하기도 했고요.",
+        "tip": "win a competition = '대회에서 우승하다·수상하다'. 자신의 경력이나 성과를 덧붙일 때 I also won ~으로 자연스럽게 이어가요.",
+        "chunks": [
+          {
+            "start": 64.78,
+            "end": 67.14,
+            "en": "I also won"
+          },
+          {
+            "start": 67.14,
+            "end": 68.34,
+            "en": "a national competition"
+          },
+          {
+            "start": 68.34,
+            "end": 69.57,
+            "en": "for college journalists."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "national competition",
+            "meaning": "전국 대회",
+            "pos": "명사구",
+            "blank": "I also won a ____ for college journalists."
+          }
+        ]
+      },
+      {
+        "start": 82.47,
+        "end": 85.47,
+        "en": "Okay, you're right. I don't fit in here.",
+        "ko": "좋아요, 맞아요. 저는 이곳과 어울리지 않아요.",
+        "tip": "fit in = '(집단·분위기에) 잘 어울리다, 적응하다'. 인정할 건 쿨하게 인정하고 본론으로 들어갈 때 자주 쓰여요.",
+        "chunks": [
+          {
+            "start": 82.47,
+            "end": 84.12,
+            "en": "Okay, you're right."
+          },
+          {
+            "start": 84.12,
+            "end": 85.47,
+            "en": "I don't fit in here."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "fit in",
+            "meaning": "(분위기·집단에) 어울리다, 녹아들다",
+            "pos": "동사구",
+            "blank": "Okay, you're right. I don't ____ here."
+          }
+        ]
+      },
+      {
+        "start": 85.47,
+        "end": 91.08,
+        "en": "I am not skinny or glamorous, and I don't know that much about fashion.",
+        "ko": "전 마르지도 화려하지도 않고, 패션에 대해서도 그다지 많이 알지 못해요.",
+        "tip": "not that much = '그다지 많이 ~않다'(that은 '그 정도로'라는 부사). not skinny or glamorous처럼 am not을 풀어서 말하면 강조 효과가 커져요.",
+        "chunks": [
+          {
+            "start": 85.47,
+            "end": 86.73,
+            "en": "I am not skinny"
+          },
+          {
+            "start": 86.73,
+            "end": 88.41,
+            "en": "or glamorous,"
+          },
+          {
+            "start": 88.41,
+            "end": 90.3,
+            "en": "and I don't know"
+          },
+          {
+            "start": 90.3,
+            "end": 91.08,
+            "en": "that much about fashion."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "glamorous",
+            "meaning": "화려한, 매력적인",
+            "pos": "형용사",
+            "blank": "I am not skinny or ____."
+          },
+          {
+            "expr": "not that much",
+            "meaning": "그다지 많이 ~않다",
+            "pos": "부사구",
+            "blank": "I don't know ____ about fashion."
+          }
+        ]
+      },
+      {
+        "start": 91.08,
+        "end": 95.75,
+        "en": "But I'm smart, I learn fast, and I will work very hard.",
+        "ko": "하지만 전 똑똑하고, 배우는 게 빠르고, 정말 열심히 일할 거예요.",
+        "tip": "learn fast = '습득이 빠르다, 금방 배우다'. 면접 마무리에서 강점 세 가지를 리듬감 있게 열거할 때 최고의 패턴이에요.",
+        "chunks": [
+          {
+            "start": 91.08,
+            "end": 93.45,
+            "en": "But I'm smart,"
+          },
+          {
+            "start": 93.45,
+            "end": 94.44,
+            "en": "I learn fast,"
+          },
+          {
+            "start": 94.44,
+            "end": 94.89,
+            "en": "and I will"
+          },
+          {
+            "start": 94.89,
+            "end": 95.75,
+            "en": "work very hard."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "learn fast",
+            "meaning": "빠르게 배우다, 습득이 빠르다",
+            "pos": "동사구",
+            "blank": "I'm smart, I ____, and I will work very hard."
+          }
+        ]
+      },
+      {
+        "start": 104.48,
+        "end": 107.46,
+        "en": "Thank you for your time.",
+        "ko": "시간 내주셔서 감사합니다.",
+        "tip": "Thank you for your time = '시간 내주셔서 감사합니다'. 면접이나 미팅을 마칠 때 쓰는 가장 기본적인 예의 표현이에요.",
+        "chunks": [
+          {
+            "start": 104.48,
+            "end": 105.66,
+            "en": "Thank you"
+          },
+          {
+            "start": 105.66,
+            "end": 107.46,
+            "en": "for your time."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "for your time",
+            "meaning": "시간 내주신 것에 대해",
+            "pos": "전치사구",
+            "blank": "Thank you ____."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "florence-pugh-first-times",
     "date": "2026-12-21",
     "videoId": "-gQOAvsxZgI",
