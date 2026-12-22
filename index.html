@@ -12,7 +12,7 @@
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
 <link rel="icon" href="icons/icon-192.png">
-<link rel="stylesheet" href="styles.css?v=37">
+<link rel="stylesheet" href="styles.css?v=38">
 </head>
 <body>
 
@@ -99,6 +99,20 @@
   </div>
 
   <p id="autoplayNote" class="autoplay-note hidden">재생이 바로 시작되지 않으면 플레이어의 ▶ 버튼을 한 번 눌러 주세요.</p>
+
+  <!-- 전체 문장 완료 시 전체 영상 이어보기 배너 -->
+  <div id="fullWatchBanner" class="full-watch-banner hidden">
+    <div class="fw-head">
+      <span class="fw-badge">🎉 전체 문장 완료</span>
+      <span id="fwTime" class="fw-time">0:00 / 0:00</span>
+    </div>
+    <p id="fwSub" class="fw-sub">배운 표현을 떠올리며 처음부터 끝까지 끊김 없이 한 번 쭉 감상해 보세요.</p>
+    <div id="fwLive" class="fw-live hidden">
+      <p id="fwLiveEn" class="fw-live-en"></p>
+      <p id="fwLiveKo" class="fw-live-ko"></p>
+    </div>
+    <button id="fullWatchBtn" class="wide-btn accent fw-btn" type="button">🎬 전체 영상 한 번 쭉 보기</button>
+  </div>
 
   <!-- 듣기 → 확인 → 말하기 단일 루프 -->
   <article class="loop-card" id="loopCard">
@@ -257,9 +271,9 @@
   </button>
 </nav>
 
-<script src="data.js?v=37"></script>
-<script src="weakness-data.js?v=37"></script>
-<script src="app.js?v=37"></script>
-<script src="weakness.js?v=37"></script>
+<script src="data.js?v=38"></script>
+<script src="weakness-data.js?v=38"></script>
+<script src="app.js?v=38"></script>
+<script src="weakness.js?v=38"></script>
 </body>
 </html>

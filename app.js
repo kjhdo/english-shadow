@@ -134,6 +134,8 @@ window.addEventListener("unhandledrejection", function (e) {
     playing: false,
     segStart: null,
     segEnd: null,
+    fullMode: false,
+    pendingFullWatch: false,
     activeChunk: -1,
     quiz: null,
     loop: false,
@@ -329,6 +331,15 @@ window.addEventListener("unhandledrejection", function (e) {
     cta.addEventListener("click", (e) => { e.stopPropagation(); openVideo(v.id); });
     body.appendChild(cta);
 
+    if (completed) {
+      const fw = document.createElement("button");
+      fw.className = "hero-cta-sub";
+      fw.type = "button";
+      fw.textContent = "🎬 전체 영상 한 번 쭉 보기";
+      fw.addEventListener("click", (e) => { e.stopPropagation(); openVideo(v.id, 0, true); });
+      body.appendChild(fw);
+    }
+
     card.appendChild(body);
     card.addEventListener("click", () => openVideo(v.id));
     card.addEventListener("keydown", (e) => {
@@ -432,6 +443,9 @@ window.addEventListener("unhandledrejection", function (e) {
       });
     } else {
       S.player.cueVideoById(videoId);
+      if (S.pendingFullWatch) {
+        setTimeout(() => { if (S.pendingFullWatch) startFullWatch(); }, 220);
+      }
     }
   }
 
@@ -439,17 +453,28 @@ window.addEventListener("unhandledrejection", function (e) {
     S.playerReady = true;
     try { S.player.setPlaybackRate(S.rate); } catch (e) {}
     try { S.player.setOption("captions", "track", {}); } catch (e) {}
+    tickStart();
+    if (S.pendingFullWatch) {
+      startFullWatch();
+      return;
+    }
     const s = cur();
     if (s) {
       S.segStart = s.start;
       S.segEnd = s.end;
       try { S.player.seekTo(Math.max(0, s.start - 0.3), true); } catch (e) {}
     }
-    tickStart();
   }
 
   function onState(e) {
     S.playing = e.data === window.YT.PlayerState.PLAYING;
+    if (S.fullMode) {
+      if (e.data === window.YT.PlayerState.ENDED) {
+        stopFullWatch(false);
+      }
+      setPlayLabel();
+      return;
+    }
     if (S.playing) {
       const s = cur();
       if (s && S.segEnd == null) {
@@ -485,6 +510,27 @@ window.addEventListener("unhandledrejection", function (e) {
       if (!S.playerReady || !S.player || !S.player.getCurrentTime) return;
       let t;
       try { t = S.player.getCurrentTime(); } catch (e) { return; }
+      if (S.fullMode) {
+        const v = S.video;
+        let dur = 0;
+        try { dur = S.player.getDuration ? S.player.getDuration() : 0; } catch (e) {}
+        if (!dur && v && v.duration) dur = v.duration;
+        const pct = dur > 0 ? Math.min(1, Math.max(0, t / dur)) : 0;
+        $("sentenceProgress").style.width = (pct * 100).toFixed(1) + "%";
+        $("fwTime").textContent = fmtTime(t) + " / " + fmtTime(dur);
+        const hit = v && Array.isArray(v.sentences)
+          ? v.sentences.find((x) => t >= x.start - 0.15 && t <= x.end + 0.15)
+          : null;
+        if (hit) {
+          $("fwLiveEn").textContent = hit.en;
+          $("fwLiveKo").textContent = hit.ko || "";
+          $("fwLiveKo").classList.toggle("hidden", !hit.ko);
+          $("fwLive").classList.remove("hidden");
+        } else {
+          $("fwLive").classList.add("hidden");
+        }
+        return;
+      }
       const s = cur();
       if (!s) return;
       const a = S.segEnd != null ? S.segStart : s.start;
@@ -509,13 +555,76 @@ window.addEventListener("unhandledrejection", function (e) {
   }
 
   /* ---------------- 연습 화면 ---------------- */
-  function openVideo(id, atIdx) {
+  function isVideoComplete(v) {
+    return !!v && Array.isArray(v.sentences) && v.sentences.length > 0 && doneCount(v) >= v.sentences.length;
+  }
+
+  function updateFullWatchUI() {
+    const banner = $("fullWatchBanner");
+    if (!banner) return;
+    const v = S.video;
+    const showBanner = isVideoComplete(v) || S.fullMode;
+    banner.classList.toggle("hidden", !showBanner);
+    banner.classList.toggle("playing", S.fullMode);
+    if (!showBanner) return;
+    const dur = (S.playerReady && S.player && S.player.getDuration && S.player.getDuration()) || (v && v.duration) || 0;
+    if (!S.fullMode) {
+      $("fwTime").textContent = "0:00 / " + fmtTime(dur);
+      $("fwLive").classList.add("hidden");
+    }
+    $("fwSub").textContent = S.fullMode
+      ? "전체 영상을 처음부터 끝까지 재생 중이에요. 상단 '가림' 버튼으로 자막을 가리고 들어볼 수도 있어요."
+      : "배운 표현을 떠올리며 처음부터 끝까지 끊김 없이 한 번 쭉 감상해 보세요.";
+    $("fullWatchBtn").textContent = S.fullMode ? "⏹ 전체 재생 멈추기" : "🎬 전체 영상 한 번 쭉 보기";
+  }
+
+  function startFullWatch() {
+    if (!S.video) return;
+    if (!S.playerReady) {
+      S.pendingFullWatch = true;
+      updateFullWatchUI();
+      return;
+    }
+    S.pendingFullWatch = false;
+    S.fullMode = true;
+    S.segStart = null;
+    S.segEnd = null;
+    S.activeChunk = -1;
+    markChunkActive();
+    updateFullWatchUI();
+    try {
+      S.player.seekTo(0, true);
+      S.player.setPlaybackRate(S.rate);
+      S.player.playVideo();
+    } catch (e) {}
+    window.scrollTo({ top: 0, behavior: "smooth" });
+    setTimeout(() => {
+      if (S.fullMode && !S.playing) showNote("재생이 바로 시작되지 않으면 플레이어의 ▶ 버튼을 한 번 눌러 주세요.");
+    }, 900);
+  }
+
+  function stopFullWatch(pause) {
+    S.pendingFullWatch = false;
+    const wasFull = S.fullMode;
+    S.fullMode = false;
+    if (pause && S.playerReady && S.player) {
+      try { S.player.pauseVideo(); } catch (e) {}
+    }
+    if (wasFull) {
+      $("sentenceProgress").style.width = "0%";
+      updateFullWatchUI();
+    }
+  }
+
+  function openVideo(id, atIdx, autoFull) {
     const v = findVideo(id);
     if (!v) return;
     S.video = v;
     const start = typeof atIdx === "number" ? atIdx : (store.last[id] || 0);
     S.idx = Math.min(Math.max(0, start), Math.max(0, v.sentences.length - 1));
     S.segEnd = null;
+    S.fullMode = false;
+    S.pendingFullWatch = !!autoFull;
     S.activeChunk = -1;
 
     show("practice");
@@ -535,11 +644,13 @@ window.addEventListener("unhandledrejection", function (e) {
 
     ensurePlayer(v.videoId);
     renderSentence(false);
+    updateFullWatchUI();
   }
 
   function renderSentence(autoplay) {
     const v = S.video, s = cur();
     if (!v) return;
+    if (S.fullMode) stopFullWatch(false);
     resetRec();
     S.revealed = false;
     S.activeChunk = -1;
@@ -813,6 +924,7 @@ window.addEventListener("unhandledrejection", function (e) {
 
   function playRange(a, b) {
     if (!S.playerReady) return;
+    if (S.fullMode) stopFullWatch(false);
     S.segStart = a;
     S.segEnd = b;
     try {
@@ -854,6 +966,7 @@ window.addEventListener("unhandledrejection", function (e) {
     saveStore();
     renderSentenceList();
     stats();
+    updateFullWatchUI();
   }
 
   function setCurtain(on) {
@@ -1850,7 +1963,12 @@ window.addEventListener("unhandledrejection", function (e) {
     $("tabAll").addEventListener("click", () => { if (VB.scope !== "all") { VB.scope = "all"; refreshVocab(); } });
     $("modeQuiz").addEventListener("click", () => { if (VB.mode !== "quiz") { VB.mode = "quiz"; refreshVocab(); } });
     $("modeList").addEventListener("click", () => { if (VB.mode !== "list") { VB.mode = "list"; refreshVocab(); } });
-    $("backHome").addEventListener("click", () => { show("home"); renderHome(); });
+    $("backHome").addEventListener("click", () => {
+      stopFullWatch(true);
+      if (S.playerReady && S.player) { try { S.player.pauseVideo(); } catch (e) {} }
+      show("home");
+      renderHome();
+    });
 
     $("listBtn").addEventListener("click", () => {
       renderSentenceList();
@@ -1865,8 +1983,17 @@ window.addEventListener("unhandledrejection", function (e) {
 
     $("playBtn").addEventListener("click", () => {
       if (!S.playerReady) return;
+      if (S.fullMode) {
+        if (S.playing) S.player.pauseVideo();
+        else S.player.playVideo();
+        return;
+      }
       if (S.playing) S.player.pauseVideo();
       else playSentence();
+    });
+    $("fullWatchBtn").addEventListener("click", () => {
+      if (S.fullMode) stopFullWatch(true);
+      else startFullWatch();
     });
     $("prevBtn").addEventListener("click", () => selectSentence(S.idx - 1, true));
     $("nextBtn").addEventListener("click", () => selectSentence(S.idx + 1, true));
