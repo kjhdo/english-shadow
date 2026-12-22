@@ -3,6 +3,603 @@
    accent: US(미국식) / UK(영국식) — 홈 필터와 발음 체크 언어(en-US / en-GB)에 쓰입니다. */
 window.VIDEOS = [
   {
+    "id": "sherlock-john-meets-mycroft",
+    "date": "2026-12-23",
+    "videoId": "1cMvdOr9QEg",
+    "title": "셜록: 존 왓슨과 마이크로프트의 첫 만남",
+    "channel": "Sherlock · BBC",
+    "level": "중상급",
+    "topic": "드라마/시트콤 · 추리와 심리전 대화",
+    "accent": "UK",
+    "duration": 186,
+    "desc": "BBC 드라마 〈셜록〉 시즌 1에서 셜록의 형 마이크로프트가 존 왓슨을 불러내 날카롭게 떠보는 장면입니다. 격식 있으면서도 뼈 있는 현대 영국식 드라마 대화와 추리·심리 표현을 14문장으로 쉐도잉합니다.",
+    "sentences": [
+      {
+        "start": 0.8,
+        "end": 5.12,
+        "en": "I worry about him constantly.",
+        "ko": "나는 그 애 걱정을 끊임없이 해요.",
+        "tip": "worry about ~ constantly = '~에 대해 끊임없이 걱정하다'. constantly는 '늘·계속해서'라는 뜻으로 문장 끝에 두면 강조됩니다.",
+        "chunks": [
+          {
+            "start": 0.8,
+            "end": 2.48,
+            "en": "I worry about"
+          },
+          {
+            "start": 2.48,
+            "end": 5.12,
+            "en": "him constantly."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "constantly",
+            "meaning": "끊임없이, 줄곧",
+            "pos": "부사",
+            "blank": "I worry about him ____."
+          }
+        ]
+      },
+      {
+        "start": 5.12,
+        "end": 10.72,
+        "en": "It's nice of you, but I would prefer, for various reasons, that my concern go unmentioned.",
+        "ko": "말씀은 고맙지만, 여러 가지 이유로 제 걱정은 언급되지 않았으면 좋겠군요.",
+        "tip": "prefer that + 주어 + 동사원형 = '~하기를 바라다'(격식체 가정법 현재). go unmentioned = '언급되지 않고 넘어가다'.",
+        "chunks": [
+          {
+            "start": 5.12,
+            "end": 6.6,
+            "en": "It's nice of you,"
+          },
+          {
+            "start": 6.6,
+            "end": 7.28,
+            "en": "but I would prefer,"
+          },
+          {
+            "start": 7.28,
+            "end": 8.56,
+            "en": "for various reasons,"
+          },
+          {
+            "start": 8.56,
+            "end": 9.6,
+            "en": "that my concern"
+          },
+          {
+            "start": 9.6,
+            "end": 10.72,
+            "en": "go unmentioned."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "for various reasons",
+            "meaning": "여러 가지 이유로",
+            "pos": "전치사구",
+            "blank": "I would prefer, ____, to keep this matter private."
+          },
+          {
+            "expr": "go unmentioned",
+            "meaning": "언급되지 않고 넘어가다",
+            "pos": "동사구",
+            "blank": "I would prefer that my concern ____."
+          }
+        ]
+      },
+      {
+        "start": 21.72,
+        "end": 25.16,
+        "en": "No, I haven't mentioned a figure. Don't bother.",
+        "ko": "아뇨, 아직 액수를 꺼내지도 않았는데요. 괜히 거절하려 들지 마세요.",
+        "tip": "mention a figure = '금액(수치)을 언급하다'. Don't bother. = '굳이 그러지 마세요 / 애쓸 필요 없어요'.",
+        "chunks": [
+          {
+            "start": 21.72,
+            "end": 22.76,
+            "en": "No, I haven't"
+          },
+          {
+            "start": 22.76,
+            "end": 23.8,
+            "en": "mentioned a figure."
+          },
+          {
+            "start": 23.8,
+            "end": 25.16,
+            "en": "Don't bother."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "mention a figure",
+            "meaning": "금액(수치)을 언급하다",
+            "pos": "동사구",
+            "blank": "No, I haven't had a chance to ____ yet."
+          },
+          {
+            "expr": "don't bother",
+            "meaning": "굳이 그러지 마세요, 신경 쓸 필요 없어요",
+            "pos": "구문",
+            "blank": "You don't need to write it down. ____."
+          }
+        ]
+      },
+      {
+        "start": 25.16,
+        "end": 31.96,
+        "en": "You're very loyal very quickly. / No, I'm not. I'm just not interested.",
+        "ko": "정말 금세 충성심을 보이시는군요. / 아니요, 그런 게 아니라 그냥 관심이 없는 겁니다.",
+        "tip": "very loyal very quickly처럼 very를 반복해 상대의 성급함을 비꼬는 영국식 어조를 살려 읽어 보세요.",
+        "chunks": [
+          {
+            "start": 25.16,
+            "end": 26.68,
+            "en": "You're very loyal"
+          },
+          {
+            "start": 26.68,
+            "end": 27.56,
+            "en": "very quickly. /"
+          },
+          {
+            "start": 27.56,
+            "end": 28.08,
+            "en": "No, I'm not."
+          },
+          {
+            "start": 28.08,
+            "end": 31.96,
+            "en": "I'm just not interested."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "loyal",
+            "meaning": "충성스러운, 의리가 있는",
+            "pos": "형용사",
+            "blank": "You're very ____ very quickly."
+          },
+          {
+            "expr": "not interested",
+            "meaning": "관심이 없는",
+            "pos": "형용사구",
+            "blank": "No, I'm not. I'm just ____."
+          }
+        ]
+      },
+      {
+        "start": 42.2,
+        "end": 45.84,
+        "en": "Could it be that you've decided to trust Sherlock Holmes, of all people?",
+        "ko": "설마 다른 사람도 아니고 셜록 홈즈를 믿기로 결심하신 건가요?",
+        "tip": "Could it be that ~? = '혹시 ~인 걸까?'. of all people = '하필 다른 사람도 아니고 (바로 그 사람을)'라는 뉘앙스의 관용 표현이에요.",
+        "chunks": [
+          {
+            "start": 42.2,
+            "end": 42.8,
+            "en": "Could it be that"
+          },
+          {
+            "start": 42.8,
+            "end": 43.92,
+            "en": "you've decided to trust"
+          },
+          {
+            "start": 43.92,
+            "end": 44.88,
+            "en": "Sherlock Holmes,"
+          },
+          {
+            "start": 44.88,
+            "end": 45.84,
+            "en": "of all people?"
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "could it be that",
+            "meaning": "혹시 ~인 걸까",
+            "pos": "구문",
+            "blank": "____ you've decided to trust him?"
+          },
+          {
+            "expr": "of all people",
+            "meaning": "(하필) 다른 사람도 아니고 ~를",
+            "pos": "관용구",
+            "blank": "Why would you trust him, ____?"
+          }
+        ]
+      },
+      {
+        "start": 45.84,
+        "end": 49.0,
+        "en": "Who says I trust him? / You don't seem the kind to make friends easily.",
+        "ko": "내가 그를 믿는다고 누가 그래요? / 쉽게 친구를 사귀는 타입 같진 않으시던데요.",
+        "tip": "Who says ~? = '누가 ~래요?'(반박). don't seem the kind to + 동사 = '~할 타입처럼 보이지 않는다'.",
+        "chunks": [
+          {
+            "start": 45.84,
+            "end": 46.8,
+            "en": "Who says I trust him? /"
+          },
+          {
+            "start": 46.8,
+            "end": 47.72,
+            "en": "You don't seem the kind"
+          },
+          {
+            "start": 47.72,
+            "end": 49.0,
+            "en": "to make friends easily."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "the kind to",
+            "meaning": "~할 만한 타입",
+            "pos": "구문",
+            "blank": "You don't seem ____ give up easily."
+          },
+          {
+            "expr": "make friends easily",
+            "meaning": "쉽게 친구를 사귀다",
+            "pos": "동사구",
+            "blank": "She's outgoing and tends to ____."
+          }
+        ]
+      },
+      {
+        "start": 60.0,
+        "end": 69.64,
+        "en": "I imagine people have already warned you to stay away from him, but I can see from your left hand that's not going to happen.",
+        "ko": "이미 주변에서 그를 멀리하라고 경고했겠지만, 당신 왼손을 보니 그럴 일은 없을 것 같군요.",
+        "tip": "I imagine ~ = '아마 ~일 거라고 짐작해요'. stay away from ~ = '~을 멀리하다·피하다'. that's not going to happen 앞에 잠깐의 쉼이 긴장감을 줍니다.",
+        "chunks": [
+          {
+            "start": 60.0,
+            "end": 61.0,
+            "en": "I imagine people have"
+          },
+          {
+            "start": 61.0,
+            "end": 61.8,
+            "en": "already warned you"
+          },
+          {
+            "start": 61.8,
+            "end": 63.0,
+            "en": "to stay away from him,"
+          },
+          {
+            "start": 63.0,
+            "end": 63.64,
+            "en": "but I can see"
+          },
+          {
+            "start": 63.64,
+            "end": 64.64,
+            "en": "from your left hand"
+          },
+          {
+            "start": 64.64,
+            "end": 68.64,
+            "en": "that's not going to"
+          },
+          {
+            "start": 68.64,
+            "end": 69.64,
+            "en": "happen."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "stay away from",
+            "meaning": "~에게서 떨어져 있다, 피하다",
+            "pos": "동사구",
+            "blank": "People have already warned you to ____ him."
+          },
+          {
+            "expr": "not going to happen",
+            "meaning": "일어나지 않을 일이다, 어림없다",
+            "pos": "구문",
+            "blank": "I can tell from your face that's ____."
+          }
+        ]
+      },
+      {
+        "start": 93.92,
+        "end": 101.16,
+        "en": "Most people blunder around this city, and all they see are streets and shops and cars.",
+        "ko": "대부분의 사람은 이 도시를 무심코 돌아다니며 거리와 가게, 자동차밖에 보지 못하죠.",
+        "tip": "blunder around = '무심코(허둥지둥) 돌아다니다'. all they see are ~ = '그들이 보는 것이라곤 ~뿐이다'.",
+        "chunks": [
+          {
+            "start": 93.92,
+            "end": 95.36,
+            "en": "Most people blunder"
+          },
+          {
+            "start": 95.36,
+            "end": 96.28,
+            "en": "around this city,"
+          },
+          {
+            "start": 96.28,
+            "end": 97.12,
+            "en": "and all they see"
+          },
+          {
+            "start": 97.12,
+            "end": 98.36,
+            "en": "are streets"
+          },
+          {
+            "start": 98.36,
+            "end": 101.16,
+            "en": "and shops and cars."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "blunder around",
+            "meaning": "무심코 어슬렁거리다, 갈피 못 잡고 돌아다니다",
+            "pos": "동사구",
+            "blank": "Most people ____ this city without noticing anything."
+          }
+        ]
+      },
+      {
+        "start": 101.16,
+        "end": 106.16,
+        "en": "When you walk with Sherlock Holmes, you see the battlefield. You've seen it already, haven't you?",
+        "ko": "셜록 홈즈와 함께 걸으면 전장이 보이게 됩니다. 이미 보셨죠, 안 그렇습니까?",
+        "tip": "You've seen it already, haven't you?처럼 현재완료 뒤 부가의문문은 haven't you?로 받으며, 확신에 찬 확인 질문일 때는 끝을 내려 발음해요.",
+        "chunks": [
+          {
+            "start": 101.16,
+            "end": 101.76,
+            "en": "When you walk with"
+          },
+          {
+            "start": 101.76,
+            "end": 102.56,
+            "en": "Sherlock Holmes,"
+          },
+          {
+            "start": 102.56,
+            "end": 104.16,
+            "en": "you see the battlefield."
+          },
+          {
+            "start": 104.16,
+            "end": 105.4,
+            "en": "You've seen it already,"
+          },
+          {
+            "start": 105.4,
+            "end": 106.16,
+            "en": "haven't you?"
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "battlefield",
+            "meaning": "전장, 싸움터",
+            "pos": "명사",
+            "blank": "When you walk with him, the city feels like a ____."
+          },
+          {
+            "expr": "haven't you",
+            "meaning": "그렇지 않나요? (부가의문문)",
+            "pos": "구문",
+            "blank": "You've seen it already, ____?"
+          }
+        ]
+      },
+      {
+        "start": 106.16,
+        "end": 111.68,
+        "en": "What's wrong with my hand? / You have an intermittent tremor in your left hand.",
+        "ko": "내 손이 뭐가 어때서요? / 왼손에 간헐적인 떨림 증상이 있으시군요.",
+        "tip": "intermittent tremor = '간헐적 떨림(진전)'. What's wrong with ~?는 '내 ~에 무슨 문제라도 있나요?'라고 따져 물을 때도 자주 씁니다.",
+        "chunks": [
+          {
+            "start": 106.16,
+            "end": 108.2,
+            "en": "What's wrong with my hand? /"
+          },
+          {
+            "start": 108.2,
+            "end": 109.92,
+            "en": "You have an intermittent tremor"
+          },
+          {
+            "start": 109.92,
+            "end": 111.68,
+            "en": "in your left hand."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "intermittent",
+            "meaning": "간헐적인, 때때로 일어나는",
+            "pos": "형용사",
+            "blank": "You have an ____ tremor in your left hand."
+          },
+          {
+            "expr": "tremor",
+            "meaning": "(손 등의) 떨림, 진전",
+            "pos": "명사",
+            "blank": "The doctor noticed a slight ____ in his fingers."
+          }
+        ]
+      },
+      {
+        "start": 111.68,
+        "end": 117.92,
+        "en": "Your therapist thinks it's post-traumatic stress disorder. She thinks you're haunted by memories of your military service.",
+        "ko": "상담사는 그게 외상 후 스트레스 장애라고 생각하죠. 군 복무 시절의 기억에 시달리고 있다고 보는 겁니다.",
+        "tip": "be haunted by memories of ~ = '~의 기억에 시달리다·사로잡히다'. military service = '군 복무'.",
+        "chunks": [
+          {
+            "start": 111.68,
+            "end": 112.76,
+            "en": "Your therapist thinks"
+          },
+          {
+            "start": 112.76,
+            "end": 115.0,
+            "en": "it's post-traumatic stress disorder."
+          },
+          {
+            "start": 115.0,
+            "end": 115.68,
+            "en": "She thinks you're"
+          },
+          {
+            "start": 115.68,
+            "end": 116.88,
+            "en": "haunted by memories of"
+          },
+          {
+            "start": 116.88,
+            "end": 117.92,
+            "en": "your military service."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "haunted by",
+            "meaning": "(기억·트라우마 등에) 시달리다, 잊지 못하다",
+            "pos": "형용사구",
+            "blank": "She thinks you're ____ memories of the war."
+          },
+          {
+            "expr": "military service",
+            "meaning": "군 복무",
+            "pos": "명사구",
+            "blank": "He returned home after completing his ____."
+          }
+        ]
+      },
+      {
+        "start": 121.08,
+        "end": 125.08,
+        "en": "How do you know that? / Fire her. She's got it the wrong way around.",
+        "ko": "그걸 어떻게 알아요? / 그 상담사 해고하세요. 완전히 거꾸로 짚었으니까요.",
+        "tip": "have/get it the wrong way around = '정반대로(거꾸로) 이해하다'. 영국식에서는 around 대신 round를 쓰기도 해요.",
+        "chunks": [
+          {
+            "start": 121.08,
+            "end": 122.0,
+            "en": "How do you know that? /"
+          },
+          {
+            "start": 122.0,
+            "end": 123.16,
+            "en": "Fire her."
+          },
+          {
+            "start": 123.16,
+            "end": 123.72,
+            "en": "She's got it"
+          },
+          {
+            "start": 123.72,
+            "end": 125.08,
+            "en": "the wrong way around."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "the wrong way around",
+            "meaning": "거꾸로, 정반대로",
+            "pos": "부사구",
+            "blank": "She's got it ____."
+          }
+        ]
+      },
+      {
+        "start": 125.08,
+        "end": 130.28,
+        "en": "You're under stress right now, and your hand is perfectly steady.",
+        "ko": "지금 엄청난 스트레스를 받고 있는 상황인데도, 당신 손은 전혀 흔들림 없이 안정적이죠.",
+        "tip": "under stress = '압박감(스트레스)을 받고 있는'. perfectly steady = '전혀 흔들림 없이 완벽히 안정적인'.",
+        "chunks": [
+          {
+            "start": 125.08,
+            "end": 126.44,
+            "en": "You're under stress right now,"
+          },
+          {
+            "start": 126.44,
+            "end": 127.2,
+            "en": "and your hand is"
+          },
+          {
+            "start": 127.2,
+            "end": 130.28,
+            "en": "perfectly steady."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "under stress",
+            "meaning": "스트레스를 받고 있는, 압박감 속에 있는",
+            "pos": "전치사구",
+            "blank": "You're ____ right now, yet you look completely calm."
+          },
+          {
+            "expr": "perfectly steady",
+            "meaning": "완벽히 안정적인, 전혀 흔들림 없는",
+            "pos": "형용사구",
+            "blank": "Despite the tension, your hand is ____."
+          }
+        ]
+      },
+      {
+        "start": 130.28,
+        "end": 138.84,
+        "en": "You're not haunted by the war, Dr. Watson. You miss it.",
+        "ko": "전쟁의 악몽에 시달리는 게 아닙니다, 왓슨 박사. 당신은 전쟁을 그리워하고 있는 거예요.",
+        "tip": "You miss it. 앞에 짧은 여백을 두고 낮고 단호하게 짚어 주는 대사입니다. 대조 구문(You're not ~. You ...)으로 강세를 살려 보세요.",
+        "chunks": [
+          {
+            "start": 130.28,
+            "end": 131.16,
+            "en": "You're not haunted"
+          },
+          {
+            "start": 131.16,
+            "end": 131.84,
+            "en": "by the war,"
+          },
+          {
+            "start": 131.84,
+            "end": 134.6,
+            "en": "Dr. Watson."
+          },
+          {
+            "start": 134.6,
+            "end": 138.84,
+            "en": "You miss it."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "miss it",
+            "meaning": "그것을 그리워하다",
+            "pos": "동사구",
+            "blank": "You're not afraid of the war; you actually ____."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "devil-wears-prada-interview",
     "date": "2026-12-22",
     "videoId": "b2f2Kqt_KcE",
