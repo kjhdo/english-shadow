@@ -3,6 +3,752 @@
    accent: US(미국식) / UK(영국식) — 홈 필터와 발음 체크 언어(en-US / en-GB)에 쓰입니다. */
 window.VIDEOS = [
   {
+    "id": "nathaniel-drew-offended-comment",
+    "date": "2026-12-24",
+    "videoId": "JD3oA2YibAw",
+    "title": "Nathaniel Drew: 말실수와 솔직한 소통에 대한 생각",
+    "channel": "No Backup Plan · Nathaniel Drew",
+    "level": "중상급",
+    "topic": "일상회화/브이로그 · 솔직한 소통과 말실수",
+    "accent": "US",
+    "duration": 216,
+    "desc": "미국 브이로거 너새니얼 드류가 영상 속 사소한 말실수로 오해를 샀던 경험을 털어놓으며, 솔직하게 말하면서도 배워 가는 태도를 이야기하는 일상 브이로그입니다. 원어민의 자연스러운 속도와 일상 회화 관용 표현을 15문장으로 쉐도잉합니다.",
+    "sentences": [
+      {
+        "start": 0.08,
+        "end": 4.56,
+        "en": "All right, I don't have very long to say what I want to say here because the light is about to go.",
+        "ko": "자, 해가 곧 질 거라서 여기서 하고 싶은 말을 길게 할 시간이 별로 없어요.",
+        "tip": "not have very long to ~ = '~할 시간이 별로 없다'. the light is about to go = '빛(자연광)이 곧 사라지려 하다', be about to + 동사원형 = '막 ~하려 하다'.",
+        "chunks": [
+          {
+            "start": 0.08,
+            "end": 0.72,
+            "en": "All right, I don't"
+          },
+          {
+            "start": 0.72,
+            "end": 1.52,
+            "en": "have very long"
+          },
+          {
+            "start": 1.52,
+            "end": 2.0,
+            "en": "to say what I"
+          },
+          {
+            "start": 2.0,
+            "end": 2.8,
+            "en": "want to say here"
+          },
+          {
+            "start": 2.8,
+            "end": 3.44,
+            "en": "because the light"
+          },
+          {
+            "start": 3.44,
+            "end": 4.56,
+            "en": "is about to go."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "have very long",
+            "meaning": "시간이 넉넉하다, 오래 걸리다",
+            "pos": "동사구",
+            "blank": "I don't ____ to finish this before dark."
+          },
+          {
+            "expr": "be about to",
+            "meaning": "막 ~하려 하다",
+            "pos": "구문",
+            "blank": "Hurry up, the light is ____ go."
+          }
+        ]
+      },
+      {
+        "start": 11.52,
+        "end": 16.4,
+        "en": "The inspiration for this video was a comment that I received on a recent video that I posted on this channel.",
+        "ko": "이 영상을 찍게 된 계기는 최근에 이 채널에 올린 영상에 달린 댓글 하나 때문이었어요.",
+        "tip": "the inspiration for ~ = '~의 영감·계기'. 명사 뒤에서 that I received / that I posted 같은 관계대명사절이 연달아 수식할 때 리듬을 끊어 읽으면 훨씬 편합니다.",
+        "chunks": [
+          {
+            "start": 11.52,
+            "end": 12.4,
+            "en": "The inspiration for"
+          },
+          {
+            "start": 12.4,
+            "end": 13.6,
+            "en": "this video was a"
+          },
+          {
+            "start": 13.6,
+            "end": 14.72,
+            "en": "comment that I received"
+          },
+          {
+            "start": 14.72,
+            "end": 15.36,
+            "en": "on a recent video"
+          },
+          {
+            "start": 15.36,
+            "end": 15.84,
+            "en": "that I posted"
+          },
+          {
+            "start": 15.84,
+            "end": 16.4,
+            "en": "on this channel."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "inspiration for",
+            "meaning": "~의 영감, 계기",
+            "pos": "명사구",
+            "blank": "The ____ this video was a comment from a viewer."
+          }
+        ]
+      },
+      {
+        "start": 35.6,
+        "end": 40.8,
+        "en": "Now of course, in hindsight, that was a little bit of a clumsy thing to say, but I didn't mean it hatefully.",
+        "ko": "물론 지금 돌이켜 보면 좀 서투른 말이긴 했지만, 악의를 갖고 한 말은 아니었어요.",
+        "tip": "in hindsight = '돌이켜 생각해 보면'. a little bit of a clumsy thing to say = '다소 눈치 없고 서툰 말'. didn't mean it hatefully = '악의적으로 한 말은 아니었다'.",
+        "chunks": [
+          {
+            "start": 35.6,
+            "end": 36.16,
+            "en": "Now of course,"
+          },
+          {
+            "start": 36.16,
+            "end": 37.12,
+            "en": "in hindsight,"
+          },
+          {
+            "start": 37.12,
+            "end": 37.6,
+            "en": "that was a"
+          },
+          {
+            "start": 37.6,
+            "end": 38.08,
+            "en": "little bit of a"
+          },
+          {
+            "start": 38.08,
+            "end": 39.12,
+            "en": "clumsy thing to say,"
+          },
+          {
+            "start": 39.12,
+            "end": 39.68,
+            "en": "but I didn't mean"
+          },
+          {
+            "start": 39.68,
+            "end": 40.8,
+            "en": "it hatefully."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "in hindsight",
+            "meaning": "돌이켜 생각해 보면",
+            "pos": "전치사구",
+            "blank": "Now of course, ____, that was a clumsy thing to say."
+          },
+          {
+            "expr": "clumsy",
+            "meaning": "서투른, 눈치 없는",
+            "pos": "형용사",
+            "blank": "That was a little bit of a ____ thing to say."
+          }
+        ]
+      },
+      {
+        "start": 40.8,
+        "end": 46.08,
+        "en": "You know, obviously I have nothing against 50-year-old men; my dad is in his 50s and I love him to pieces.",
+        "ko": "당연히 50대 남성분들께 아무 악감정도 없어요. 저희 아버지도 50대이시고 정말 끔찍이 사랑하거든요.",
+        "tip": "have nothing against ~ = '~에 대해 아무 불만·악감정이 없다'. love someone to pieces = '~를 몹시(끔찍이) 사랑하다'라는 따뜻한 일상 관용 표현이에요.",
+        "chunks": [
+          {
+            "start": 40.8,
+            "end": 41.44,
+            "en": "You know, obviously"
+          },
+          {
+            "start": 41.44,
+            "end": 42.16,
+            "en": "I have nothing against"
+          },
+          {
+            "start": 42.16,
+            "end": 43.68,
+            "en": "50-year-old men; my dad"
+          },
+          {
+            "start": 43.68,
+            "end": 44.88,
+            "en": "is in his 50s"
+          },
+          {
+            "start": 44.88,
+            "end": 45.44,
+            "en": "and I love him"
+          },
+          {
+            "start": 45.44,
+            "end": 46.08,
+            "en": "to pieces."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "have nothing against",
+            "meaning": "~에 아무 악감이 없다",
+            "pos": "동사구",
+            "blank": "Obviously I ____ 50-year-old men."
+          },
+          {
+            "expr": "to pieces",
+            "meaning": "몹시, 끔찍이",
+            "pos": "부사구",
+            "blank": "My dad is in his 50s and I love him ____."
+          }
+        ]
+      },
+      {
+        "start": 48.56,
+        "end": 53.36,
+        "en": "Some 50-year-old men saw that video and took my comment the wrong way.",
+        "ko": "몇몇 50대 남성분들이 그 영상을 보고 제 말을 나쁜 뜻으로 오해하셨어요.",
+        "tip": "take ~ the wrong way = '~을 오해하다, 기분 나쁘게 받아들이다'. 일상 회화에서 오해를 풀 때 정말 자주 쓰이는 핵심 표현입니다.",
+        "chunks": [
+          {
+            "start": 48.56,
+            "end": 49.76,
+            "en": "Some 50-year-old men"
+          },
+          {
+            "start": 49.76,
+            "end": 51.84,
+            "en": "saw that video"
+          },
+          {
+            "start": 51.84,
+            "end": 52.8,
+            "en": "and took my comment"
+          },
+          {
+            "start": 52.8,
+            "end": 53.36,
+            "en": "the wrong way."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "the wrong way",
+            "meaning": "나쁜 뜻으로, 오해하여",
+            "pos": "부사구",
+            "blank": "They saw that video and took my comment ____."
+          }
+        ]
+      },
+      {
+        "start": 70.8,
+        "end": 74.16,
+        "en": "But it's true that I didn't put a lot of thought into it before I said it.",
+        "ko": "하지만 말하기 전에 깊이 고민해 보지 않았던 건 사실이에요.",
+        "tip": "put a lot of thought into ~ = '~에 많은 생각(고민)을 쏟다'. didn't put ~ into it으로 부정하면 '별생각 없이 했다'는 뜻이 됩니다.",
+        "chunks": [
+          {
+            "start": 70.8,
+            "end": 71.92,
+            "en": "But it's true that"
+          },
+          {
+            "start": 71.92,
+            "end": 72.4,
+            "en": "I didn't put"
+          },
+          {
+            "start": 72.4,
+            "end": 73.04,
+            "en": "a lot of thought"
+          },
+          {
+            "start": 73.04,
+            "end": 73.68,
+            "en": "into it before"
+          },
+          {
+            "start": 73.68,
+            "end": 74.16,
+            "en": "I said it."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "put a lot of thought into",
+            "meaning": "~에 깊이 고민하다, 많은 생각을 쏟다",
+            "pos": "동사구",
+            "blank": "It's true that I didn't ____ it before I said it."
+          }
+        ]
+      },
+      {
+        "start": 89.92,
+        "end": 94.72,
+        "en": "Oftentimes we have conversations with our friends and family and we say dumb things.",
+        "ko": "우리는 종종 친구나 가족과 대화를 나누다가 바보 같은 말을 내뱉곤 하잖아요.",
+        "tip": "oftentimes = '종종, 자주'(미국식 일상 회화에서 often 대신 자주 씁니다). say dumb things = '별생각 없이 어리석은 말을 하다'.",
+        "chunks": [
+          {
+            "start": 89.92,
+            "end": 91.52,
+            "en": "Oftentimes we have conversations"
+          },
+          {
+            "start": 91.52,
+            "end": 92.08,
+            "en": "with our friends"
+          },
+          {
+            "start": 92.08,
+            "end": 92.48,
+            "en": "and family"
+          },
+          {
+            "start": 92.48,
+            "end": 93.2,
+            "en": "and we say"
+          },
+          {
+            "start": 93.2,
+            "end": 94.72,
+            "en": "dumb things."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "oftentimes",
+            "meaning": "종종, 자주",
+            "pos": "부사",
+            "blank": "____ we say dumb things without thinking."
+          }
+        ]
+      },
+      {
+        "start": 95.84,
+        "end": 99.44,
+        "en": "They understand that you're not an evil person, and they're patient with you.",
+        "ko": "그 사람들은 당신이 나쁜 사람이 아니라는 걸 이해하고, 참을성 있게 기다려 주죠.",
+        "tip": "be patient with ~ = '~에게 참을성 있게 대하다, 너그럽게 기다려 주다'. 앞의 you're not an evil person을 부드럽게 받아 주는 리듬으로 이어 가세요.",
+        "chunks": [
+          {
+            "start": 95.84,
+            "end": 96.96,
+            "en": "They understand that"
+          },
+          {
+            "start": 96.96,
+            "end": 97.44,
+            "en": "you're not an"
+          },
+          {
+            "start": 97.44,
+            "end": 98.24,
+            "en": "evil person,"
+          },
+          {
+            "start": 98.24,
+            "end": 98.88,
+            "en": "and they're patient"
+          },
+          {
+            "start": 98.88,
+            "end": 99.44,
+            "en": "with you."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "patient with",
+            "meaning": "~에게 참을성 있는, 너그러운",
+            "pos": "형용사구",
+            "blank": "They understand you and they're ____ you."
+          }
+        ]
+      },
+      {
+        "start": 104.88,
+        "end": 108.56,
+        "en": "I've struggled with this because I don't like offending people; I don't like being clumsy with my words.",
+        "ko": "저는 남의 기분을 상하게 하거나 말 표현이 서툰 걸 싫어해서 이 문제로 참 많이 고민해 왔어요.",
+        "tip": "struggle with ~ = '~으로 애를 먹다·고민하다'. don't like + 동명사(-ing)를 반복해 자신의 성향을 강조합니다.",
+        "chunks": [
+          {
+            "start": 104.88,
+            "end": 105.52,
+            "en": "I've struggled with this"
+          },
+          {
+            "start": 105.52,
+            "end": 106.08,
+            "en": "because I don't like"
+          },
+          {
+            "start": 106.08,
+            "end": 106.72,
+            "en": "offending people;"
+          },
+          {
+            "start": 106.72,
+            "end": 107.52,
+            "en": "I don't like being"
+          },
+          {
+            "start": 107.52,
+            "end": 108.56,
+            "en": "clumsy with my words."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "struggle with",
+            "meaning": "~으로 고심하다, 애를 먹다",
+            "pos": "동사구",
+            "blank": "I've ____ this for years because I hate hurting people."
+          },
+          {
+            "expr": "offend",
+            "meaning": "기분을 상하게 하다, 불쾌하게 하다",
+            "pos": "동사",
+            "blank": "I don't like to ____ people with careless remarks."
+          }
+        ]
+      },
+      {
+        "start": 115.28,
+        "end": 120.0,
+        "en": "But with enough eyeballs, no matter what I say, somebody's going to take it the wrong way.",
+        "ko": "하지만 보는 눈이 충분히 많아지면 내가 무슨 말을 하든 누군가는 오해하기 마련이에요.",
+        "tip": "with enough eyeballs = '시청자(보는 눈)가 충분히 많아지면'. no matter what I say = '내가 무슨 말을 하든 상관없이'.",
+        "chunks": [
+          {
+            "start": 115.28,
+            "end": 116.64,
+            "en": "But with enough eyeballs,"
+          },
+          {
+            "start": 116.64,
+            "end": 117.28,
+            "en": "no matter what"
+          },
+          {
+            "start": 117.28,
+            "end": 118.0,
+            "en": "I say,"
+          },
+          {
+            "start": 118.0,
+            "end": 119.28,
+            "en": "somebody's going to take"
+          },
+          {
+            "start": 119.28,
+            "end": 120.0,
+            "en": "it the wrong way."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "no matter what",
+            "meaning": "무슨 ~를 하든, 어떤 ~라도",
+            "pos": "접속사구",
+            "blank": "____ I say, somebody's going to misunderstand."
+          }
+        ]
+      },
+      {
+        "start": 120.0,
+        "end": 122.96,
+        "en": "At the end of the day, I know that I'm not a hateful person.",
+        "ko": "결국에는 나 자신이 남을 미워하는 악의적인 사람이 아니라는 걸 알고 있거든요.",
+        "tip": "At the end of the day = '결국에, 궁극적으로'. 원어민이 본론이나 핵심 결론을 정리할 때 입에 붙어 나오는 최빈출 구문입니다.",
+        "chunks": [
+          {
+            "start": 120.0,
+            "end": 120.32,
+            "en": "At the end"
+          },
+          {
+            "start": 120.32,
+            "end": 120.72,
+            "en": "of the day,"
+          },
+          {
+            "start": 120.72,
+            "end": 121.84,
+            "en": "I know that"
+          },
+          {
+            "start": 121.84,
+            "end": 122.24,
+            "en": "I'm not a"
+          },
+          {
+            "start": 122.24,
+            "end": 122.96,
+            "en": "hateful person."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "at the end of the day",
+            "meaning": "결국에는, 궁극적으로",
+            "pos": "부사구",
+            "blank": "____, I know I didn't mean any harm."
+          }
+        ]
+      },
+      {
+        "start": 130.08,
+        "end": 138.0,
+        "en": "It's very, very likely I will never again make a comment as obtuse as the one that I made about 50-year-old men.",
+        "ko": "앞으로 50대 남성분들에 대해 했던 것처럼 둔감하고 배려 없는 말을 다시 할 일은 거의 없을 거예요.",
+        "tip": "as obtuse as ~ = '~만큼 둔감한(눈치 없는)'. very, very likely로 확신을 강조하고, never again으로 다짐을 강하게 말합니다.",
+        "chunks": [
+          {
+            "start": 130.08,
+            "end": 132.0,
+            "en": "It's very, very likely"
+          },
+          {
+            "start": 132.0,
+            "end": 133.04,
+            "en": "I will never again"
+          },
+          {
+            "start": 133.04,
+            "end": 134.48,
+            "en": "make a comment"
+          },
+          {
+            "start": 134.48,
+            "end": 136.32,
+            "en": "as obtuse as"
+          },
+          {
+            "start": 136.32,
+            "end": 136.72,
+            "en": "the one that"
+          },
+          {
+            "start": 136.72,
+            "end": 137.28,
+            "en": "I made about"
+          },
+          {
+            "start": 137.28,
+            "end": 138.0,
+            "en": "50-year-old men."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "obtuse",
+            "meaning": "둔감한, 무딘, 눈치 없는",
+            "pos": "형용사",
+            "blank": "I will never again make a comment as ____ as that one."
+          }
+        ]
+      },
+      {
+        "start": 145.84,
+        "end": 154.48,
+        "en": "My point is, you can do everything in your power to follow all the rules, not offend anybody, do the right thing, and still something will go wrong.",
+        "ko": "제 요점은, 모든 규칙을 지키고, 아무도 불쾌하게 하지 않고, 옳은 일을 하려고 온 힘을 다해도 여전히 어긋나는 일이 생긴다는 거예요.",
+        "tip": "do everything in your power to ~ = '~하려고 할 수 있는 모든 것을 다하다'. and still ~ = '그런데도 여전히 ~하다'.",
+        "chunks": [
+          {
+            "start": 145.84,
+            "end": 146.8,
+            "en": "My point is,"
+          },
+          {
+            "start": 146.8,
+            "end": 147.84,
+            "en": "you can do"
+          },
+          {
+            "start": 147.84,
+            "end": 148.88,
+            "en": "everything in your power"
+          },
+          {
+            "start": 148.88,
+            "end": 150.0,
+            "en": "to follow all"
+          },
+          {
+            "start": 150.0,
+            "end": 150.72,
+            "en": "the rules,"
+          },
+          {
+            "start": 150.72,
+            "end": 151.76,
+            "en": "not offend anybody,"
+          },
+          {
+            "start": 151.76,
+            "end": 152.64,
+            "en": "do the right thing,"
+          },
+          {
+            "start": 152.64,
+            "end": 153.92,
+            "en": "and still something"
+          },
+          {
+            "start": 153.92,
+            "end": 154.48,
+            "en": "will go wrong."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "everything in your power",
+            "meaning": "할 수 있는 모든 것, 최선",
+            "pos": "명사구",
+            "blank": "You can do ____ to follow all the rules."
+          },
+          {
+            "expr": "go wrong",
+            "meaning": "잘못되다, 어긋나다",
+            "pos": "동사구",
+            "blank": "Even when you do the right thing, something will ____."
+          }
+        ]
+      },
+      {
+        "start": 156.72,
+        "end": 162.16,
+        "en": "I'd rather show up as honestly and as unfiltered as I can, and learn as I go.",
+        "ko": "저는 최대한 솔직하고 가감 없는 모습으로 나타나서 부딪히며 배워 가는 편이 나아요.",
+        "tip": "show up = '모습을 드러내다, 임하다'. unfiltered = '여과(가감) 없는, 꾸밈없는'. learn as I go = '진행하면서(겪어 가면서) 배우다'.",
+        "chunks": [
+          {
+            "start": 156.72,
+            "end": 158.16,
+            "en": "I'd rather show up"
+          },
+          {
+            "start": 158.16,
+            "end": 159.36,
+            "en": "as honestly and as"
+          },
+          {
+            "start": 159.36,
+            "end": 161.12,
+            "en": "unfiltered as I can,"
+          },
+          {
+            "start": 161.12,
+            "end": 161.68,
+            "en": "and learn as"
+          },
+          {
+            "start": 161.68,
+            "end": 162.16,
+            "en": "I go."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "unfiltered",
+            "meaning": "여과 없는, 가감 없는, 솔직한",
+            "pos": "형용사",
+            "blank": "I'd rather show up as honestly and as ____ as I can."
+          },
+          {
+            "expr": "learn as I go",
+            "meaning": "해 나가면서 배우다",
+            "pos": "동사구",
+            "blank": "I don't know everything yet, so I just ____."
+          }
+        ]
+      },
+      {
+        "start": 183.44,
+        "end": 193.2,
+        "en": "There's something beautiful about the lessons that we learn along the way, instead of only portraying a perfectly crafted final result.",
+        "ko": "완벽하게 다듬어진 최종 결과물만 보여 주는 대신, 그 과정에서 우리가 배우는 교훈들에는 아름다운 무언가가 있어요.",
+        "tip": "along the way = '그 과정에서, 도중에'. portray a perfectly crafted final result = '완벽히 다듬어진 최종 결과물만 그려 내다(보여 주다)'.",
+        "chunks": [
+          {
+            "start": 183.44,
+            "end": 184.4,
+            "en": "There's something beautiful"
+          },
+          {
+            "start": 184.4,
+            "end": 186.72,
+            "en": "about the lessons"
+          },
+          {
+            "start": 186.72,
+            "end": 187.44,
+            "en": "that we learn"
+          },
+          {
+            "start": 187.44,
+            "end": 188.24,
+            "en": "along the way,"
+          },
+          {
+            "start": 188.24,
+            "end": 190.08,
+            "en": "instead of only"
+          },
+          {
+            "start": 190.08,
+            "end": 191.12,
+            "en": "portraying a perfectly"
+          },
+          {
+            "start": 191.12,
+            "end": 193.2,
+            "en": "crafted final result."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "along the way",
+            "meaning": "그 과정에서, 도중에",
+            "pos": "부사구",
+            "blank": "There's something beautiful about the lessons we learn ____."
+          },
+          {
+            "expr": "portray",
+            "meaning": "묘사하다, (특정한 모습으로) 보여 주다",
+            "pos": "동사",
+            "blank": "Instead of only ____ a perfect final result, share your process."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "sherlock-john-meets-mycroft",
     "date": "2026-12-23",
     "videoId": "1cMvdOr9QEg",
