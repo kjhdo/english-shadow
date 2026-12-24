@@ -3,6 +3,758 @@
    accent: US(미국식) / UK(영국식) — 홈 필터와 발음 체크 언어(en-US / en-GB)에 쓰입니다. */
 window.VIDEOS = [
   {
+    "id": "simone-ashley-british-vogue-bag",
+    "date": "2026-12-25",
+    "videoId": "5KEo_Vv7ur0",
+    "title": "Simone Ashley: 가방 속 소지품과 일상 루틴",
+    "channel": "British Vogue · In The Bag",
+    "level": "중급",
+    "topic": "토크쇼/인터뷰 · 가방 속 아이템과 영국식 일상 토크",
+    "accent": "UK",
+    "duration": 238,
+    "desc": "드라마 <브리저튼>의 주연 배우 시몬 애슐리가 브리티시 보그 인터뷰에서 가방 속 애장품과 촬영장 에피소드를 들려주는 클립입니다. 세련된 현대 영국식 발음과 자연스러운 일상 회화 표현을 15문장으로 쉐도잉합니다.",
+    "sentences": [
+      {
+        "start": 15.12,
+        "end": 18.81,
+        "en": "To be honest, I forget to pack it sometimes and then end up with a dead phone.",
+        "ko": "솔직히 말하면 가끔 충전기 챙기는 걸 깜빡해서 결국 휴대폰 배터리가 다 나가곤 해요.",
+        "tip": "to be honest = '솔직히 말하면'. end up with ~ = '결국 ~한 상태가 되다, ~를 갖게 되다'. dead phone은 배터리가 방전된 휴대폰을 뜻합니다.",
+        "chunks": [
+          {
+            "start": 15.12,
+            "end": 15.6,
+            "en": "To be honest,"
+          },
+          {
+            "start": 15.6,
+            "end": 16.0,
+            "en": "I forget to"
+          },
+          {
+            "start": 16.0,
+            "end": 16.8,
+            "en": "pack it sometimes"
+          },
+          {
+            "start": 16.8,
+            "end": 17.76,
+            "en": "and then end up"
+          },
+          {
+            "start": 17.76,
+            "end": 18.81,
+            "en": "with a dead phone."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "to be honest",
+            "meaning": "솔직히 말하면",
+            "pos": "관용구",
+            "blank": "____, I forget to pack my charger sometimes."
+          },
+          {
+            "expr": "end up with",
+            "meaning": "결국 ~한 처지가 되다, ~를 갖게 되다",
+            "pos": "동사구",
+            "blank": "I forgot my charger and had to ____ a dead phone."
+          }
+        ]
+      },
+      {
+        "start": 29.52,
+        "end": 34.48,
+        "en": "I don't know where this comes from, but I've got a whiteboard at home where I'll write down seven days of the week.",
+        "ko": "이 습관이 어디서 비롯됐는지는 모르겠지만, 집에 일주일 치 일정을 적어 두는 화이트보드가 있어요.",
+        "tip": "where this comes from = '이게 어디서 나온 건지'. 영국식 회화에서는 'have' 대신 'have got(I've got)'을 아주 자연스럽게 씁니다. write down = '적어 두다'.",
+        "chunks": [
+          {
+            "start": 29.52,
+            "end": 29.92,
+            "en": "I don't know"
+          },
+          {
+            "start": 29.92,
+            "end": 30.8,
+            "en": "where this comes from,"
+          },
+          {
+            "start": 30.8,
+            "end": 31.28,
+            "en": "but I've got a"
+          },
+          {
+            "start": 31.28,
+            "end": 32.56,
+            "en": "whiteboard at home"
+          },
+          {
+            "start": 32.56,
+            "end": 33.68,
+            "en": "where I'll write down"
+          },
+          {
+            "start": 33.68,
+            "end": 34.08,
+            "en": "seven days"
+          },
+          {
+            "start": 34.08,
+            "end": 34.48,
+            "en": "of the week."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "comes from",
+            "meaning": "~에서 나오다, 비롯되다",
+            "pos": "동사구",
+            "blank": "I have no idea where this habit ____."
+          },
+          {
+            "expr": "write down",
+            "meaning": "적어 두다, 메모하다",
+            "pos": "동사구",
+            "blank": "Let me ____ your schedule on the whiteboard."
+          }
+        ]
+      },
+      {
+        "start": 36.16,
+        "end": 42.24,
+        "en": "And then I also will write in my notes, so when I wake up, first thing I do is look at everything I need to do.",
+        "ko": "그리고 메모장에도 적어 두기 때문에, 아침에 일어나자마자 가장 먼저 하는 일이 해야 할 일들을 쭉 확인하는 거예요.",
+        "tip": "first thing I do is (to) ~ = '내가 가장 먼저 하는 일은 ~하는 것이다'. 구어체에서는 the를 생략하고 'first thing I do'처럼 바로 말합니다.",
+        "chunks": [
+          {
+            "start": 36.16,
+            "end": 37.36,
+            "en": "And then I also"
+          },
+          {
+            "start": 37.36,
+            "end": 38.24,
+            "en": "will write in"
+          },
+          {
+            "start": 38.24,
+            "end": 38.96,
+            "en": "my notes, so"
+          },
+          {
+            "start": 38.96,
+            "end": 40.16,
+            "en": "when I wake up,"
+          },
+          {
+            "start": 40.16,
+            "end": 40.8,
+            "en": "first thing I do"
+          },
+          {
+            "start": 40.8,
+            "end": 41.36,
+            "en": "is look at everything"
+          },
+          {
+            "start": 41.36,
+            "end": 42.24,
+            "en": "I need to do."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "wake up",
+            "meaning": "잠에서 깨다",
+            "pos": "동사구",
+            "blank": "When I ____, I check my notes right away."
+          },
+          {
+            "expr": "first thing",
+            "meaning": "가장 먼저, 첫 번째로",
+            "pos": "부사구",
+            "blank": "Looking at my diary is the ____ I do in the morning."
+          }
+        ]
+      },
+      {
+        "start": 63.2,
+        "end": 66.32,
+        "en": "The sun's coming out, so I'm listening to kind of sunny kind of tunes.",
+        "ko": "해가 나고 있어서 요즘은 좀 밝고 화창한 느낌의 노래들을 듣고 있어요.",
+        "tip": "kind of는 말을 부드럽게 이어주는 일상 추임새('약간 ~한 느낌의')입니다. sunny kind of tunes처럼 형용사 앞뒤로 자연스럽게 리듬을 살려 보세요.",
+        "chunks": [
+          {
+            "start": 63.2,
+            "end": 64.24,
+            "en": "The sun's coming out,"
+          },
+          {
+            "start": 64.24,
+            "end": 65.04,
+            "en": "so I'm listening to"
+          },
+          {
+            "start": 65.04,
+            "end": 65.6,
+            "en": "kind of sunny"
+          },
+          {
+            "start": 65.6,
+            "end": 66.32,
+            "en": "kind of tunes."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "coming out",
+            "meaning": "(해·달이) 나오고 있는, 모습을 드러내는",
+            "pos": "동사구",
+            "blank": "Look outside, the sun is finally ____."
+          },
+          {
+            "expr": "tunes",
+            "meaning": "노래, 곡조 (구어체)",
+            "pos": "명사",
+            "blank": "I love listening to upbeat ____ on my way to work."
+          }
+        ]
+      },
+      {
+        "start": 76.88,
+        "end": 82.23,
+        "en": "And these are just for various different things, to make sure that I'm not locked out.",
+        "ko": "이 열쇠들은 여러 곳에 쓰는 건데, 문 밖에 갇히지 않도록 챙겨 다니는 거예요.",
+        "tip": "make sure (that) ~ = '반드시 ~하도록 하다, 확인하다'. be locked out = '열쇠가 없어서 문 밖에 갇히다'.",
+        "chunks": [
+          {
+            "start": 76.88,
+            "end": 77.28,
+            "en": "And these are"
+          },
+          {
+            "start": 77.28,
+            "end": 78.32,
+            "en": "just for various"
+          },
+          {
+            "start": 78.32,
+            "end": 79.28,
+            "en": "different things,"
+          },
+          {
+            "start": 79.28,
+            "end": 79.92,
+            "en": "to make sure"
+          },
+          {
+            "start": 79.92,
+            "end": 81.04,
+            "en": "that I'm not"
+          },
+          {
+            "start": 81.04,
+            "end": 82.23,
+            "en": "locked out."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "make sure",
+            "meaning": "반드시 ~하게 하다, 확인하다",
+            "pos": "동사구",
+            "blank": "Check your bag to ____ you didn't forget your keys."
+          },
+          {
+            "expr": "locked out",
+            "meaning": "열쇠가 없어 문 밖에 갇힌",
+            "pos": "형용사구",
+            "blank": "I forgot my key inside and got ____."
+          }
+        ]
+      },
+      {
+        "start": 84.32,
+        "end": 89.52,
+        "en": "That's a habit of mine. I've got locked out on my friend's balcony at like 2 a.m.",
+        "ko": "그게 제 버릇이에요. 새벽 2시쯤에 친구 집 발코니에 갇힌 적도 있어요.",
+        "tip": "a habit of mine = '내 습관 중 하나'(이중 소유격). 구어체에서 'at like 2 a.m.'의 like는 '대략, ~쯤'이라는 어감을 줍니다.",
+        "chunks": [
+          {
+            "start": 84.32,
+            "end": 85.12,
+            "en": "That's a habit"
+          },
+          {
+            "start": 85.12,
+            "end": 85.6,
+            "en": "of mine."
+          },
+          {
+            "start": 85.6,
+            "end": 86.56,
+            "en": "I've got locked out"
+          },
+          {
+            "start": 86.56,
+            "end": 88.08,
+            "en": "on my friend's balcony"
+          },
+          {
+            "start": 88.08,
+            "end": 89.52,
+            "en": "at like 2 a.m."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "a habit of mine",
+            "meaning": "내 습관 중 하나",
+            "pos": "명사구",
+            "blank": "Double-checking the door lock is ____."
+          }
+        ]
+      },
+      {
+        "start": 95.92,
+        "end": 101.14,
+        "en": "I think it's a setting powder and it's nice just for a little touch-up every now and then.",
+        "ko": "세팅 파우더인 것 같은데, 가끔씩 가볍게 수정 화장할 때 쓰기 정말 좋아요.",
+        "tip": "touch-up = '(메이크업·페인트 등의) 가벼운 수정, 손질'. every now and then = '가끔, 이따금'이라는 유용한 빈도 부사구입니다.",
+        "chunks": [
+          {
+            "start": 95.92,
+            "end": 96.4,
+            "en": "I think it's a"
+          },
+          {
+            "start": 96.4,
+            "end": 97.92,
+            "en": "setting powder"
+          },
+          {
+            "start": 97.92,
+            "end": 98.64,
+            "en": "and it's nice just"
+          },
+          {
+            "start": 98.64,
+            "end": 99.76,
+            "en": "for a little touch-up"
+          },
+          {
+            "start": 99.76,
+            "end": 101.14,
+            "en": "every now and then."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "touch-up",
+            "meaning": "간단한 수정·손질",
+            "pos": "명사",
+            "blank": "I carry a small powder for a quick ____ during the day."
+          },
+          {
+            "expr": "every now and then",
+            "meaning": "가끔, 이따금",
+            "pos": "부사구",
+            "blank": "I still visit my old neighborhood ____."
+          }
+        ]
+      },
+      {
+        "start": 101.6,
+        "end": 107.68,
+        "en": "This is a play by Sam Shepard called True West and my acting coach recommended me to have a read.",
+        "ko": "이건 샘 셰퍼드의 <트루 웨스트>라는 희곡인데, 제 연기 코치님이 한번 읽어 보라고 추천해 주셨어요.",
+        "tip": "have a read = '한번 읽어 보다'. 영국식 영어에서는 'have a + 동사명사(have a look, have a read, have a chat)' 표현을 아주 자주 씁니다.",
+        "chunks": [
+          {
+            "start": 101.6,
+            "end": 102.8,
+            "en": "This is a play"
+          },
+          {
+            "start": 102.8,
+            "end": 103.76,
+            "en": "by Sam Shepard"
+          },
+          {
+            "start": 103.76,
+            "end": 104.8,
+            "en": "called True West"
+          },
+          {
+            "start": 104.8,
+            "end": 106.16,
+            "en": "and my acting coach"
+          },
+          {
+            "start": 106.16,
+            "end": 106.88,
+            "en": "recommended me"
+          },
+          {
+            "start": 106.88,
+            "end": 107.68,
+            "en": "to have a read."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "have a read",
+            "meaning": "한번 읽어 보다 (영국식 구어)",
+            "pos": "동사구",
+            "blank": "You should ____ of this script when you get a chance."
+          }
+        ]
+      },
+      {
+        "start": 110.88,
+        "end": 116.24,
+        "en": "She left me some daisies in my trailer and just a really sweet note when we started filming.",
+        "ko": "촬영을 시작했을 때 제 대기실 트레일러에 데이지 꽃 몇 송이랑 정말 다정한 쪽지를 남겨 두었거든요.",
+        "tip": "leave someone a note = '~에게 쪽지를 남기다'. sweet는 영국 영어에서 사람·말·선물이 '다정하고 사랑스럽다'는 뜻으로 폭넓게 쓰입니다.",
+        "chunks": [
+          {
+            "start": 110.88,
+            "end": 111.84,
+            "en": "She left me"
+          },
+          {
+            "start": 111.84,
+            "end": 113.12,
+            "en": "some daisies"
+          },
+          {
+            "start": 113.12,
+            "end": 113.92,
+            "en": "in my trailer"
+          },
+          {
+            "start": 113.92,
+            "end": 114.24,
+            "en": "and just a"
+          },
+          {
+            "start": 114.24,
+            "end": 115.12,
+            "en": "really sweet note"
+          },
+          {
+            "start": 115.12,
+            "end": 116.24,
+            "en": "when we started filming."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "sweet note",
+            "meaning": "다정한 쪽지",
+            "pos": "명사구",
+            "blank": "My coworker left a ____ on my desk on my first day."
+          },
+          {
+            "expr": "started filming",
+            "meaning": "촬영을 시작했다",
+            "pos": "동사구",
+            "blank": "The cast got close right after they ____."
+          }
+        ]
+      },
+      {
+        "start": 125.6,
+        "end": 129.04,
+        "en": "It's a really dusty, dirty old purse, but I really like it.",
+        "ko": "정말 색도 바래고 때 탄 낡은 지갑인데, 저는 이게 참 좋아요.",
+        "tip": "형용사를 나열할 때 'dusty, dirty old purse'처럼 리듬감 있게 이어 말하고, 영국식에서 purse는 주로 '지갑(특히 동전지갑·여성용 지갑)'을 의미합니다.",
+        "chunks": [
+          {
+            "start": 125.6,
+            "end": 126.88,
+            "en": "It's a really dusty,"
+          },
+          {
+            "start": 126.88,
+            "end": 128.0,
+            "en": "dirty old purse,"
+          },
+          {
+            "start": 128.0,
+            "end": 128.56,
+            "en": "but I really"
+          },
+          {
+            "start": 128.56,
+            "end": 129.04,
+            "en": "like it."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "dusty",
+            "meaning": "먼지가 앉은, 빛바랜",
+            "pos": "형용사",
+            "blank": "I found a ____ old camera on the top shelf."
+          },
+          {
+            "expr": "purse",
+            "meaning": "지갑, 작은 손가방 (영국식에서는 주로 지갑)",
+            "pos": "명사",
+            "blank": "I keep my cards and coins in this small ____."
+          }
+        ]
+      },
+      {
+        "start": 139.44,
+        "end": 141.44,
+        "en": "I need to go and get this developed ASAP, actually.",
+        "ko": "사실 얼른 가서 이 필름을 빨리 인화해야 해요.",
+        "tip": "get + 사물 + 과거분사(developed) = '~가 인화되게 하다(인화하다)'. 문장 끝에 붙는 actually는 '사실은, 그러고 보니'처럼 자연스럽게 덧붙일 때 씁니다.",
+        "chunks": [
+          {
+            "start": 139.44,
+            "end": 139.92,
+            "en": "I need to go"
+          },
+          {
+            "start": 139.92,
+            "end": 140.72,
+            "en": "and get this developed"
+          },
+          {
+            "start": 140.72,
+            "end": 141.44,
+            "en": "ASAP, actually."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "get this developed",
+            "meaning": "이것(필름)을 인화하다",
+            "pos": "동사구",
+            "blank": "I finished the roll of film, so I should ____."
+          },
+          {
+            "expr": "ASAP",
+            "meaning": "가능한 한 빨리 (as soon as possible)",
+            "pos": "부사",
+            "blank": "Please send me the photos ____."
+          }
+        ]
+      },
+      {
+        "start": 155.52,
+        "end": 162.19,
+        "en": "Well, this bag, it's from my really good friend, Roxy, and she's got a little jewellery line that she started up, called Muga Chains.",
+        "ko": "음, 이 파우치는 정말 친한 친구 록시가 준 건데, 친구가 직접 시작한 '무가 체인스'라는 작은 주얼리 브랜드가 있거든요.",
+        "tip": "start up = '(사업·브랜드를) 창업하다, 새로 시작하다'. 영국식 철자인 jewellery(미국식 jewelry)도 함께 눈여겨보세요.",
+        "chunks": [
+          {
+            "start": 155.52,
+            "end": 156.56,
+            "en": "Well, this bag,"
+          },
+          {
+            "start": 156.56,
+            "end": 157.92,
+            "en": "it's from my really"
+          },
+          {
+            "start": 157.92,
+            "end": 158.96,
+            "en": "good friend, Roxy,"
+          },
+          {
+            "start": 158.96,
+            "end": 159.52,
+            "en": "and she's got a"
+          },
+          {
+            "start": 159.52,
+            "end": 160.16,
+            "en": "little jewellery line that"
+          },
+          {
+            "start": 160.16,
+            "end": 160.8,
+            "en": "she started up,"
+          },
+          {
+            "start": 160.8,
+            "end": 162.19,
+            "en": "called Muga Chains."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "started up",
+            "meaning": "(사업·브랜드를) 창업했다, 시작했다",
+            "pos": "동사구",
+            "blank": "She ____ her own small clothing brand last year."
+          },
+          {
+            "expr": "jewellery line",
+            "meaning": "주얼리 브랜드 라인 (영국식 철자)",
+            "pos": "명사구",
+            "blank": "My friend just launched a new ____."
+          }
+        ]
+      },
+      {
+        "start": 179.04,
+        "end": 184.24,
+        "en": "Whilst we're on the subject of Bridgerton, a few nights ago I went to go and see Johnny in his press night.",
+        "ko": "브리저튼 이야기가 나온 김에 말하자면, 며칠 전 밤에 조니의 연극 프레스 나이트 공연을 보러 갔었어요.",
+        "tip": "whilst we're on the subject of ~ = '~의 이야기가 나온 김에'. whilst는 while에 해당하는 대표적인 영국식 표현입니다.",
+        "chunks": [
+          {
+            "start": 179.04,
+            "end": 179.52,
+            "en": "Whilst we're on the"
+          },
+          {
+            "start": 179.52,
+            "end": 180.56,
+            "en": "subject of Bridgerton,"
+          },
+          {
+            "start": 180.56,
+            "end": 181.28,
+            "en": "a few nights ago"
+          },
+          {
+            "start": 181.28,
+            "end": 181.76,
+            "en": "I went to go"
+          },
+          {
+            "start": 181.76,
+            "end": 182.56,
+            "en": "and see Johnny"
+          },
+          {
+            "start": 182.56,
+            "end": 184.24,
+            "en": "in his press night."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "whilst",
+            "meaning": "~하는 동안에, ~인 한편 (영국식)",
+            "pos": "접속사",
+            "blank": "____ we're on that topic, let me share one more story."
+          },
+          {
+            "expr": "on the subject of",
+            "meaning": "~의 이야기가 나온 김에, ~에 관해",
+            "pos": "전치사구",
+            "blank": "Speaking ____ travel, have you booked your flight yet?"
+          }
+        ]
+      },
+      {
+        "start": 200.24,
+        "end": 205.68,
+        "en": "If I'm gonna be really honest, I'm nervous to share what this is because it's such a special perfume.",
+        "ko": "정말 솔직히 말씀드리면, 이게 워낙 특별한 향수라 뭔지 공개하기가 좀 망설여지네요.",
+        "tip": "if I'm gonna be really honest = '정말 솔직히 말하자면'. be nervous to + 동사원형 = '~하기가 조심스럽다, 긴장된다'.",
+        "chunks": [
+          {
+            "start": 200.24,
+            "end": 200.72,
+            "en": "If I'm gonna be"
+          },
+          {
+            "start": 200.72,
+            "end": 201.84,
+            "en": "really honest,"
+          },
+          {
+            "start": 201.84,
+            "end": 203.04,
+            "en": "I'm nervous to"
+          },
+          {
+            "start": 203.04,
+            "end": 204.08,
+            "en": "share what this is"
+          },
+          {
+            "start": 204.08,
+            "end": 204.64,
+            "en": "because it's such"
+          },
+          {
+            "start": 204.64,
+            "end": 205.68,
+            "en": "a special perfume."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "if I'm gonna be honest",
+            "meaning": "솔직히 말하자면",
+            "pos": "관용구",
+            "blank": "____, I'm a little hesitant to share my secret recipe."
+          },
+          {
+            "expr": "nervous to",
+            "meaning": "~하기가 긴장되는, 망설여지는",
+            "pos": "형용사구",
+            "blank": "I was ____ speak in front of such a big crowd."
+          }
+        ]
+      },
+      {
+        "start": 205.68,
+        "end": 209.76,
+        "en": "And everyone always compliments me on it and no one else has it.",
+        "ko": "게다가 다들 항상 향 좋다고 칭찬해 주는데, 다른 사람은 아무도 안 쓰고 있거든요.",
+        "tip": "compliment [사람] on [대상] = '~에 대해 ~를 칭찬하다' (전치사 on을 쓰는 점에 주의). no one else = '다른 그 누구도 ~않다'.",
+        "chunks": [
+          {
+            "start": 205.68,
+            "end": 207.2,
+            "en": "And everyone always"
+          },
+          {
+            "start": 207.2,
+            "end": 208.24,
+            "en": "compliments me on it"
+          },
+          {
+            "start": 208.24,
+            "end": 208.96,
+            "en": "and no one else"
+          },
+          {
+            "start": 208.96,
+            "end": 209.76,
+            "en": "has it."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "compliments me on",
+            "meaning": "~에 대해 나를 칭찬하다",
+            "pos": "동사구",
+            "blank": "Everyone always ____ this jacket whenever I wear it."
+          },
+          {
+            "expr": "no one else",
+            "meaning": "다른 그 누구도 ~않다",
+            "pos": "대명사구",
+            "blank": "I love this café because ____ seems to know about it."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "nathaniel-drew-offended-comment",
     "date": "2026-12-24",
     "videoId": "JD3oA2YibAw",
