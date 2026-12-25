@@ -1,3 +1,4 @@
 make_icons.py
 __pycache__/
 work/verify-*.json
+.ringle-cache/

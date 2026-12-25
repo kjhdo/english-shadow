@@ -12,14 +12,120 @@
   var db = (function () {
     var raw = null;
     try { raw = JSON.parse(localStorage.getItem(KEY) || "null"); } catch (e) { raw = null; }
-    var d = { v: 1, stats: {}, days: {}, lastTopic: -1 };
+    var d = { v: 1, stats: {}, days: {}, lastTopic: -1, speaks: [] };
     if (raw && typeof raw === "object") {
       if (raw.stats && typeof raw.stats === "object") d.stats = raw.stats;
       if (raw.days && typeof raw.days === "object") d.days = raw.days;
       if (typeof raw.lastTopic === "number") d.lastTopic = raw.lastTopic;
+      if (Array.isArray(raw.speaks)) d.speaks = raw.speaks.slice(0, 12);
     }
     return d;
   })();
+
+  /* ---------------- Gemini AI 설정 (localStorage 전용 · Ringle Lv.7 진단) ---------------- */
+  var AI_KEY = "shadow.ai.v1";
+  var aiCfg = (function () {
+    var raw = null;
+    try { raw = JSON.parse(localStorage.getItem(AI_KEY) || "null"); } catch (e) { raw = null; }
+    return {
+      apiKey: (raw && typeof raw.apiKey === "string") ? raw.apiKey.trim() : "",
+      model: (raw && typeof raw.model === "string") ? raw.model : "",
+      modelDay: (raw && typeof raw.modelDay === "string") ? raw.modelDay : ""
+    };
+  })();
+  function saveAiCfg() { try { localStorage.setItem(AI_KEY, JSON.stringify(aiCfg)); } catch (e) {} }
+
+  function fetchTimeout(url, opts, ms) {
+    var ctrl = new AbortController();
+    var tid = setTimeout(function () { ctrl.abort(); }, ms || 12000);
+    return fetch(url, Object.assign({}, opts || {}, { signal: ctrl.signal })).finally(function () { clearTimeout(tid); });
+  }
+
+  function extractJsonObj(text) {
+    var c = String(text || "").trim().replace(/^```(?:json)?\s*/i, "").replace(/\s*```$/i, "").trim();
+    var s = c.indexOf("{"), e = c.lastIndexOf("}");
+    if (s !== -1 && e > s) return JSON.parse(c.slice(s, e + 1));
+    return JSON.parse(c);
+  }
+
+  function pickGeminiModel(key) {
+    var td = todayKey();
+    if (aiCfg.model && aiCfg.modelDay === td && aiCfg.apiKey === key) return Promise.resolve(aiCfg.model);
+    return fetchTimeout("https://generativelanguage.googleapis.com/v1beta/models?key=" + encodeURIComponent(key), {}, 9000)
+      .then(function (res) {
+        if (!res.ok) throw new Error("모델 조회 실패 (HTTP " + res.status + ")");
+        return res.json();
+      })
+      .then(function (data) {
+        var list = (data.models || [])
+          .filter(function (m) { return Array.isArray(m.supportedGenerationMethods) && m.supportedGenerationMethods.indexOf("generateContent") >= 0; })
+          .map(function (m) { return String(m.name || "").replace(/^models\//, ""); })
+          .filter(function (n) { return n.indexOf("gemini-") === 0 && !/embedding|tts|image|audio|vision|robotics|computer-use|deep-research|thinking|live|native/i.test(n); });
+        if (!list.length) throw new Error("사용 가능한 Gemini 모델이 없습니다.");
+        var prefs = [/^gemini-3\.\d+-flash$/i, /^gemini-3-flash/i, /^gemini-2\.5-flash$/i, /^gemini-2\.0-flash$/i, /flash-lite/i, /flash/i];
+        var chosen = list[0];
+        for (var i = 0; i < prefs.length; i++) {
+          var hit = list.find(function (m) { return prefs[i].test(m); });
+          if (hit) { chosen = hit; break; }
+        }
+        aiCfg.model = chosen;
+        aiCfg.modelDay = td;
+        saveAiCfg();
+        return chosen;
+      });
+  }
+
+  function callGeminiRingleEval(topic, text, metrics) {
+    var key = aiCfg.apiKey;
+    if (!key) return Promise.reject(new Error("Gemini API 키가 설정되지 않았습니다."));
+    return pickGeminiModel(key).then(function (model) {
+      var prompt = [
+        "You are an expert Ringle English speaking evaluator coaching a Korean professional aiming for Ringle Level 7 (advanced fluency, precision, and structured logic).",
+        "Evaluate the learner's 1-minute spoken transcript below.",
+        "Topic: " + (topic ? topic.en : ""),
+        "Suggested expressions: " + (topic && topic.words ? topic.words.join(", ") : ""),
+        "Measured metrics: WPM=" + metrics.wpm + " (target 105-112), Fillers=" + metrics.fillers + " (target <=3), Sentences=" + metrics.sents + ", Transitions=" + (metrics.trans.join(", ") || "none"),
+        "Learner transcript:",
+        "\"\"\"" + text + "\"\"\"",
+        "",
+        "Return ONLY valid JSON with this exact schema:",
+        "{",
+        "  \"estLevel\": 6.5,",
+        "  \"summaryKo\": \"한국어 1~2문장 총평 (Lv.7까지 무엇이 가장 효과적인지)\",",
+        "  \"scores\": { \"complexity\": 7, \"accuracy\": 6, \"fluency\": 7, \"structure\": 7 },",
+        "  \"scoreNotes\": { \"complexity\": \"1줄 코멘트\", \"accuracy\": \"1줄 코멘트\", \"fluency\": \"1줄 코멘트\", \"structure\": \"1줄 코멘트\" },",
+        "  \"corrections\": [ { \"before\": \"발화 원문 구절\", \"after\": \"Lv.7 자연스러운 교정\", \"reasonKo\": \"핵심 이유 1줄\" } ],",
+        "  \"lv7Upgrade\": \"사용자의 원래 아이디어를 그대로 살려 Ringle Lv.7 수준(자연스러운 콜로케이션·전환어·명확한 3~4문장 구조)으로 다듬은 모범 답변\",",
+        "  \"nextMissionKo\": \"다음 1분 스피킹에서 바로 실천할 미션 1줄\"",
+        "}",
+        "Rules: scores are integers 1-10; estLevel is a number 1.0-9.0 in 0.5 steps; corrections has 2 to 3 concrete items; keep Korean concise and practical."
+      ].join("\n");
+
+      return fetchTimeout(
+        "https://generativelanguage.googleapis.com/v1beta/models/" + encodeURIComponent(model) + ":generateContent?key=" + encodeURIComponent(key),
+        {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            contents: [{ role: "user", parts: [{ text: prompt }] }],
+            generationConfig: { temperature: 0.3, responseMimeType: "application/json" }
+          })
+        },
+        18000
+      ).then(function (res) {
+        if (!res.ok) {
+          return res.json().catch(function () { return {}; }).then(function (err) {
+            throw new Error("HTTP " + res.status + (err && err.error && err.error.message ? ": " + err.error.message.slice(0, 80) : ""));
+          });
+        }
+        return res.json();
+      }).then(function (json) {
+        var raw = json && json.candidates && json.candidates[0] && json.candidates[0].content && json.candidates[0].content.parts && json.candidates[0].content.parts[0] && json.candidates[0].content.parts[0].text;
+        if (!raw) throw new Error("AI 응답이 비어 있습니다.");
+        return { model: model, data: extractJsonObj(raw) };
+      });
+    });
+  }
   function save() { try { localStorage.setItem(KEY, JSON.stringify(db)); } catch (e) {} }
   function todayKey() {
     var d = new Date();
@@ -211,8 +317,8 @@
       desc: "한국어 뉘앙스를 보고 원어민이 쓰는 덩어리를 입력합니다.", list: function () { return DATA.chunks; } },
     { kind: "split", icon: "✂️", title: "문장 쪼개기 · 전환어", tag: "run-on 다듬기",
       desc: "and/but/so로 이어진 긴 문장을 2~3문장으로 끊습니다.", list: function () { return DATA.splits; } },
-    { kind: "topics", icon: "🎙", title: "1분 스피킹 · 필러 체크", tag: "WPM · uh/yeah",
-      desc: "주제를 받아 1분 말하고 속도와 필러를 확인합니다.", list: function () { return DATA.topics; } }
+    { kind: "topics", icon: "🎙", title: "1분 스피킹 · Ringle Lv.7 AI 피드백", tag: "Lv.7 CAFS · WPM · 교정",
+      desc: "주제를 받아 1분 말하고 Ringle Lv.7 기준(유창성·정확성·표현·구조)으로 AI 진단을 받습니다.", list: function () { return DATA.topics; } }
   ];
 
   function renderMenu() {
@@ -240,7 +346,7 @@
     strip.appendChild(cell1); strip.appendChild(cell2); strip.appendChild(cell3);
     menu.appendChild(strip);
 
-    var lead = el("p", "wk-lead", "1:1 수업에서 받은 튜터·AI 교정 문장 44개로 만든 드릴입니다. 4대 약점을 하나씩 골라 5분씩 돌려 보세요.");
+    var lead = el("p", "wk-lead", "링글 수업 교정과 통화 복습 포인트 " + allItems.length + "개로 만든 드릴입니다. 4대 약점을 골라 5분씩 돌려 보세요.");
     menu.appendChild(lead);
 
     DRILLS.forEach(function (d) {
@@ -746,17 +852,80 @@
     stopMeters();
     var topic = curTopic();
     var st2 = stageOn();
-    st2.appendChild(drillHead("1분 스피킹 · 필러 체크", "주제 " + (SP.idx + 1) + " / " + DATA.topics.length + " · 목표 WPM 105~112, 필러 3개 이하"));
+    st2.appendChild(drillHead("1분 스피킹 · Ringle Lv.7 AI 피드백", "주제 " + (SP.idx + 1) + " / " + DATA.topics.length + " · 목표 Lv.7 (WPM 105~112, 필러 ≤ 3)"));
 
     if (!topic) {
       st2.appendChild(el("p", "empty-note", "스피킹 주제를 불러오지 못했어요."));
       return;
     }
 
+    /* Gemini AI 키 연결 바 (브라우저 localStorage 전용) */
+    var aiBar = el("div", "wk-aibar");
+    var aiHead = el("div", "wk-aibar-head");
+    var aiBadge = el("span", "wk-ai-badge" + (aiCfg.apiKey ? " on" : ""), aiCfg.apiKey ? "✨ Ringle Lv.7 AI 연결됨" : "🔑 Gemini AI 미연결 (로컬 지표만)");
+    aiBadge.id = "wkAiBadge";
+    aiHead.appendChild(aiBadge);
+    var aiToggle = el("button", "wk-spk-btn inline", aiCfg.apiKey ? "키 설정" : "AI 연결하기");
+    aiToggle.type = "button";
+    aiHead.appendChild(aiToggle);
+    aiBar.appendChild(aiHead);
+
+    var aiForm = el("div", "wk-aibar-form hidden");
+    aiForm.id = "wkAiForm";
+    aiForm.appendChild(el("p", "wk-hintline", "Google AI Studio 무료 API 키를 입력하면 1분 스피킹 후 Ringle Lv.7(CAFS 4영역·문법 교정·Lv.7 리라이팅) AI 피드백을 바로 받습니다. 키는 이 기기 브라우저에만 저장됩니다."));
+    var keyIn = el("input", "wk-key-input");
+    keyIn.type = "password";
+    keyIn.id = "wkApiKeyInput";
+    keyIn.placeholder = "AIza... (Gemini API 키)";
+    keyIn.value = aiCfg.apiKey || "";
+    keyIn.setAttribute("autocomplete", "off");
+    aiForm.appendChild(keyIn);
+    var keyBtns = el("div", "wk-fb-acts");
+    var saveKeyBtn = el("button", "wk-spk-btn", "💾 저장 및 테스트");
+    saveKeyBtn.type = "button";
+    var clearKeyBtn = el("button", "wk-spk-btn", "키 삭제");
+    clearKeyBtn.type = "button";
+    keyBtns.appendChild(saveKeyBtn);
+    keyBtns.appendChild(clearKeyBtn);
+    aiForm.appendChild(keyBtns);
+    var aiMsg = el("p", "wk-hintline hidden");
+    aiMsg.id = "wkAiMsg";
+    aiForm.appendChild(aiMsg);
+    aiBar.appendChild(aiForm);
+
+    aiToggle.addEventListener("click", function () { aiForm.classList.toggle("hidden"); });
+    saveKeyBtn.addEventListener("click", function () {
+      var val = keyIn.value.trim();
+      if (!val) { aiMsg.textContent = "API 키를 입력해 주세요."; aiMsg.className = "wk-hintline"; return; }
+      aiCfg.apiKey = val; aiCfg.model = ""; aiCfg.modelDay = "";
+      saveAiCfg();
+      aiMsg.textContent = "🔄 Gemini 모델 연결 확인 중…";
+      aiMsg.className = "wk-hintline";
+      pickGeminiModel(val).then(function (m) {
+        aiMsg.textContent = "✅ 연결 완료 (" + m + ")";
+        aiBadge.textContent = "✨ Ringle Lv.7 AI 연결됨 (" + m + ")";
+        aiBadge.className = "wk-ai-badge on";
+        aiToggle.textContent = "키 설정";
+      }).catch(function (err) {
+        aiMsg.textContent = "⚠️ 연결 실패: " + (err && err.message ? err.message : "키를 확인해 주세요.");
+      });
+    });
+    clearKeyBtn.addEventListener("click", function () {
+      aiCfg.apiKey = ""; aiCfg.model = ""; aiCfg.modelDay = "";
+      saveAiCfg();
+      keyIn.value = "";
+      aiBadge.textContent = "🔑 Gemini AI 미연결 (로컬 지표만)";
+      aiBadge.className = "wk-ai-badge";
+      aiToggle.textContent = "AI 연결하기";
+      aiMsg.textContent = "저장된 API 키를 삭제했습니다.";
+      aiMsg.className = "wk-hintline";
+    });
+    st2.appendChild(aiBar);
+
     var card = el("div", "wk-card2");
     var chip = el("div", "wk-topic-top");
     chip.appendChild(el("span", "wk-cat", topic.cat));
-    chip.appendChild(el("span", "wk-cat", "1분"));
+    chip.appendChild(el("span", "wk-cat", "1분 · 목표 Lv.7"));
     card.appendChild(chip);
     var q = el("div", "wk-topic-q");
     q.appendChild(el("p", "wk-topic-en", topic.en));
@@ -765,9 +934,10 @@
     card.appendChild(el("p", "wk-ko", "→ " + topic.ko));
 
     var guide = el("div", "wk-guide");
-    guide.appendChild(el("p", "wk-guide-title", "2문장 구조로 답하기"));
-    guide.appendChild(el("p", "wk-guide-line", "① 주장 한 문장 — I think / In my case"));
-    guide.appendChild(el("p", "wk-guide-line", "② 근거·예시 한 문장 — For example / As a result"));
+    guide.appendChild(el("p", "wk-guide-title", "Ringle Lv.7 3단 구조 가이드"));
+    guide.appendChild(el("p", "wk-guide-line", "① 결론 먼저 — I think / In my view"));
+    guide.appendChild(el("p", "wk-guide-line", "② 근거·경험 — For example / Specifically"));
+    guide.appendChild(el("p", "wk-guide-line", "③ 마무리·대비 — However / As a result"));
     if (topic.words && topic.words.length) {
       var wrow = el("div", "wk-trans-row");
       topic.words.forEach(function (w) {
@@ -801,16 +971,30 @@
     result.id = "wkResult";
     st2.appendChild(result);
 
+    /* 최근 1분 스피킹 기록 추이 */
+    if (db.speaks && db.speaks.length) {
+      var hist = el("div", "wk-hist");
+      hist.appendChild(el("p", "wk-kicker", "📈 최근 1분 스피킹 기록"));
+      db.speaks.slice(0, 4).forEach(function (h) {
+        var row = el("div", "wk-hist-row");
+        row.appendChild(el("span", "wk-hist-date", h.date));
+        row.appendChild(el("b", "wk-hist-lv", "Lv." + Number(h.level || 6).toFixed(1)));
+        row.appendChild(el("span", "wk-hist-meta", "WPM " + h.wpm + " · 필러 " + h.fillers));
+        hist.appendChild(row);
+      });
+      st2.appendChild(hist);
+    }
+
     var manual = el("div", "wk-manual");
-    manual.appendChild(el("p", "wk-kicker", "⌨️ 음성 인식이 안 될 때"));
-    manual.appendChild(el("p", "wk-hintline", "말한 내용을 그대로 옮겨 적거나 붙여 넣으면 같은 지표로 분석합니다."));
+    manual.appendChild(el("p", "wk-kicker", "⌨️ 음성 인식이 안 될 때 / 텍스트로 Lv.7 진단"));
+    manual.appendChild(el("p", "wk-hintline", "말한 내용을 그대로 옮겨 적거나 붙여 넣으면 같은 Ringle Lv.7 기준으로 분석합니다."));
     var ta = el("textarea", "wk-input");
     ta.id = "wkPaste";
     ta.rows = 4;
-    ta.placeholder = "예: I think AI changed our work a lot. For example, ...";
+    ta.placeholder = "예: I think AI has changed our workflow significantly. For example, ...";
     ta.setAttribute("spellcheck", "false");
     manual.appendChild(ta);
-    var an = el("button", "wide-btn", "붙여넣은 텍스트 분석");
+    var an = el("button", "wide-btn", "붙여넣은 텍스트 Lv.7 분석");
     an.type = "button";
     an.addEventListener("click", function () {
       var txt = $("wkPaste").value;
@@ -829,7 +1013,7 @@
     st2.appendChild(other);
 
     if (!hasSpeechRecog()) {
-      var warn = el("p", "wk-hintline", "이 브라우저는 음성 인식을 지원하지 않아요. 녹음은 그대로 되고, 들은 내용을 아래에 붙여 넣으면 속도·필러를 계산합니다. (Chrome·Safari 16+에서 인식 가능)");
+      var warn = el("p", "wk-hintline", "이 브라우저는 음성 인식을 지원하지 않아요. 녹음은 그대로 되고, 들은 내용을 아래에 붙여 넣으면 속도·필러·AI 진단을 받을 수 있습니다. (Chrome·Safari 16+에서 인식 가능)");
       warn.id = "wkSpeechWarn";
       st2.insertBefore(warn, manual);
     }
@@ -1024,17 +1208,152 @@
     return wrap;
   }
 
+  function estimateLocalRingleLevel(wpm, fillers, transCount, words, avgLen, usedCount) {
+    var score = 5.0;
+    if (wpm >= 100 && wpm <= 122) score += 0.8; else if (wpm >= 85) score += 0.4;
+    if (fillers <= 2) score += 0.6; else if (fillers <= 4) score += 0.3; else score -= 0.3;
+    if (transCount >= 2) score += 0.5; else if (transCount === 1) score += 0.3;
+    if (words >= 75) score += 0.4; else if (words >= 45) score += 0.2;
+    if (avgLen >= 10 && avgLen <= 20) score += 0.3;
+    if (usedCount >= 1) score += 0.2;
+    return Math.max(4.0, Math.min(8.0, Math.round(score * 2) / 2));
+  }
+
+  function renderAiFeedbackBox(container, topic, text, metrics) {
+    container.innerHTML = "";
+    if (!aiCfg.apiKey) {
+      var cta = el("div", "wk-ai-card");
+      cta.appendChild(el("p", "wk-ai-title", "✨ Ringle Lv.7 AI 정밀 진단"));
+      cta.appendChild(el("p", "wk-fb-sub", "상단 [AI 연결하기]에 무료 Gemini API 키를 넣으면 CAFS 4영역 점수(Complexity·Accuracy·Fluency·Structure), 내 발화 문법 교정 3개, Lv.7 업그레이드 모범 답변을 바로 받아 볼 수 있어요."));
+      var openBtn = el("button", "wk-spk-btn", "🔑 Gemini AI 키 연결하기");
+      openBtn.type = "button";
+      openBtn.addEventListener("click", function () {
+        var f = $("wkAiForm");
+        if (f) { f.classList.remove("hidden"); f.scrollIntoView({ block: "center", behavior: "smooth" }); }
+      });
+      cta.appendChild(openBtn);
+      container.appendChild(cta);
+      return;
+    }
+
+    var box = el("div", "wk-ai-card");
+    box.appendChild(el("p", "wk-ai-title", "✨ Ringle Lv.7 AI 정밀 진단 중…"));
+    box.appendChild(el("p", "wk-fb-sub", "CAFS 4영역 채점 · 문법 교정 · Lv.7 리라이팅 생성 중"));
+    container.appendChild(box);
+
+    callGeminiRingleEval(topic, text, metrics).then(function (res) {
+      var d = res.data || {};
+      box.innerHTML = "";
+      var top = el("div", "wk-ai-top");
+      var lvVal = typeof d.estLevel === "number" ? d.estLevel : metrics.estLevel;
+      top.appendChild(el("span", "wk-lv-pill" + (lvVal >= 7 ? " pass" : ""), "AI 예상 Lv." + Number(lvVal).toFixed(1) + " / 목표 7.0"));
+      top.appendChild(el("span", "wk-ai-model", res.model));
+      box.appendChild(top);
+
+      if (d.summaryKo) box.appendChild(el("p", "wk-ai-summary", d.summaryKo));
+
+      /* CAFS 4영역 점수 바 */
+      var sc = d.scores || {};
+      var sn = d.scoreNotes || {};
+      var pillars = [
+        { k: "complexity", label: "Complexity · 어휘/표현" },
+        { k: "accuracy", label: "Accuracy · 문법 정확성" },
+        { k: "fluency", label: "Fluency · 유창성" },
+        { k: "structure", label: "Structure · 논리/전환어" }
+      ];
+      var cafs = el("div", "wk-cafs");
+      pillars.forEach(function (p) {
+        var val = Math.max(1, Math.min(10, Number(sc[p.k]) || 6));
+        var row = el("div", "wk-cafs-row");
+        var meta = el("div", "wk-cafs-meta");
+        meta.appendChild(el("span", null, p.label));
+        meta.appendChild(el("b", null, val + " / 10"));
+        row.appendChild(meta);
+        var track = el("div", "wk-cafs-track");
+        var fill = el("div", "wk-cafs-fill" + (val >= 7 ? " ok" : ""));
+        fill.style.width = (val * 10) + "%";
+        track.appendChild(fill);
+        row.appendChild(track);
+        if (sn[p.k]) row.appendChild(el("p", "wk-cafs-note", sn[p.k]));
+        cafs.appendChild(row);
+      });
+      box.appendChild(cafs);
+
+      /* 핵심 문법·표현 교정 */
+      if (Array.isArray(d.corrections) && d.corrections.length) {
+        box.appendChild(el("p", "wk-cmp-label", "✏️ 핵심 교정 (내 발화 → Lv.7)"));
+        d.corrections.slice(0, 3).forEach(function (c) {
+          var item = el("div", "wk-corr-item");
+          if (c.before) item.appendChild(el("p", "wk-corr-before", "× " + c.before));
+          if (c.after) {
+            var afterRow = el("div", "wk-corr-after-row");
+            afterRow.appendChild(el("p", "wk-corr-after", "✓ " + c.after));
+            afterRow.appendChild(speakBtn(c.after, "듣기", "inline"));
+            item.appendChild(afterRow);
+          }
+          if (c.reasonKo) item.appendChild(el("p", "wk-corr-reason", c.reasonKo));
+          box.appendChild(item);
+        });
+      }
+
+      /* Lv.7 업그레이드 모범 답변 */
+      if (d.lv7Upgrade) {
+        var up = el("div", "wk-cmp");
+        up.appendChild(el("p", "wk-cmp-label", "🏆 Lv.7 업그레이드 버전 (내 답변 리라이팅)"));
+        up.appendChild(el("p", "wk-cmp-line answer", d.lv7Upgrade));
+        var upActs = el("div", "wk-fb-acts");
+        upActs.appendChild(speakBtn(d.lv7Upgrade, "Lv.7 답변 듣기"));
+        up.appendChild(upActs);
+        box.appendChild(up);
+      }
+
+      if (d.nextMissionKo) {
+        var nm = el("div", "wk-point");
+        nm.appendChild(el("p", "wk-point-label", "🎯 다음 1분 미션: " + d.nextMissionKo));
+        box.appendChild(nm);
+      }
+
+      /* 기록 레벨을 AI 추정치로 보정 */
+      if (db.speaks && db.speaks[0] && typeof d.estLevel === "number") {
+        db.speaks[0].level = d.estLevel;
+        save();
+      }
+    }).catch(function (err) {
+      box.innerHTML = "";
+      box.appendChild(el("p", "wk-ai-title", "⚠️ AI 진단 실패"));
+      box.appendChild(el("p", "wk-fb-sub", (err && err.message) ? err.message : "네트워크 또는 API 키를 확인해 주세요."));
+      var retry = el("button", "wk-spk-btn", "🔄 다시 진단");
+      retry.type = "button";
+      retry.addEventListener("click", function () { renderAiFeedbackBox(container, topic, text, metrics); });
+      box.appendChild(retry);
+    });
+  }
+
   function showSpeechResult(text, seconds, fromPaste) {
     var box = $("wkResult");
     if (!box) return;
     box.innerHTML = "";
     box.className = "wk-result";
+    var topic = curTopic();
     var words = countWords(text);
     var assumed = !(seconds > 10); /* 너무 짧은 녹음은 60초 기준으로 계산 */
     var dur = assumed ? 60 : seconds;
     var wpm = words ? Math.round(words / (dur / 60)) : 0;
     var f = fillerStats(text);
     var m = Math.floor(dur / 60), s = dur % 60;
+    var trans = TRANS.filter(function (w) { return hasTrans(text, w); });
+    var sents = String(text).split(/[.!?]+/).map(function (x) { return x.trim(); }).filter(Boolean);
+    var avgLen = sents.length ? Math.round(words / sents.length) : 0;
+    var lowerText = normEn(text);
+    var usedWords = (topic && topic.words ? topic.words : []).filter(function (w) { return lowerText.indexOf(normEn(w)) >= 0; });
+    var estLevel = estimateLocalRingleLevel(wpm, f.hardN + f.softN, trans.length, words, avgLen, usedWords.length);
+
+    /* 기록 저장 */
+    db.speaks = db.speaks || [];
+    db.speaks.unshift({ date: todayKey(), topicId: topic ? topic.id : "", wpm: wpm, fillers: f.hardN + f.softN, level: estLevel });
+    if (db.speaks.length > 10) db.speaks = db.speaks.slice(0, 10);
+    db.days[todayKey()] = (db.days[todayKey()] || 0) + 1;
+    save();
 
     var grid = el("div", "wk-metrics");
     function metric(v, label, cls) {
@@ -1043,10 +1362,10 @@
       c.appendChild(el("span", null, label));
       return c;
     }
-    grid.appendChild(metric(m + ":" + String(s).padStart(2, "0"), assumed ? "발화 시간 (60초 기준)" : "발화 시간"));
+    grid.appendChild(metric("Lv." + estLevel.toFixed(1), "로컬 추정 · 목표 7.0", estLevel >= 7 ? "ok" : estLevel >= 6 ? "warn" : ""));
     var wpmCls = wpm >= 100 && wpm <= 118 ? "ok" : wpm > 0 ? "warn" : "";
     grid.appendChild(metric(wpm ? String(wpm) : "–", "WPM · 목표 105~112", wpmCls));
-    grid.appendChild(metric(String(words), "단어"));
+    grid.appendChild(metric(m + ":" + String(s).padStart(2, "0") + " (" + words + "단어)", assumed ? "60초 기준" : "발화 시간"));
     grid.appendChild(metric(String(f.hardN + f.softN), "필러 · 목표 3 이하", (f.hardN + f.softN) <= 3 ? "ok" : "bad"));
     box.appendChild(grid);
 
@@ -1057,11 +1376,11 @@
     Object.keys(f.soft).forEach(function (k) { soft.push(k + " " + f.soft[k]); });
     if (soft.length) box.appendChild(el("p", "wk-fb-sub dim", "습관 표현(참고) — " + soft.join(" · ")));
 
-    var trans = TRANS.filter(function (w) { return hasTrans(text, w); });
     box.appendChild(el("p", "wk-fb-sub", trans.length ? "전환어 — " + trans.join(", ") : "전환어가 하나도 없어요. However / For example 중 하나를 꼭 넣어 보세요."));
-
-    var sents = String(text).split(/[.!?]+/).map(function (x) { return x.trim(); }).filter(Boolean);
-    box.appendChild(el("p", "wk-fb-sub", "문장 " + sents.length + "개 · 평균 " + (sents.length ? Math.round(words / sents.length) : 0) + "단어"));
+    if (topic && topic.words && topic.words.length) {
+      box.appendChild(el("p", "wk-fb-sub", usedWords.length ? "추천 표현 활용 — " + usedWords.join(", ") : "추천 표현(" + topic.words.join(" · ") + ")을 다음 판에 1개 이상 넣어 보세요."));
+    }
+    box.appendChild(el("p", "wk-fb-sub", "문장 " + sents.length + "개 · 평균 " + avgLen + "단어"));
 
     var verdict = [];
     if (wpm >= 100 && wpm <= 118) verdict.push("속도는 좋아요"); else if (wpm && wpm < 100) verdict.push("조금만 더 빠르게(필러 대신 1초 침묵)"); else if (wpm > 118) verdict.push("조금 천천히 또박또박");
@@ -1070,6 +1389,11 @@
     var vp = el("div", "wk-point");
     vp.appendChild(el("p", "wk-point-label", "📌 " + verdict.join(" · ")));
     box.appendChild(vp);
+
+    /* Ringle Lv.7 AI 정밀 진단 컨테이너 */
+    var aiWrap = el("div", "wk-ai-wrap");
+    box.appendChild(aiWrap);
+    renderAiFeedbackBox(aiWrap, topic, text, { wpm: wpm, fillers: f.hardN + f.softN, sents: sents.length, trans: trans, estLevel: estLevel });
 
     var tr = el("div", "wk-cmp");
     tr.appendChild(el("p", "wk-cmp-label", fromPaste ? "붙여넣은 발화" : "인식된 발화"));

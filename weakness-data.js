@@ -276,6 +276,30 @@ window.WEAK = {
       "point": "one of the + 최상급 + 복수명사(events).",
       "hint": "one of the biggest 뒤 명사를 복수로.",
       "src": "12.15 AI 분석"
+    },
+    {
+      "id": "f21",
+      "tag": "혼동 어휘",
+      "wrong": "I was tempted to forgive, but I kept going.",
+      "ko": "포기하고 싶은 순간이 있었지만 계속 해냈다.",
+      "answers": [
+        "I was tempted to give up, but I kept going."
+      ],
+      "point": "forgive는 '용서하다', 포기하다는 give up입니다. '포기하고 싶었다'는 I was tempted to give up.",
+      "hint": "forgive(용서하다) 대신 '포기하다' 구동사로.",
+      "src": "통화 복습 03"
+    },
+    {
+      "id": "f22",
+      "tag": "어휘 선택",
+      "wrong": "The app made booking tickets much more comfortable.",
+      "ko": "그 앱 덕분에 표 예매가 훨씬 편리해졌다.",
+      "answers": [
+        "The app made booking tickets much more convenient."
+      ],
+      "point": "comfortable은 몸이나 마음이 편안함, 절차나 기능이 '편리하다'는 convenient입니다.",
+      "hint": "편안함(comfortable)이 아니라 편리함(c_________).",
+      "src": "통화 복습 03"
     }
   ],
 
@@ -441,6 +465,75 @@ window.WEAK = {
       "point": "시작한 일을 끝까지 밀고 나가는 건 follow through / see it through. 구동사 하나로 끝납니다.",
       "hint": "구동사 f_____ t______ (또는 s__ i_ t______)",
       "src": "09.16 튜터 교정"
+    },
+    {
+      "id": "c19",
+      "wrong": "Can you ask it more easily?",
+      "ko": "그 질문을 다른 말로 쉽게 해 주실래요?",
+      "answers": [
+        "Could you ask that a different way?",
+        "Could you say that again?"
+      ],
+      "point": "질문을 더 쉽게 바꿔 달라고 할 때는 Could you ask that a different way? 같은 말을 다시 듣고 싶을 때는 Could you say that again?",
+      "hint": "Could you a__ that a d________ w__?",
+      "src": "통화 복습 02"
+    },
+    {
+      "id": "c20",
+      "wrong": "My memory is different from yours.",
+      "ko": "저는 다르게 기억해요.",
+      "answers": [
+        "I remember it differently."
+      ],
+      "point": "기억이 다를 때 부드럽게 확인하는 한 문장: I remember it differently. (예: I remember it differently. I thought it was at three.)",
+      "hint": "I r_______ it d__________.",
+      "src": "통화 복습 02"
+    },
+    {
+      "id": "c21",
+      "wrong": "I don't know if we understood the same.",
+      "ko": "서로 같은 뜻으로 이해했는지 모르겠어요.",
+      "answers": [
+        "I'm not sure we're on the same page.",
+        "I am not sure we are on the same page."
+      ],
+      "point": "업무에서 이해가 일치하는지 부드럽게 확인할 때 on the same page를 씁니다. (다음 문장: Let's check the calendar.)",
+      "hint": "I'm not sure we're on the s___ p___.",
+      "src": "통화 복습 02"
+    },
+    {
+      "id": "c22",
+      "wrong": "I made my highest record.",
+      "ko": "개인 최고 기록을 세웠어요.",
+      "answers": [
+        "I set a new personal best.",
+        "I broke my personal record."
+      ],
+      "point": "기록을 세울 때는 make 대신 set a new personal best 또는 break my personal record를 씁니다. (예: I set a new personal best in the 10K.)",
+      "hint": "I s__ a new p_______ b___ (또는 b____ my personal r_____).",
+      "src": "통화 복습 03"
+    },
+    {
+      "id": "c23",
+      "wrong": "I wanted to forgive in the middle.",
+      "ko": "포기하고 싶은 순간이 있었어요.",
+      "answers": [
+        "I was tempted to give up."
+      ],
+      "point": "'~하고 싶은 유혹이 들었다'는 be tempted to. (예: I was tempted to give up, but I kept going. forgive는 용서하다.)",
+      "hint": "I was t______ to g___ u_.",
+      "src": "통화 복습 03"
+    },
+    {
+      "id": "c24",
+      "wrong": "It made things much more comfortable.",
+      "ko": "훨씬 편리해졌어요.",
+      "answers": [
+        "It made things much more convenient."
+      ],
+      "point": "기능·절차가 편리해진 건 convenient, 몸·마음이 편안한 건 comfortable입니다. (예: The app made booking tickets much more convenient.)",
+      "hint": "It made things much more c_________.",
+      "src": "통화 복습 03"
     }
   ],
 
@@ -563,6 +656,20 @@ window.WEAK = {
       "en": "How do you give tough feedback to a teammate?",
       "ko": "팀원에게 힘든 피드백은 어떻게 전하나요?",
       "words": ["in private", "come across", "take it on board"]
+    },
+    {
+      "id": "t09",
+      "cat": "업무·확인",
+      "en": "How do you clarify a missed question or a different meeting time at work?",
+      "ko": "업무 중 질문을 놓쳤거나 회의 시간 기억이 다를 때 어떻게 확인하나요?",
+      "words": ["ask that a different way", "remember it differently", "on the same page"]
+    },
+    {
+      "id": "t10",
+      "cat": "성취·경험",
+      "en": "What's something you achieved recently, and what helped you keep going?",
+      "ko": "최근에 이룬 성취가 있다면 무엇이고, 포기하지 않고 계속하게 해 준 건 무엇인가요?",
+      "words": ["set a new personal best", "tempted to give up", "much more convenient"]
     }
   ]
 };
