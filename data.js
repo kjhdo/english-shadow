@@ -3,6 +3,517 @@
    accent: US(미국식) / UK(영국식) — 홈 필터와 발음 체크 언어(en-US / en-GB)에 쓰입니다. */
 window.VIDEOS = [
   {
+    "id": "zootopia-nick-gondola-confession",
+    "date": "2026-12-26",
+    "videoId": "cZ3V4O4j4OE",
+    "title": "주토피아: 닉 와일드의 어린 시절과 솔직한 고백",
+    "channel": "Disney · Zootopia",
+    "level": "중급",
+    "topic": "애니메이션 · 편견을 이겨내는 대화와 진심",
+    "accent": "US",
+    "duration": 136,
+    "desc": "디즈니 애니메이션 〈주토피아〉에서 닉 와일드가 곤돌라를 타고 가며 주디 홉스에게 어린 시절 상처와 속마음을 털어놓는 명장면입니다. 자연스러운 미국식 구어체 발음과 감정 전달이 살아 있는 12문장으로 쉐도잉합니다.",
+    "sentences": [
+      {
+        "start": 6.6,
+        "end": 11.45,
+        "en": "Never let them see that they get to you.",
+        "ko": "네가 흔들리는 모습을 절대 그들에게 보이지 마.",
+        "tip": "get to someone = '누군가의 마음을 흔들다, 화나게 하거나 상처를 주다'. 사역동사 let 뒤에는 동사원형(see)이 옵니다.",
+        "chunks": [
+          {
+            "start": 6.6,
+            "end": 8.68,
+            "en": "Never let them"
+          },
+          {
+            "start": 8.68,
+            "end": 9.4,
+            "en": "see that they"
+          },
+          {
+            "start": 9.4,
+            "end": 11.45,
+            "en": "get to you."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "get to",
+            "meaning": "~의 마음을 흔들다, 속상하게 하다",
+            "pos": "동사구",
+            "blank": "Don't let rude comments ____ you."
+          }
+        ]
+      },
+      {
+        "start": 15.68,
+        "end": 22.12,
+        "en": "Oh, I mean, not, not anymore, but I was small and emotionally unbalanced like you once.",
+        "ko": "아, 내 말은, 지금은 더 이상 그렇지 않지만 나도 한때는 너처럼 작고 감정적으로 불안정했었다는 거야.",
+        "tip": "not anymore = '더 이상 ~하지 않다'. emotionally unbalanced = '정서적으로 불안정한'. 문장 끝의 once는 '예전에, 한때는'이라는 뜻입니다.",
+        "chunks": [
+          {
+            "start": 15.68,
+            "end": 16.6,
+            "en": "Oh, I mean,"
+          },
+          {
+            "start": 16.6,
+            "end": 18.6,
+            "en": "not, not anymore, but"
+          },
+          {
+            "start": 18.6,
+            "end": 20.24,
+            "en": "I was small"
+          },
+          {
+            "start": 20.24,
+            "end": 21.44,
+            "en": "and emotionally unbalanced"
+          },
+          {
+            "start": 21.44,
+            "end": 22.12,
+            "en": "like you once."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "not anymore",
+            "meaning": "더 이상 ~하지 않은",
+            "pos": "부사구",
+            "blank": "I used to worry about it, but ____."
+          },
+          {
+            "expr": "emotionally unbalanced",
+            "meaning": "정서적으로 불안정한",
+            "pos": "형용사구",
+            "blank": "He joked that she was still young and ____."
+          }
+        ]
+      },
+      {
+        "start": 25.88,
+        "end": 34.02,
+        "en": "I think I was eight, maybe nine, and all I wanted to do was join the Junior Ranger Scouts.",
+        "ko": "내 생각엔 여덟 살, 어쩌면 아홉 살 때였는데, 내가 원했던 건 오직 주니어 레인저 스카우트에 들어가는 것뿐이었어.",
+        "tip": "all I wanted to do was + 동사원형 = '내가 하고 싶었던 건 오직 ~하는 것뿐이었다'. 회화에서 to부정사의 to를 생략하고 바로 동사원형(join)을 씁니다.",
+        "chunks": [
+          {
+            "start": 25.88,
+            "end": 27.28,
+            "en": "I think I was"
+          },
+          {
+            "start": 27.28,
+            "end": 29.28,
+            "en": "eight, maybe nine,"
+          },
+          {
+            "start": 29.28,
+            "end": 30.32,
+            "en": "and all I wanted"
+          },
+          {
+            "start": 30.32,
+            "end": 31.72,
+            "en": "to do was join"
+          },
+          {
+            "start": 31.72,
+            "end": 34.02,
+            "en": "the Junior Ranger Scouts."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "all I wanted to do was",
+            "meaning": "내가 원했던 건 오직 ~뿐이었다",
+            "pos": "관용구",
+            "blank": "Back then, ____ fit in with the other kids."
+          }
+        ]
+      },
+      {
+        "start": 34.68,
+        "end": 42.38,
+        "en": "So, my mom scraped together enough money to buy me a brand new uniform, because, by God, I was gonna fit in.",
+        "ko": "그래서 우리 엄마가 내게 새 단복을 사 주려고 돈을 어렵게 긁어모으셨지, 세상에, 난 꼭 어울리고 싶었거든.",
+        "tip": "scrape together = '(돈·물자 등을) 힘겹게 모으다'. fit in = '집단에 어울리다, 녹아들다'. 미국식 구어체에서는 going to를 gonna로 자연스럽게 연음합니다.",
+        "chunks": [
+          {
+            "start": 34.68,
+            "end": 35.48,
+            "en": "So, my mom"
+          },
+          {
+            "start": 35.48,
+            "end": 37.0,
+            "en": "scraped together enough money"
+          },
+          {
+            "start": 37.0,
+            "end": 37.96,
+            "en": "to buy me a"
+          },
+          {
+            "start": 37.96,
+            "end": 39.44,
+            "en": "brand new uniform,"
+          },
+          {
+            "start": 39.44,
+            "end": 41.04,
+            "en": "because, by God,"
+          },
+          {
+            "start": 41.04,
+            "end": 41.6,
+            "en": "I was gonna"
+          },
+          {
+            "start": 41.6,
+            "end": 42.38,
+            "en": "fit in."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "scrape together",
+            "meaning": "(돈·물건을) 힘들게 긁어모으다",
+            "pos": "동사구",
+            "blank": "We barely managed to ____ enough cash for the trip."
+          },
+          {
+            "expr": "fit in",
+            "meaning": "(집단·환경에) 어울리다, 적응하다",
+            "pos": "동사구",
+            "blank": "When you transfer to a new school, it takes time to ____."
+          }
+        ]
+      },
+      {
+        "start": 42.44,
+        "end": 46.68,
+        "en": "Even if I was the only predator in the troop, the only fox.",
+        "ko": "설령 내가 그 대원에서 유일한 포식자, 유일한 여우일지라도 말이야.",
+        "tip": "even if = '비록 ~일지라도'. 앞 문장의 내용을 이어받아 감정적으로 덧붙이는 구어체 어순입니다.",
+        "chunks": [
+          {
+            "start": 42.44,
+            "end": 43.32,
+            "en": "Even if I was"
+          },
+          {
+            "start": 43.32,
+            "end": 44.52,
+            "en": "the only predator"
+          },
+          {
+            "start": 44.52,
+            "end": 45.64,
+            "en": "in the troop,"
+          },
+          {
+            "start": 45.64,
+            "end": 46.68,
+            "en": "the only fox."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "predator",
+            "meaning": "포식자, 육식 동물",
+            "pos": "명사",
+            "blank": "In that city, every ____ and prey animal tried to live together."
+          }
+        ]
+      },
+      {
+        "start": 47.64,
+        "end": 49.72,
+        "en": "I was gonna be part of a pack.",
+        "ko": "나도 무리의 일원이 될 거였어.",
+        "tip": "part of a pack = '(늑대·여우 등 동물의) 무리의 일원'. 인간 사회에서는 '소속된 그룹의 일원'이라는 비유로도 씁니다.",
+        "chunks": [
+          {
+            "start": 47.64,
+            "end": 48.48,
+            "en": "I was gonna be"
+          },
+          {
+            "start": 48.48,
+            "end": 49.72,
+            "en": "part of a pack."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "part of a pack",
+            "meaning": "무리의 일원",
+            "pos": "명사구",
+            "blank": "Moving to a new town, all he wanted was to feel like ____."
+          }
+        ]
+      },
+      {
+        "start": 58.24,
+        "end": 61.65,
+        "en": "Okay, now raise your right paw and deliver the oath.",
+        "ko": "좋아, 이제 오른발을 들고 선서를 낭독하렴.",
+        "tip": "deliver the oath = '선서를 하다, 낭독하다'. paw는 동물의 발(인간에겐 hand)을 뜻합니다.",
+        "chunks": [
+          {
+            "start": 58.24,
+            "end": 59.24,
+            "en": "Okay, now raise"
+          },
+          {
+            "start": 59.24,
+            "end": 60.36,
+            "en": "your right paw"
+          },
+          {
+            "start": 60.36,
+            "end": 61.65,
+            "en": "and deliver the oath."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "deliver the oath",
+            "meaning": "선서를 낭독하다, 서약하다",
+            "pos": "동사구",
+            "blank": "Every new scout must raise a hand and ____."
+          }
+        ]
+      },
+      {
+        "start": 62.0,
+        "end": 68.95,
+        "en": "I, Nicholas Wilde, promise to be brave, loyal, helpful, and trustworthy.",
+        "ko": "나, 니콜라스 와일드는 용감하고, 충성스럽고, 도움이 되며, 믿음직스러울 것을 약속합니다.",
+        "tip": "promise to be + 형용사 나열 구조입니다. 마지막 trustworthy('/ˈtrʌstˌwɜːrði/')의 강세와 r 발음에 주의해서 또박또박 따라 말하세요.",
+        "chunks": [
+          {
+            "start": 62.0,
+            "end": 63.4,
+            "en": "I, Nicholas Wilde,"
+          },
+          {
+            "start": 63.4,
+            "end": 64.16,
+            "en": "promise to be"
+          },
+          {
+            "start": 64.16,
+            "end": 66.08,
+            "en": "brave, loyal,"
+          },
+          {
+            "start": 66.08,
+            "end": 68.95,
+            "en": "helpful, and trustworthy."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "trustworthy",
+            "meaning": "신뢰할 수 있는, 믿음직한",
+            "pos": "형용사",
+            "blank": "She proved to be a ____ partner during the investigation."
+          }
+        ]
+      },
+      {
+        "start": 83.84,
+        "end": 89.08,
+        "en": "If you thought we would ever trust a fox without a muzzle, you're even dumber than you look.",
+        "ko": "입마개도 안 한 여우를 우리가 믿을 거라 생각했다면, 넌 겉보기보다 훨씬 더 멍청한 거야.",
+        "tip": "without a muzzle = '입마개 없이'. 비교급 강조(even dumber than you look = '겉보기보다 훨씬 더 멍청한') 패턴이 자주 쓰입니다.",
+        "chunks": [
+          {
+            "start": 83.84,
+            "end": 84.48,
+            "en": "If you thought we"
+          },
+          {
+            "start": 84.48,
+            "end": 85.24,
+            "en": "would ever trust"
+          },
+          {
+            "start": 85.24,
+            "end": 86.0,
+            "en": "a fox without"
+          },
+          {
+            "start": 86.0,
+            "end": 87.12,
+            "en": "a muzzle,"
+          },
+          {
+            "start": 87.12,
+            "end": 88.0,
+            "en": "you're even dumber"
+          },
+          {
+            "start": 88.0,
+            "end": 89.08,
+            "en": "than you look."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "muzzle",
+            "meaning": "(동물의) 입마개",
+            "pos": "명사",
+            "blank": "The aggressive dog had to wear a ____ in public."
+          }
+        ]
+      },
+      {
+        "start": 109.48,
+        "end": 117.85,
+        "en": "I learned two things that day: one, I was never gonna let anyone see that they got to me.",
+        "ko": "그날 난 두 가지를 배웠어. 첫째, 내가 상처받았다는 걸 절대 아무에게도 보이지 않겠다는 거.",
+        "tip": "learned two things that day: one, ~ = '그날 두 가지를 깨달았는데, 첫째는 ~'. 첫 문장의 get to you가 과거형(got to me)으로 다시 이어집니다.",
+        "chunks": [
+          {
+            "start": 109.48,
+            "end": 111.2,
+            "en": "I learned two things"
+          },
+          {
+            "start": 111.2,
+            "end": 113.6,
+            "en": "that day: one,"
+          },
+          {
+            "start": 113.6,
+            "end": 114.56,
+            "en": "I was never gonna"
+          },
+          {
+            "start": 114.56,
+            "end": 115.6,
+            "en": "let anyone see"
+          },
+          {
+            "start": 115.6,
+            "end": 116.12,
+            "en": "that they got"
+          },
+          {
+            "start": 116.12,
+            "end": 117.85,
+            "en": "to me."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "let someone see",
+            "meaning": "남에게 ~한 모습을 보이다",
+            "pos": "동사구",
+            "blank": "I decided never to ____ that their words hurt me."
+          }
+        ]
+      },
+      {
+        "start": 121.08,
+        "end": 129.35,
+        "en": "If the world's only gonna see a fox as shifty and untrustworthy, there's no point in trying to be anything else.",
+        "ko": "세상이 어차피 여우를 교활하고 믿을 수 없는 존재로만 본다면, 다른 모습이 되려고 애써 봤자 소용이 없잖아.",
+        "tip": "see A as B = 'A를 B로 여기다/보다'. there's no point in -ing = '~해 봐야 아무 소용이 없다'는 원어민 필수 회화 표현입니다.",
+        "chunks": [
+          {
+            "start": 121.08,
+            "end": 122.0,
+            "en": "If the world's"
+          },
+          {
+            "start": 122.0,
+            "end": 122.88,
+            "en": "only gonna see"
+          },
+          {
+            "start": 122.88,
+            "end": 123.84,
+            "en": "a fox as"
+          },
+          {
+            "start": 123.84,
+            "end": 126.32,
+            "en": "shifty and untrustworthy,"
+          },
+          {
+            "start": 126.32,
+            "end": 127.32,
+            "en": "there's no point in"
+          },
+          {
+            "start": 127.32,
+            "end": 127.76,
+            "en": "trying to be"
+          },
+          {
+            "start": 127.76,
+            "end": 129.35,
+            "en": "anything else."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "shifty",
+            "meaning": "수상쩍은, 교활하고 믿기 힘든",
+            "pos": "형용사",
+            "blank": "The witness had a ____ look that made the detective suspicious."
+          },
+          {
+            "expr": "there's no point in",
+            "meaning": "~해 봐야 소용없다",
+            "pos": "관용구",
+            "blank": "If nobody is listening, ____ arguing any further."
+          }
+        ]
+      },
+      {
+        "start": 129.68,
+        "end": 133.4,
+        "en": "Nick, you are so much more than that.",
+        "ko": "닉, 넌 그보다 훨씬 더 가치 있는 존재야.",
+        "tip": "so much more than that = '그것보다 훨씬 더 대단한/나은'. 진심을 담아 위로할 때 so와 more에 강세를 실어 천천히 말합니다.",
+        "chunks": [
+          {
+            "start": 129.68,
+            "end": 131.4,
+            "en": "Nick, you are"
+          },
+          {
+            "start": 131.4,
+            "end": 132.04,
+            "en": "so much"
+          },
+          {
+            "start": 132.04,
+            "end": 133.4,
+            "en": "more than that."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "more than that",
+            "meaning": "그 이상, 그것보다 훨씬 더 나은",
+            "pos": "관용구",
+            "blank": "Don't underestimate yourself—you are capable of so much ____."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "simone-ashley-british-vogue-bag",
     "date": "2026-12-25",
     "videoId": "5KEo_Vv7ur0",
