@@ -3,6 +3,814 @@
    accent: US(미국식) / UK(영국식) — 홈 필터와 발음 체크 언어(en-US / en-GB)에 쓰입니다. */
 window.VIDEOS = [
   {
+    "id": "ali-abdaal-procrastination-diaries",
+    "date": "2026-12-27",
+    "videoId": "jiVtqSXNZFg",
+    "title": "Ali Abdaal: 런던 크리에이터 스튜디오의 일주일",
+    "channel": "Ali Abdaal - Vlogs",
+    "level": "중상급",
+    "topic": "일상회화/브이로그 · 런던 일상과 팀 협업 브이로그",
+    "accent": "UK",
+    "duration": 209,
+    "desc": "영국의 대표적인 생산성 크리에이터 알리 압달(Ali Abdaal)이 런던 스튜디오에서 팀원들과 협업하며 보내는 일주일을 담은 일상 브이로그입니다. 자연스러운 영국식 억양과 원어민 속도의 구어체 표현·구동사가 살아 있는 15문장으로 쉐도잉합니다.",
+    "sentences": [
+      {
+        "start": 2.0,
+        "end": 8.72,
+        "en": "Hey friends, welcome back to the channel and to a new series, The Procrastination Diaries, where I give you a glimpse into my life, for whatever that's worth.",
+        "ko": "여러분 안녕하세요, 채널에 다시 오신 걸 환영하고 제 일상을 살짝 엿보여 드리는 새 시리즈 '미루기 일기'에도 오신 걸 환영합니다, 뭐 대단한 건 아니지만요.",
+        "tip": "give someone a glimpse into = '~을 살짝 엿보여 주다'. for whatever that's worth = '(별것 아닐 수 있지만) 참고로 말하자면'이라는 겸손한 영국식 구어 표현입니다.",
+        "chunks": [
+          {
+            "start": 2.0,
+            "end": 2.88,
+            "en": "Hey friends, welcome back"
+          },
+          {
+            "start": 2.88,
+            "end": 3.36,
+            "en": "to the channel"
+          },
+          {
+            "start": 3.36,
+            "end": 4.0,
+            "en": "and to a new"
+          },
+          {
+            "start": 4.0,
+            "end": 5.92,
+            "en": "series, The Procrastination Diaries,"
+          },
+          {
+            "start": 5.92,
+            "end": 6.4,
+            "en": "where I give you"
+          },
+          {
+            "start": 6.4,
+            "end": 7.12,
+            "en": "a glimpse into"
+          },
+          {
+            "start": 7.12,
+            "end": 7.84,
+            "en": "my life, for"
+          },
+          {
+            "start": 7.84,
+            "end": 8.72,
+            "en": "whatever that's worth."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "give a glimpse into",
+            "meaning": "~을 살짝 엿보여 주다",
+            "pos": "동사구",
+            "blank": "This documentary will ____ how the team works behind closed doors."
+          },
+          {
+            "expr": "for whatever that's worth",
+            "meaning": "얼마나 도움이 될진 모르지만, 참고로",
+            "pos": "관용구",
+            "blank": "I actually preferred the earlier draft, ____."
+          }
+        ]
+      },
+      {
+        "start": 8.72,
+        "end": 14.24,
+        "en": "Mondays are generally filled with various meetings and brainstorm sessions for content, courses, and the products that we're working on.",
+        "ko": "월요일은 보통 우리가 작업 중인 콘텐츠와 강의, 그리고 제품들을 위한 각종 회의와 브레인스토밍 세션으로 꽉 차 있습니다.",
+        "tip": "be filled with = '~로 가득 차다'. work on something = '~을 공들여 작업하다'. generally는 '대체로, 보통'이라는 빈도 부사입니다.",
+        "chunks": [
+          {
+            "start": 8.72,
+            "end": 9.6,
+            "en": "Mondays are generally"
+          },
+          {
+            "start": 9.6,
+            "end": 10.72,
+            "en": "filled with various meetings"
+          },
+          {
+            "start": 10.72,
+            "end": 11.76,
+            "en": "and brainstorm sessions"
+          },
+          {
+            "start": 11.76,
+            "end": 12.8,
+            "en": "for content, courses,"
+          },
+          {
+            "start": 12.8,
+            "end": 13.52,
+            "en": "and the products"
+          },
+          {
+            "start": 13.52,
+            "end": 14.24,
+            "en": "that we're working on."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "be filled with",
+            "meaning": "~로 가득 차다",
+            "pos": "동사구",
+            "blank": "My calendar this week will ____ client meetings."
+          },
+          {
+            "expr": "work on",
+            "meaning": "~을 작업하다, 공들여 만들다",
+            "pos": "동사구",
+            "blank": "We've been trying to ____ a new onboarding guide."
+          }
+        ]
+      },
+      {
+        "start": 14.24,
+        "end": 18.32,
+        "en": "We get people coming into the studio in person or joining over Zoom, depending on how they're feeling.",
+        "ko": "팀원들이 그날 컨디션에 따라 스튜디오에 직접 나오기도 하고 Zoom으로 화상 참여하기도 합니다.",
+        "tip": "get + 목적어 + -ing = '~가 …하게 하다'. in person = '직접, 대면으로'. depending on = '~에 따라'.",
+        "chunks": [
+          {
+            "start": 14.24,
+            "end": 15.04,
+            "en": "We get people coming"
+          },
+          {
+            "start": 15.04,
+            "end": 15.68,
+            "en": "into the studio"
+          },
+          {
+            "start": 15.68,
+            "end": 16.4,
+            "en": "in person or"
+          },
+          {
+            "start": 16.4,
+            "end": 17.2,
+            "en": "joining over Zoom,"
+          },
+          {
+            "start": 17.2,
+            "end": 17.84,
+            "en": "depending on how"
+          },
+          {
+            "start": 17.84,
+            "end": 18.32,
+            "en": "they're feeling."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "in person",
+            "meaning": "직접, 대면으로",
+            "pos": "부사구",
+            "blank": "It's always nicer to meet teammates ____ rather than online."
+          },
+          {
+            "expr": "depending on",
+            "meaning": "~에 따라",
+            "pos": "전치사구",
+            "blank": "The schedule changes slightly ____ how busy the week gets."
+          }
+        ]
+      },
+      {
+        "start": 55.76,
+        "end": 61.12,
+        "en": "This is a course where I'll be teaching everything I've learned over the past few years around the business side of being a creator.",
+        "ko": "이 강의에서는 제가 지난 몇 년간 크리에이터로 일하며 비즈니스적인 측면에서 배운 모든 것을 가르쳐 드릴 예정입니다.",
+        "tip": "over the past few years = '지난 몇 년에 걸쳐'. around the business side of ~ = '~의 비즈니스 측면에 관하여'라는 자연스러운 비즈니스 구어체입니다.",
+        "chunks": [
+          {
+            "start": 55.76,
+            "end": 56.4,
+            "en": "This is a course"
+          },
+          {
+            "start": 56.4,
+            "end": 57.36,
+            "en": "where I'll be teaching"
+          },
+          {
+            "start": 57.36,
+            "end": 58.0,
+            "en": "everything I've learned over"
+          },
+          {
+            "start": 58.0,
+            "end": 58.88,
+            "en": "the past few years"
+          },
+          {
+            "start": 58.88,
+            "end": 60.08,
+            "en": "around the business side"
+          },
+          {
+            "start": 60.08,
+            "end": 61.12,
+            "en": "of being a creator."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "over the past few years",
+            "meaning": "지난 몇 년간에 걸쳐",
+            "pos": "부사구",
+            "blank": "Remote work has evolved dramatically ____."
+          },
+          {
+            "expr": "business side",
+            "meaning": "비즈니스 측면, 사업적 영역",
+            "pos": "명사구",
+            "blank": "She handles the creative direction while I manage the ____."
+          }
+        ]
+      },
+      {
+        "start": 84.08,
+        "end": 88.8,
+        "en": "The highlight of Wednesday is doing an interview with the incredible James Hoffmann for the Deep Dive podcast.",
+        "ko": "수요일의 하이라이트는 Deep Dive 팟캐스트를 위해 멋진 게스트인 제임스 호프만과 인터뷰를 진행하는 것입니다.",
+        "tip": "the highlight of ~ = '~의 백미, 가장 기대되는 순간'. do an interview with ~ = '~와 인터뷰를 하다'.",
+        "chunks": [
+          {
+            "start": 84.08,
+            "end": 85.2,
+            "en": "The highlight of Wednesday"
+          },
+          {
+            "start": 85.2,
+            "end": 86.0,
+            "en": "is doing an interview"
+          },
+          {
+            "start": 86.0,
+            "end": 86.64,
+            "en": "with the incredible"
+          },
+          {
+            "start": 86.64,
+            "end": 87.44,
+            "en": "James Hoffmann for"
+          },
+          {
+            "start": 87.44,
+            "end": 88.8,
+            "en": "the Deep Dive podcast."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "highlight",
+            "meaning": "하이라이트, 가장 인상적인 부분",
+            "pos": "명사",
+            "blank": "Visiting the old bookshop was definitely the ____ of my trip."
+          }
+        ]
+      },
+      {
+        "start": 88.8,
+        "end": 93.92,
+        "en": "We have a great chat, after which I film another video all about how to get started on YouTube as a complete beginner.",
+        "ko": "아주 즐거운 대화를 나누고 나서, 완전 초보자가 유튜브를 시작하는 방법에 관한 또 다른 영상을 촬영합니다.",
+        "tip": "after which = '그러고 나서, 그 후에' (앞 절 전체를 받아 자연스럽게 다음 동작으로 이어 주는 관계부사 구문). get started = '시작하다'.",
+        "chunks": [
+          {
+            "start": 88.8,
+            "end": 89.12,
+            "en": "We have"
+          },
+          {
+            "start": 89.12,
+            "end": 89.68,
+            "en": "a great chat,"
+          },
+          {
+            "start": 89.68,
+            "end": 90.32,
+            "en": "after which I film"
+          },
+          {
+            "start": 90.32,
+            "end": 91.28,
+            "en": "another video all about"
+          },
+          {
+            "start": 91.28,
+            "end": 92.24,
+            "en": "how to get started"
+          },
+          {
+            "start": 92.24,
+            "end": 92.8,
+            "en": "on YouTube as"
+          },
+          {
+            "start": 92.8,
+            "end": 93.92,
+            "en": "a complete beginner."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "after which",
+            "meaning": "그 후에, 그러고 나서",
+            "pos": "접속부사구",
+            "blank": "We reviewed the slides, ____ we opened the floor for questions."
+          },
+          {
+            "expr": "complete beginner",
+            "meaning": "완전 초보자, 입문자",
+            "pos": "명사구",
+            "blank": "You don't need prior experience because this guide is for a ____."
+          }
+        ]
+      },
+      {
+        "start": 93.92,
+        "end": 99.16,
+        "en": "That video is up on the main channel if you haven't seen it already.",
+        "ko": "아직 못 보셨다면 그 영상은 메인 채널에 이미 올라와 있습니다.",
+        "tip": "be up on ~ = '(영상·게시물 등이) ~에 업로드되어 있다'. if you haven't seen it already = '아직 보지 않으셨다면'이라는 유튜브·일상 회화 단골 표현입니다.",
+        "chunks": [
+          {
+            "start": 93.92,
+            "end": 94.64,
+            "en": "That video is up"
+          },
+          {
+            "start": 94.64,
+            "end": 95.2,
+            "en": "on the main channel"
+          },
+          {
+            "start": 95.2,
+            "end": 95.76,
+            "en": "if you haven't"
+          },
+          {
+            "start": 95.76,
+            "end": 99.16,
+            "en": "seen it already."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "be up on",
+            "meaning": "(웹·채널 등에) 올라와 있다, 게시되다",
+            "pos": "동사구",
+            "blank": "The full recording will ____ our website by tomorrow morning."
+          }
+        ]
+      },
+      {
+        "start": 125.28,
+        "end": 132.88,
+        "en": "We get everyone involved with a course to pose for some cheesy-looking headshots that we can all now use on our dating profiles as well.",
+        "ko": "강의에 참여하는 모든 사람들이 오글거리는 느낌의 프로필 사진을 찍게 했는데, 이제 다들 데이팅 앱 프로필에도 쓸 수 있겠네요.",
+        "tip": "get everyone involved to + 동사원형 = '관련된 모두가 ~하게 하다'. cheesy-looking = '유치해 보이는, 살짝 오글거리는'. 영국식 위트가 담긴 문장입니다.",
+        "chunks": [
+          {
+            "start": 125.28,
+            "end": 126.32,
+            "en": "We get everyone involved"
+          },
+          {
+            "start": 126.32,
+            "end": 126.72,
+            "en": "with a course"
+          },
+          {
+            "start": 126.72,
+            "end": 127.36,
+            "en": "to pose for some"
+          },
+          {
+            "start": 127.36,
+            "end": 128.4,
+            "en": "cheesy-looking headshots"
+          },
+          {
+            "start": 128.4,
+            "end": 129.04,
+            "en": "that we can all"
+          },
+          {
+            "start": 129.04,
+            "end": 129.52,
+            "en": "now use"
+          },
+          {
+            "start": 129.52,
+            "end": 130.56,
+            "en": "on our dating profiles"
+          },
+          {
+            "start": 130.56,
+            "end": 132.88,
+            "en": "as well."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "cheesy-looking",
+            "meaning": "오글거리는, 촌스러워 보이는",
+            "pos": "형용사",
+            "blank": "We laughed at our ____ high school graduation photos."
+          },
+          {
+            "expr": "headshot",
+            "meaning": "상반신·얼굴 중심의 프로필 사진",
+            "pos": "명사",
+            "blank": "The conference organizers asked every speaker for a recent ____."
+          }
+        ]
+      },
+      {
+        "start": 134.56,
+        "end": 137.2,
+        "en": "After that, we're in gear-up mode for the launch of the YouTuber Academy.",
+        "ko": "그다음에는 유튜버 아카데미 론칭을 위한 본격 준비 모드에 돌입합니다.",
+        "tip": "in gear-up mode = '본격적인 준비 태세에 들어간 상태'. gear up for ~ = '~을 위해 채비를 갖추다'에서 나온 명사형 표현입니다.",
+        "chunks": [
+          {
+            "start": 134.56,
+            "end": 135.12,
+            "en": "After that, we're"
+          },
+          {
+            "start": 135.12,
+            "end": 135.84,
+            "en": "in gear-up mode"
+          },
+          {
+            "start": 135.84,
+            "end": 136.32,
+            "en": "for the launch of"
+          },
+          {
+            "start": 136.32,
+            "end": 137.2,
+            "en": "the YouTuber Academy."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "gear up",
+            "meaning": "본격적으로 준비하다, 채비를 갖추다",
+            "pos": "동사구",
+            "blank": "The marketing team is starting to ____ for next month's product launch."
+          }
+        ]
+      },
+      {
+        "start": 137.2,
+        "end": 143.6,
+        "en": "So Tommy does some filming for our student supporters, followed by me doing some more filming to talk our students through how to make the most of the course.",
+        "ko": "그래서 토미가 수강생 서포터즈들을 위한 촬영을 진행하고, 이어서 제가 수강생들에게 강의를 최대한 잘 활용하는 법을 차근차근 설명하는 촬영을 추가로 합니다.",
+        "tip": "talk someone through ~ = '~에게 …을 단계별로 자세히 설명해 주다'. make the most of ~ = '~을 최대한으로 활용하다'.",
+        "chunks": [
+          {
+            "start": 137.2,
+            "end": 137.76,
+            "en": "So Tommy does"
+          },
+          {
+            "start": 137.76,
+            "end": 138.4,
+            "en": "some filming for"
+          },
+          {
+            "start": 138.4,
+            "end": 139.44,
+            "en": "our student supporters,"
+          },
+          {
+            "start": 139.44,
+            "end": 140.32,
+            "en": "followed by me doing"
+          },
+          {
+            "start": 140.32,
+            "end": 141.04,
+            "en": "some more filming"
+          },
+          {
+            "start": 141.04,
+            "end": 141.84,
+            "en": "to talk our students"
+          },
+          {
+            "start": 141.84,
+            "end": 142.4,
+            "en": "through how to"
+          },
+          {
+            "start": 142.4,
+            "end": 143.04,
+            "en": "make the most"
+          },
+          {
+            "start": 143.04,
+            "end": 143.6,
+            "en": "of the course."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "talk through",
+            "meaning": "~을 차근차근 설명해 주다",
+            "pos": "동사구",
+            "blank": "Let me ____ you ____ the new workflow step by step."
+          },
+          {
+            "expr": "make the most of",
+            "meaning": "~을 최대한 활용하다",
+            "pos": "관용구",
+            "blank": "Even with a short vacation, we tried to ____ every single day."
+          }
+        ]
+      },
+      {
+        "start": 143.6,
+        "end": 149.36,
+        "en": "And then on Friday we get a surprise visit from my friend SuperSaf, who brings some donuts into the studio as a treat for the team.",
+        "ko": "그리고 금요일에는 친구 슈퍼새프(SuperSaf)가 스튜디오에 깜짝 방문해서 팀원들을 위한 간식 선물로 도넛을 사 왔습니다.",
+        "tip": "get a surprise visit from ~ = '~의 깜짝 방문을 받다'. as a treat = '특별한 선물·기분 전환용 간식으로'.",
+        "chunks": [
+          {
+            "start": 143.6,
+            "end": 144.32,
+            "en": "And then on Friday"
+          },
+          {
+            "start": 144.32,
+            "end": 145.04,
+            "en": "we get a surprise"
+          },
+          {
+            "start": 145.04,
+            "end": 145.6,
+            "en": "visit from my"
+          },
+          {
+            "start": 145.6,
+            "end": 146.64,
+            "en": "friend SuperSaf, who"
+          },
+          {
+            "start": 146.64,
+            "end": 147.52,
+            "en": "brings some donuts into"
+          },
+          {
+            "start": 147.52,
+            "end": 148.24,
+            "en": "the studio as a"
+          },
+          {
+            "start": 148.24,
+            "end": 149.36,
+            "en": "treat for the team."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "as a treat",
+            "meaning": "특별한 선물·간식으로",
+            "pos": "전치사구",
+            "blank": "After finishing the big release, our manager bought us coffee ____."
+          }
+        ]
+      },
+      {
+        "start": 149.36,
+        "end": 155.36,
+        "en": "Saf and I met at a YouTuber conference a few months ago, and he's in London for a Tesla event, so he and I end up having dinner together.",
+        "ko": "새프와 저는 몇 달 전 유튜버 컨퍼런스에서 만났는데, 마침 테슬라 행사 때문에 런던에 와 있어서 결국 함께 저녁을 먹게 됐습니다.",
+        "tip": "end up + -ing = '결국 ~하게 되다'. 예정에 없거나 자연스러운 흐름으로 어떤 결과에 이르렀을 때 정말 자주 쓰는 핵심 구동사입니다.",
+        "chunks": [
+          {
+            "start": 149.36,
+            "end": 150.08,
+            "en": "Saf and I met"
+          },
+          {
+            "start": 150.08,
+            "end": 150.96,
+            "en": "at a YouTuber conference"
+          },
+          {
+            "start": 150.96,
+            "end": 151.6,
+            "en": "a few months ago,"
+          },
+          {
+            "start": 151.6,
+            "end": 152.32,
+            "en": "and he's in London"
+          },
+          {
+            "start": 152.32,
+            "end": 153.12,
+            "en": "for a Tesla event,"
+          },
+          {
+            "start": 153.12,
+            "end": 153.84,
+            "en": "so he and I"
+          },
+          {
+            "start": 153.84,
+            "end": 154.4,
+            "en": "end up having"
+          },
+          {
+            "start": 154.4,
+            "end": 155.36,
+            "en": "dinner together."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "end up",
+            "meaning": "결국 (~하게) 되다",
+            "pos": "동사구",
+            "blank": "We planned to stay for an hour, but we ____ talking until midnight."
+          }
+        ]
+      },
+      {
+        "start": 155.36,
+        "end": 161.04,
+        "en": "We're also joined by another creator friend, Nathaniel Drew, who you guys might know, who's visiting from Paris.",
+        "ko": "또 여러분도 아실 만한, 파리에서 놀러 온 다른 크리에이터 친구 나다니엘 드류도 우리 자리에 합류했습니다.",
+        "tip": "be joined by ~ = '~가 합류하다, ~와 함께하게 되다'. 관계대명사 who가 연속으로 이어지며 구어체로 정보를 덧붙이는 리듬을 익히기 좋습니다.",
+        "chunks": [
+          {
+            "start": 155.36,
+            "end": 156.24,
+            "en": "We're also joined by"
+          },
+          {
+            "start": 156.24,
+            "end": 157.12,
+            "en": "another creator friend,"
+          },
+          {
+            "start": 157.12,
+            "end": 158.24,
+            "en": "Nathaniel Drew, who you"
+          },
+          {
+            "start": 158.24,
+            "end": 158.8,
+            "en": "guys might know,"
+          },
+          {
+            "start": 158.8,
+            "end": 161.04,
+            "en": "who's visiting from Paris."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "be joined by",
+            "meaning": "~가 합류하다, ~와 함께하다",
+            "pos": "동사구",
+            "blank": "Later in the evening, we will ____ two colleagues from the design team."
+          }
+        ]
+      },
+      {
+        "start": 188.0,
+        "end": 192.56,
+        "en": "So that was a bit of a whistle-stop tour through some of what goes on behind the scenes of our creator business.",
+        "ko": "자, 지금까지 저희 크리에이터 비즈니스의 무대 뒤에서 일어나는 일들을 아주 빠르게 훑어본 투어였습니다.",
+        "tip": "whistle-stop tour = '(기차가 작은 역에 잠깐씩만 서듯) 핵심만 빠르게 훑어보는 일정·투어'. behind the scenes = '무대 뒤에서, 비하인드로'.",
+        "chunks": [
+          {
+            "start": 188.0,
+            "end": 188.48,
+            "en": "So that was"
+          },
+          {
+            "start": 188.48,
+            "end": 188.8,
+            "en": "a bit of a"
+          },
+          {
+            "start": 188.8,
+            "end": 189.68,
+            "en": "whistle-stop tour"
+          },
+          {
+            "start": 189.68,
+            "end": 190.4,
+            "en": "through some of what"
+          },
+          {
+            "start": 190.4,
+            "end": 190.72,
+            "en": "goes on"
+          },
+          {
+            "start": 190.72,
+            "end": 191.36,
+            "en": "behind the scenes"
+          },
+          {
+            "start": 191.36,
+            "end": 192.56,
+            "en": "of our creator business."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "whistle-stop tour",
+            "meaning": "핵심만 빠르게 훑어보는 투어·소개",
+            "pos": "명사구",
+            "blank": "Before lunch, he gave us a ____ of the new research lab."
+          },
+          {
+            "expr": "behind the scenes",
+            "meaning": "무대 뒤에서, 비하인드 스토리로",
+            "pos": "부사구",
+            "blank": "A lot of quiet preparation happens ____ before any product launch."
+          }
+        ]
+      },
+      {
+        "start": 192.56,
+        "end": 196.64,
+        "en": "If you like this sort of thing, do drop a comment down below and we'll do more videos like this in the series.",
+        "ko": "이런 스타일의 영상이 마음에 드셨다면 아래에 꼭 댓글 남겨 주세요, 그럼 이 시리즈로 이런 영상을 더 만들어 보겠습니다.",
+        "tip": "this sort of thing = '이런 종류의 것' (영국 영어에서 kind 대신 sort를 특히 자주 씁니다). 명령문 앞의 do는 '꼭 ~하세요'라는 정중한 강조입니다.",
+        "chunks": [
+          {
+            "start": 192.56,
+            "end": 193.04,
+            "en": "If you like this"
+          },
+          {
+            "start": 193.04,
+            "end": 193.44,
+            "en": "sort of thing,"
+          },
+          {
+            "start": 193.44,
+            "end": 194.08,
+            "en": "do drop a comment"
+          },
+          {
+            "start": 194.08,
+            "end": 194.64,
+            "en": "down below and"
+          },
+          {
+            "start": 194.64,
+            "end": 195.6,
+            "en": "we'll do more videos"
+          },
+          {
+            "start": 195.6,
+            "end": 196.0,
+            "en": "like this"
+          },
+          {
+            "start": 196.0,
+            "end": 196.64,
+            "en": "in the series."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "sort of thing",
+            "meaning": "그런 종류의 것, 그런 스타일",
+            "pos": "명사구",
+            "blank": "I'm not usually into horror movies or that ____."
+          },
+          {
+            "expr": "drop a comment",
+            "meaning": "댓글을 남기다",
+            "pos": "동사구",
+            "blank": "Feel free to ____ if you have any questions about the session."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "zootopia-nick-gondola-confession",
     "date": "2026-12-26",
     "videoId": "cZ3V4O4j4OE",
