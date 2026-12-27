@@ -3,6 +3,643 @@
    accent: US(미국식) / UK(영국식) — 홈 필터와 발음 체크 언어(en-US / en-GB)에 쓰입니다. */
 window.VIDEOS = [
   {
+    "id": "the-intern-first-meeting",
+    "date": "2026-12-28",
+    "videoId": "FyBh3iPwSZE",
+    "title": "인턴(The Intern): 70세 시니어 인턴 벤과 대표 줄스의 첫 만남",
+    "channel": "Warner Bros. · The Intern",
+    "level": "중급",
+    "topic": "영화 · 직장 회화와 첫 만남 커뮤니케이션",
+    "accent": "US",
+    "duration": 183,
+    "desc": "영화 〈인턴〉에서 70세 시니어 인턴 벤(로버트 드 니로)이 바쁜 스타트업 대표 줄스(앤 해서웨이)를 처음 만나는 장면입니다. 실무에서 바로 써먹을 수 있는 자연스러운 미국식 직장 회화와 완곡한 표현을 15문장으로 쉐도잉합니다.",
+    "sentences": [
+      {
+        "start": 25.6,
+        "end": 29.84,
+        "en": "It's a new senior intern program. It just started today.",
+        "ko": "새로운 시니어 인턴 프로그램이에요. 오늘 막 시작했어요.",
+        "tip": "just + 과거동사 = '방금 막 ~했다'. 미국 영어에서는 현재완료 대신 단순과거(just started)와 함께 쓰는 경우가 매우 흔합니다.",
+        "chunks": [
+          {
+            "start": 25.6,
+            "end": 26.56,
+            "en": "It's a new"
+          },
+          {
+            "start": 26.56,
+            "end": 27.84,
+            "en": "senior intern program."
+          },
+          {
+            "start": 27.84,
+            "end": 29.84,
+            "en": "It just started today."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "senior intern",
+            "meaning": "시니어 인턴 (은퇴 후 재취업 인턴)",
+            "pos": "명사구",
+            "blank": "The company launched a ____ program to bring experienced retirees back."
+          }
+        ]
+      },
+      {
+        "start": 59.6,
+        "end": 62.48,
+        "en": "Yeah, she hates when people don't blink. It weirds her out.",
+        "ko": "네, 대표님은 사람들이 눈을 안 깜빡이는 걸 싫어해요. 소름 돋아 하거든요.",
+        "tip": "weird someone out = '~를 기분 이상하게 만들다, 오싹하거나 어색하게 하다'라는 아주 자연스러운 미국 구어체 구동사입니다.",
+        "chunks": [
+          {
+            "start": 59.6,
+            "end": 60.4,
+            "en": "Yeah, she hates when"
+          },
+          {
+            "start": 60.4,
+            "end": 60.96,
+            "en": "people don't blink."
+          },
+          {
+            "start": 60.96,
+            "end": 62.48,
+            "en": "It weirds her out."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "weird out",
+            "meaning": "기분 이상하게 만들다, 오싹하게 하다",
+            "pos": "동사구",
+            "blank": "Standing in complete silence like that really ____ me ____."
+          }
+        ]
+      },
+      {
+        "start": 75.52,
+        "end": 78.24,
+        "en": "I'm glad you also see the humor in this.",
+        "ko": "당신도 이 상황의 유머러스한 면을 알아봐 주니 다행이네요.",
+        "tip": "see the humor in ~ = '~에서 유머·재미를 찾아내다, 유쾌하게 받아들이다'. 어색한 상황을 재치 있게 풀어낼 때 좋습니다.",
+        "chunks": [
+          {
+            "start": 75.52,
+            "end": 76.32,
+            "en": "I'm glad you also"
+          },
+          {
+            "start": 76.32,
+            "end": 76.88,
+            "en": "see the humor"
+          },
+          {
+            "start": 76.88,
+            "end": 78.24,
+            "en": "in this."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "see the humor in",
+            "meaning": "~의 유머러스한 면을 이해하다, 웃어넘기다",
+            "pos": "관용구",
+            "blank": "Even when things went wrong, she managed to ____ the situation."
+          }
+        ]
+      },
+      {
+        "start": 82.72,
+        "end": 87.76,
+        "en": "I was going to say, what is a nice guy like you doing in a place like this, but Cameron gave me the drill.",
+        "ko": "당신처럼 점잖은 분이 이런 곳에 어쩐 일이냐고 물으려 했는데, 캐머런이 대충 자초지종을 설명해 줬어요.",
+        "tip": "give someone the drill = '(상황·절차·배경을) 미리 설명해 주다, 브리핑하다'. what is someone like you doing in a place like this?는 '어쩌다 이런 곳에 오셨어요?'라는 관용 농담입니다.",
+        "chunks": [
+          {
+            "start": 82.72,
+            "end": 83.04,
+            "en": "I was"
+          },
+          {
+            "start": 83.04,
+            "end": 83.52,
+            "en": "going to say,"
+          },
+          {
+            "start": 83.52,
+            "end": 84.24,
+            "en": "what is a nice"
+          },
+          {
+            "start": 84.24,
+            "end": 84.96,
+            "en": "guy like you doing"
+          },
+          {
+            "start": 84.96,
+            "end": 85.44,
+            "en": "in a place"
+          },
+          {
+            "start": 85.44,
+            "end": 86.8,
+            "en": "like this, but"
+          },
+          {
+            "start": 86.8,
+            "end": 87.36,
+            "en": "Cameron gave me"
+          },
+          {
+            "start": 87.36,
+            "end": 87.76,
+            "en": "the drill."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "give someone the drill",
+            "meaning": "상황·절차를 미리 설명해 주다",
+            "pos": "관용구",
+            "blank": "Before the client call, my manager ____ me ____ on what to expect."
+          }
+        ]
+      },
+      {
+        "start": 90.4,
+        "end": 93.52,
+        "en": "I'm not going to have a lot for you to do. That's the truth.",
+        "ko": "제가 당신에게 드릴 일이 별로 없을 거예요. 그게 솔직한 사실이에요.",
+        "tip": "have a lot for someone to do = '누군가에게 시킬 일이 많다'. 부정문으로 쓰여 '드릴 업무가 마땅치 않다'는 완곡한 표현이 됩니다.",
+        "chunks": [
+          {
+            "start": 90.4,
+            "end": 90.88,
+            "en": "I'm not going"
+          },
+          {
+            "start": 90.88,
+            "end": 91.2,
+            "en": "to have a lot"
+          },
+          {
+            "start": 91.2,
+            "end": 92.4,
+            "en": "for you to do."
+          },
+          {
+            "start": 92.4,
+            "end": 93.52,
+            "en": "That's the truth."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "that's the truth",
+            "meaning": "그게 사실이다, 솔직히 그렇다",
+            "pos": "관용구",
+            "blank": "It won't be easy at first, and ____."
+          }
+        ]
+      },
+      {
+        "start": 93.52,
+        "end": 98.88,
+        "en": "And you being assigned to me is kind of just for me to set an example for the rest of the team.",
+        "ko": "그리고 당신이 저에게 배정된 건 그냥 제가 다른 팀원들에게 본보기를 보이도록 하려는 측면이 커요.",
+        "tip": "be assigned to ~ = '~에게 배정되다'. set an example for ~ = '~에게 본보기가 되다, 모범을 보이다'. 동명사 의미상 주어(you being assigned) 구조를 익혀 두세요.",
+        "chunks": [
+          {
+            "start": 93.52,
+            "end": 94.48,
+            "en": "And you being assigned"
+          },
+          {
+            "start": 94.48,
+            "end": 94.88,
+            "en": "to me"
+          },
+          {
+            "start": 94.88,
+            "end": 96.32,
+            "en": "is kind of just"
+          },
+          {
+            "start": 96.32,
+            "end": 96.88,
+            "en": "for me"
+          },
+          {
+            "start": 96.88,
+            "end": 97.6,
+            "en": "to set an example"
+          },
+          {
+            "start": 97.6,
+            "end": 98.0,
+            "en": "for the rest of"
+          },
+          {
+            "start": 98.0,
+            "end": 98.88,
+            "en": "the team."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "be assigned to",
+            "meaning": "~에게 배정되다, 배치되다",
+            "pos": "동사구",
+            "blank": "Each new hire will ____ a mentor during their first month."
+          },
+          {
+            "expr": "set an example",
+            "meaning": "본보기를 보이다, 모범이 되다",
+            "pos": "관용구",
+            "blank": "Leaders should ____ for punctuality and clear communication."
+          }
+        ]
+      },
+      {
+        "start": 98.88,
+        "end": 103.6,
+        "en": "If you ask me, I think that you'd be much better off working in creative or marketing.",
+        "ko": "제 생각에는 크리에이티브 팀이나 마케팅 팀에서 일하시는 편이 훨씬 더 나을 것 같아요.",
+        "tip": "If you ask me = '제 의견을 말씀드리자면, 제가 보기엔'. be better off + -ing = '~하는 편이 훨씬 더 낫다'는 조언·제안 핵심 구문입니다.",
+        "chunks": [
+          {
+            "start": 98.88,
+            "end": 100.64,
+            "en": "If you ask me,"
+          },
+          {
+            "start": 100.64,
+            "end": 101.44,
+            "en": "I think that you'd"
+          },
+          {
+            "start": 101.44,
+            "end": 102.16,
+            "en": "be much better off"
+          },
+          {
+            "start": 102.16,
+            "end": 102.64,
+            "en": "working in creative"
+          },
+          {
+            "start": 102.64,
+            "end": 103.6,
+            "en": "or marketing."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "be better off",
+            "meaning": "~하는 편이 더 낫다, 더 형편이 좋다",
+            "pos": "관용구",
+            "blank": "With traffic this heavy, we would ____ taking the subway."
+          }
+        ]
+      },
+      {
+        "start": 103.6,
+        "end": 106.24,
+        "en": "It's a little bit slower pace, maybe a little bit easier to grasp.",
+        "ko": "업무 속도도 조금 더 여유롭고, 아마 파악하기도 좀 더 쉬울 거예요.",
+        "tip": "slower pace = '조금 더 느린 속도·템포'. easier to grasp = '이해하기(파악하기) 더 쉬운'. grasp는 손으로 '꽉 잡다'뿐 아니라 개념을 '이해하다'라는 뜻으로 자주 씁니다.",
+        "chunks": [
+          {
+            "start": 103.6,
+            "end": 104.08,
+            "en": "It's a little bit"
+          },
+          {
+            "start": 104.08,
+            "end": 104.72,
+            "en": "slower pace,"
+          },
+          {
+            "start": 104.72,
+            "end": 105.28,
+            "en": "maybe a little bit"
+          },
+          {
+            "start": 105.28,
+            "end": 106.24,
+            "en": "easier to grasp."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "grasp",
+            "meaning": "(개념·상황을) 이해하다, 파악하다",
+            "pos": "동사",
+            "blank": "With a quick visual diagram, the core concept becomes much easier to ____."
+          }
+        ]
+      },
+      {
+        "start": 106.24,
+        "end": 108.56,
+        "en": "If you requested to transfer, we can make that happen.",
+        "ko": "부서 이동을 요청하시면 그렇게 되도록 해 드릴 수 있어요.",
+        "tip": "request to transfer = '부서 이동(전보)을 요청하다'. make that happen = '그 일이 성사되도록 하다, 실현하다'.",
+        "chunks": [
+          {
+            "start": 106.24,
+            "end": 107.04,
+            "en": "If you requested"
+          },
+          {
+            "start": 107.04,
+            "end": 107.44,
+            "en": "to transfer,"
+          },
+          {
+            "start": 107.44,
+            "end": 107.76,
+            "en": "we can make"
+          },
+          {
+            "start": 107.76,
+            "end": 108.56,
+            "en": "that happen."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "make that happen",
+            "meaning": "그렇게 되도록 하다, 성사시키다",
+            "pos": "관용구",
+            "blank": "If everyone agrees on the new timeline, we can definitely ____."
+          }
+        ]
+      },
+      {
+        "start": 108.56,
+        "end": 114.56,
+        "en": "If that's what you prefer, you'll be happier. Believe me, I am not so fun to work for.",
+        "ko": "원하시는 게 그쪽이라면 훨씬 더 만족하실 거예요. 믿으셔도 돼요, 저는 같이 일하기 그리 유쾌한 상사가 아니거든요.",
+        "tip": "not so fun to work for = '함께 일하기 그다지 즐겁지 않은(까다로운) 상사'. 문장 끝 전치사 for가 앞의 I(상사)와 연결됩니다.",
+        "chunks": [
+          {
+            "start": 108.56,
+            "end": 109.44,
+            "en": "If that's what"
+          },
+          {
+            "start": 109.44,
+            "end": 110.48,
+            "en": "you prefer,"
+          },
+          {
+            "start": 110.48,
+            "end": 111.2,
+            "en": "you'll be happier."
+          },
+          {
+            "start": 111.2,
+            "end": 112.8,
+            "en": "Believe me, I am"
+          },
+          {
+            "start": 112.8,
+            "end": 113.36,
+            "en": "not so fun"
+          },
+          {
+            "start": 113.36,
+            "end": 114.56,
+            "en": "to work for."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "work for",
+            "meaning": "(상사·회사) 밑에서 일하다",
+            "pos": "동사구",
+            "blank": "She is demanding, yet everyone says she is inspiring to ____."
+          }
+        ]
+      },
+      {
+        "start": 114.56,
+        "end": 120.32,
+        "en": "That's what I gather. I can get along with anyone and I'm here to learn about your world, give help where I can.",
+        "ko": "저도 그렇게 들었어요. 하지만 전 누구와도 잘 어울릴 수 있고, 이곳의 일하는 방식을 배우고 도울 수 있는 부분에서 돕기 위해 왔습니다.",
+        "tip": "That's what I gather = '제가 파악하기로도 그래요, 대충 그렇게 들었어요'. get along with ~ = '~와 원만하게 잘 지내다'.",
+        "chunks": [
+          {
+            "start": 114.56,
+            "end": 115.92,
+            "en": "That's what I gather."
+          },
+          {
+            "start": 115.92,
+            "end": 116.88,
+            "en": "I can get along"
+          },
+          {
+            "start": 116.88,
+            "end": 117.76,
+            "en": "with anyone and I'm"
+          },
+          {
+            "start": 117.76,
+            "end": 118.4,
+            "en": "here to learn about"
+          },
+          {
+            "start": 118.4,
+            "end": 119.04,
+            "en": "your world,"
+          },
+          {
+            "start": 119.04,
+            "end": 119.44,
+            "en": "give help"
+          },
+          {
+            "start": 119.44,
+            "end": 120.32,
+            "en": "where I can."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "that's what I gather",
+            "meaning": "내가 알기로도 그렇다, 그렇게 파악했다",
+            "pos": "관용구",
+            "blank": "The new policy takes effect next Monday—at least ____."
+          },
+          {
+            "expr": "get along with",
+            "meaning": "~와 잘 지내다, 원만하게 어울리다",
+            "pos": "동사구",
+            "blank": "Being flexible makes it much easier to ____ different coworkers."
+          }
+        ]
+      },
+      {
+        "start": 128.56,
+        "end": 131.44,
+        "en": "Okay, well, then looks like you're stuck with me.",
+        "ko": "알겠어요, 그럼 이제 어쩔 수 없이 저랑 같이 일하셔야겠네요.",
+        "tip": "be stuck with ~ = '피할 수 없이 ~를 떠맡게 되다, ~와 함께하게 되다'. 가볍고 위트 있는 구어체로 자주 쓰입니다.",
+        "chunks": [
+          {
+            "start": 128.56,
+            "end": 130.0,
+            "en": "Okay, well, then"
+          },
+          {
+            "start": 130.0,
+            "end": 130.48,
+            "en": "looks like you're"
+          },
+          {
+            "start": 130.48,
+            "end": 131.44,
+            "en": "stuck with me."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "be stuck with",
+            "meaning": "어쩔 수 없이 ~를 맡게 되다, ~와 함께하다",
+            "pos": "동사구",
+            "blank": "Since the flight was canceled, we seem to ____ this layover until morning."
+          }
+        ]
+      },
+      {
+        "start": 134.0,
+        "end": 136.96,
+        "en": "I will email you when I have something for you to do.",
+        "ko": "드릴 일이 생기면 제가 이메일로 연락드리겠습니다.",
+        "tip": "something for you to do = '당신이 할 어떤 일'. have + 목적어 + to부정사 어순을 한 덩어리로 입에 붙이기 좋습니다.",
+        "chunks": [
+          {
+            "start": 134.0,
+            "end": 135.44,
+            "en": "I will email you"
+          },
+          {
+            "start": 135.44,
+            "end": 136.08,
+            "en": "when I have something"
+          },
+          {
+            "start": 136.08,
+            "end": 136.96,
+            "en": "for you to do."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "something to do",
+            "meaning": "할 일, 처리할 업무",
+            "pos": "명사구",
+            "blank": "Just let me know whenever you have ____ that might take work off your plate."
+          }
+        ]
+      },
+      {
+        "start": 136.96,
+        "end": 139.76,
+        "en": "Or I could just stop by a few times a day, check in.",
+        "ko": "아니면 제가 하루에 몇 번씩 잠시 들러서 확인해 볼 수도 있고요.",
+        "tip": "stop by = '잠깐 들르다'. check in = '(안부나 진행 상황을 확인하려) 연락하거나 들르다'. 두 구동사를 쉼표로 자연스럽게 이어 말합니다.",
+        "chunks": [
+          {
+            "start": 136.96,
+            "end": 137.6,
+            "en": "Or I could just"
+          },
+          {
+            "start": 137.6,
+            "end": 138.32,
+            "en": "stop by a few"
+          },
+          {
+            "start": 138.32,
+            "end": 139.12,
+            "en": "times a day,"
+          },
+          {
+            "start": 139.12,
+            "end": 139.76,
+            "en": "check in."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "stop by",
+            "meaning": "잠깐 들르다",
+            "pos": "동사구",
+            "blank": "I'll ____ your desk later this afternoon to drop off the notes."
+          },
+          {
+            "expr": "check in",
+            "meaning": "진행 상황을 확인하다, 안부를 묻다",
+            "pos": "동사구",
+            "blank": "Feel free to ____ anytime if you run into questions."
+          }
+        ]
+      },
+      {
+        "start": 157.92,
+        "end": 163.52,
+        "en": "Well, I think we did it in less than two minutes. I'll wait to hear from you.",
+        "ko": "자, 2분도 안 돼서 미팅을 마쳤네요. 연락 기다리겠습니다.",
+        "tip": "in less than ~ = '~도 안 되는 시간 만에'. hear from someone = '~로부터 연락(소식)을 받다'. 미팅을 깔끔하게 마무리할 때 자주 쓰는 표현입니다.",
+        "chunks": [
+          {
+            "start": 157.92,
+            "end": 158.72,
+            "en": "Well, I think"
+          },
+          {
+            "start": 158.72,
+            "end": 159.2,
+            "en": "we did it"
+          },
+          {
+            "start": 159.2,
+            "end": 159.68,
+            "en": "in less than"
+          },
+          {
+            "start": 159.68,
+            "end": 161.44,
+            "en": "two minutes."
+          },
+          {
+            "start": 161.44,
+            "end": 162.0,
+            "en": "I'll wait to"
+          },
+          {
+            "start": 162.0,
+            "end": 163.52,
+            "en": "hear from you."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "hear from",
+            "meaning": "~로부터 연락을 받다",
+            "pos": "동사구",
+            "blank": "Thanks for your time today—I look forward to ____ing ____ you soon."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "ali-abdaal-procrastination-diaries",
     "date": "2026-12-27",
     "videoId": "jiVtqSXNZFg",
