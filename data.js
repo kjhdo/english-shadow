@@ -3,6 +3,608 @@
    accent: US(미국식) / UK(영국식) — 홈 필터와 발음 체크 언어(en-US / en-GB)에 쓰입니다. */
 window.VIDEOS = [
   {
+    "id": "yes-prime-minister-papers",
+    "date": "2026-12-29",
+    "videoId": "DGscoaUWW2M",
+    "title": "예스, 프라임 미니스터: 영국 총리의 언론 풍자 명장면",
+    "channel": "BBC Studios · Yes, Prime Minister",
+    "level": "중상급",
+    "topic": "드라마/시트콤 · 영국식 정통 풍자와 언론·정치 대화",
+    "accent": "UK",
+    "duration": 109,
+    "desc": "BBC의 전설적인 정치 풍자 시트콤 〈예스, 프라임 미니스터〉에서 짐 해커 총리와 험프리 경이 신문 독자층을 빗대어 촌철살인 유머를 주고받는 명장면입니다. 배경음악 없이 또렷한 정통 영국식 RP 발음과 고급 어휘·구문을 15문장으로 쉐도잉합니다.",
+    "sentences": [
+      {
+        "start": 1.14,
+        "end": 5.38,
+        "en": "I suppose the origin of this criticism is this rumor about another big scandal in the city.",
+        "ko": "아마 이번 비판의 발단은 금융가에서 또다시 큰 스캔들이 터졌다는 이 소문 때문이겠지요.",
+        "tip": "I suppose ~ = '내 생각엔 ~인 것 같다, 아마 ~일 것이다'. 영국 영어에서 완곡하게 추측을 꺼낼 때 자주 씁니다. the origin of ~ = '~의 발단, 기원'.",
+        "chunks": [
+          {
+            "start": 1.14,
+            "end": 2.14,
+            "en": "I suppose the origin"
+          },
+          {
+            "start": 2.14,
+            "end": 2.98,
+            "en": "of this criticism"
+          },
+          {
+            "start": 2.98,
+            "end": 3.7,
+            "en": "is this rumor"
+          },
+          {
+            "start": 3.7,
+            "end": 4.78,
+            "en": "about another big scandal"
+          },
+          {
+            "start": 4.78,
+            "end": 5.38,
+            "en": "in the city."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "origin",
+            "meaning": "기원, 발단",
+            "pos": "명사",
+            "blank": "Historians are still debating the exact ____ of that tradition."
+          },
+          {
+            "expr": "criticism",
+            "meaning": "비판, 비난",
+            "pos": "명사",
+            "blank": "The new policy drew sharp ____ from local business owners."
+          }
+        ]
+      },
+      {
+        "start": 8.38,
+        "end": 13.5,
+        "en": "Oh, Humphrey, I've decided to respond to all this criticism about a scandal in the city.",
+        "ko": "아, 험프리, 금융가 스캔들에 대한 이 모든 비판에 내가 직접 대응하기로 결심했네.",
+        "tip": "respond to ~ = '~에 대응하다, 응답하다'. decide to + 동사원형은 '~하기로 결심하다'로, 영국식 억양에서는 decided의 강세 모음(/aɪ/)을 또렷하게 살려 줍니다.",
+        "chunks": [
+          {
+            "start": 8.38,
+            "end": 9.38,
+            "en": "Oh, Humphrey,"
+          },
+          {
+            "start": 9.38,
+            "end": 10.5,
+            "en": "I've decided to respond"
+          },
+          {
+            "start": 10.5,
+            "end": 11.5,
+            "en": "to all this criticism"
+          },
+          {
+            "start": 11.5,
+            "end": 12.3,
+            "en": "about a scandal"
+          },
+          {
+            "start": 12.3,
+            "end": 13.5,
+            "en": "in the city."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "respond to",
+            "meaning": "~에 대응하다, 반응하다",
+            "pos": "동사구",
+            "blank": "The spokesperson promised to ____ reporters' questions later today."
+          }
+        ]
+      },
+      {
+        "start": 28.34,
+        "end": 32.46,
+        "en": "And for how long, may I ask, did you weigh the pros and cons of this decision?",
+        "ko": "실례지만 이 결정의 장단점을 대체 얼마나 오랫동안 저울질해 보셨습니까?",
+        "tip": "may I ask = '여쭤봐도 될까요' (비꼬거나 정중히 따져 물을 때 삽입). weigh the pros and cons = '장단점을 따져 보다, 저울질하다'.",
+        "chunks": [
+          {
+            "start": 28.34,
+            "end": 29.1,
+            "en": "And for how long,"
+          },
+          {
+            "start": 29.1,
+            "end": 29.78,
+            "en": "may I ask,"
+          },
+          {
+            "start": 29.78,
+            "end": 30.34,
+            "en": "did you weigh the"
+          },
+          {
+            "start": 30.34,
+            "end": 31.62,
+            "en": "pros and cons"
+          },
+          {
+            "start": 31.62,
+            "end": 32.46,
+            "en": "of this decision?"
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "weigh the pros and cons",
+            "meaning": "장단점을 저울질하다, 득실을 따지다",
+            "pos": "관용구",
+            "blank": "Before signing the contract, we need to ____ carefully."
+          }
+        ]
+      },
+      {
+        "start": 35.14,
+        "end": 38.86,
+        "en": "Prime Minister, if I may say, I think you worry too much about what the papers say.",
+        "ko": "총리님, 제 말씀을 드리자면 신문이 뭐라 하는지에 너무 지나치게 신경 쓰시는 것 같습니다.",
+        "tip": "if I may say = '제가 한 말씀 올리자면' (격식 있는 반대·조언의 서두). the papers는 영국에서 '신문들(언론)'을 뜻하는 흔한 표현입니다.",
+        "chunks": [
+          {
+            "start": 35.14,
+            "end": 35.54,
+            "en": "Prime Minister,"
+          },
+          {
+            "start": 35.54,
+            "end": 36.14,
+            "en": "if I may say,"
+          },
+          {
+            "start": 36.14,
+            "end": 37.02,
+            "en": "I think you worry"
+          },
+          {
+            "start": 37.02,
+            "end": 37.5,
+            "en": "too much about what"
+          },
+          {
+            "start": 37.5,
+            "end": 38.86,
+            "en": "the papers say."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "if I may say",
+            "meaning": "제가 감히 말씀드리자면",
+            "pos": "관용구",
+            "blank": "____, that timeline looks far too optimistic for a team of three."
+          }
+        ]
+      },
+      {
+        "start": 38.86,
+        "end": 41.54,
+        "en": "Only a civil servant could have made that remark, Bernard.",
+        "ko": "공무원이나 돼야 그런 말을 할 수 있는 걸세, 버나드.",
+        "tip": "civil servant = '공무원, 행정 관료'. could have p.p. = '~했을 리가 있다 / ~만이 할 수 있는 일이다'라는 과거 추측·평가 조동사 구문입니다.",
+        "chunks": [
+          {
+            "start": 38.86,
+            "end": 39.62,
+            "en": "Only a civil servant"
+          },
+          {
+            "start": 39.62,
+            "end": 40.18,
+            "en": "could have made"
+          },
+          {
+            "start": 40.18,
+            "end": 41.54,
+            "en": "that remark, Bernard."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "civil servant",
+            "meaning": "공무원, 정부 관료",
+            "pos": "명사구",
+            "blank": "She spent thirty years working as a senior ____ in London."
+          },
+          {
+            "expr": "make a remark",
+            "meaning": "발언하다, 한마디 하다",
+            "pos": "동사구",
+            "blank": "Nobody expected him to ____ that ____ during the budget meeting."
+          }
+        ]
+      },
+      {
+        "start": 41.54,
+        "end": 45.34,
+        "en": "I have to worry about them, particularly with the party conference coming up.",
+        "ko": "신경 안 쓸 수가 없네, 특히 당 대회가 코앞으로 다가온 마당에 말이지.",
+        "tip": "with + 명사 + -ing = '~가 …하는 상황에서' (부대상황 구문). come up = '(행사·일정 등이) 다가오다'.",
+        "chunks": [
+          {
+            "start": 41.54,
+            "end": 42.3,
+            "en": "I have to worry"
+          },
+          {
+            "start": 42.3,
+            "end": 43.3,
+            "en": "about them, particularly"
+          },
+          {
+            "start": 43.3,
+            "end": 44.34,
+            "en": "with the party conference"
+          },
+          {
+            "start": 44.34,
+            "end": 45.34,
+            "en": "coming up."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "come up",
+            "meaning": "(일정·행사가) 다가오다, 곧 열리다",
+            "pos": "동사구",
+            "blank": "We need to finish the slides with the quarterly review ____ next week."
+          }
+        ]
+      },
+      {
+        "start": 55.62,
+        "end": 60.5,
+        "en": "The only way to understand the press is to remember that they pander to their readers' prejudices.",
+        "ko": "언론을 이해하는 유일한 방법은, 그들이 독자들의 편견에 영합한다는 사실을 기억하는 것입니다.",
+        "tip": "pander to ~ = '(남의 비위·편견·저급한 취향 등에) 영합하다, 아부하다'. prejudice = '편견, 선입견'.",
+        "chunks": [
+          {
+            "start": 55.62,
+            "end": 56.26,
+            "en": "The only way to"
+          },
+          {
+            "start": 56.26,
+            "end": 57.74,
+            "en": "understand the press is"
+          },
+          {
+            "start": 57.74,
+            "end": 58.34,
+            "en": "to remember that"
+          },
+          {
+            "start": 58.34,
+            "end": 59.3,
+            "en": "they pander to"
+          },
+          {
+            "start": 59.3,
+            "end": 60.5,
+            "en": "their readers' prejudices."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "pander to",
+            "meaning": "~의 구미·편견에 영합하다",
+            "pos": "동사구",
+            "blank": "Critics accused the network of trying to ____ public fears for ratings."
+          },
+          {
+            "expr": "prejudice",
+            "meaning": "편견, 선입견",
+            "pos": "명사",
+            "blank": "Travel often helps challenge our deepest cultural ____s."
+          }
+        ]
+      },
+      {
+        "start": 60.5,
+        "end": 64.1,
+        "en": "Don't tell me about the press. I know exactly who reads the papers.",
+        "ko": "내게 언론 이야기 따윈 하지 말게. 누가 신문을 읽는지 내가 정확히 아니까.",
+        "tip": "Don't tell me about ~ = '나한테 ~에 대해 훈수 두지 마, 내가 누구보다 잘 알아'. I know exactly who ~ = '누가 ~하는지 정확히 안다'.",
+        "chunks": [
+          {
+            "start": 60.5,
+            "end": 61.74,
+            "en": "Don't tell me about"
+          },
+          {
+            "start": 61.74,
+            "end": 62.54,
+            "en": "the press. I know"
+          },
+          {
+            "start": 62.54,
+            "end": 62.98,
+            "en": "exactly who reads"
+          },
+          {
+            "start": 62.98,
+            "end": 64.1,
+            "en": "the papers."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "the press",
+            "meaning": "언론, 신문·기자단",
+            "pos": "명사구",
+            "blank": "The committee refused to release a statement to ____."
+          }
+        ]
+      },
+      {
+        "start": 64.1,
+        "end": 67.02,
+        "en": "The Daily Mirror is read by people who think they run the country.",
+        "ko": "데일리 미러는 자기들이 나라를 굴린다고 착각하는 사람들이 읽는 신문이지.",
+        "tip": "is read by ~ = '~에 의해 읽힌다' (수동태). run the country = '나라를 운영하다, 통치하다'. 여기서부터 신문별 풍자 대사가 리듬감 있게 이어집니다.",
+        "chunks": [
+          {
+            "start": 64.1,
+            "end": 64.94,
+            "en": "The Daily Mirror is"
+          },
+          {
+            "start": 64.94,
+            "end": 65.66,
+            "en": "read by people who"
+          },
+          {
+            "start": 65.66,
+            "end": 65.94,
+            "en": "think they"
+          },
+          {
+            "start": 65.94,
+            "end": 67.02,
+            "en": "run the country."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "run the country",
+            "meaning": "나라를 운영하다, 국정을 이끌다",
+            "pos": "동사구",
+            "blank": "Voters want leaders who can ____ responsibly and transparently."
+          }
+        ]
+      },
+      {
+        "start": 67.02,
+        "end": 71.18,
+        "en": "The Guardian is read by people who think they ought to run the country.",
+        "ko": "가디언은 자기들이 나라를 이끌어야 마땅하다고 여기는 사람들이 읽지.",
+        "tip": "ought to + 동사원형 = '~해야 한다, ~하는 게 마땅하다' (should보다 도덕적·당위적 뉘앙스가 강한 영국식 조동사).",
+        "chunks": [
+          {
+            "start": 67.02,
+            "end": 67.74,
+            "en": "The Guardian is"
+          },
+          {
+            "start": 67.74,
+            "end": 68.42,
+            "en": "read by people who"
+          },
+          {
+            "start": 68.42,
+            "end": 69.02,
+            "en": "think they ought to"
+          },
+          {
+            "start": 69.02,
+            "end": 71.18,
+            "en": "run the country."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "ought to",
+            "meaning": "~해야 한다, ~하는 것이 당연하다",
+            "pos": "조동사",
+            "blank": "We really ____ double-check the figures before sending out the report."
+          }
+        ]
+      },
+      {
+        "start": 71.18,
+        "end": 74.66,
+        "en": "The Times is read by the people who actually do run the country.",
+        "ko": "타임스는 실제로 이 나라를 움직이는 사람들이 읽는 신문이고.",
+        "tip": "actually do run = '실제로 정말 운영한다'. 일반동사 앞에 조동사 do를 넣어 앞 문장들(think they run)과 대조하며 강하게 강조합니다.",
+        "chunks": [
+          {
+            "start": 71.18,
+            "end": 71.9,
+            "en": "The Times is"
+          },
+          {
+            "start": 71.9,
+            "end": 72.62,
+            "en": "read by the people"
+          },
+          {
+            "start": 72.62,
+            "end": 73.14,
+            "en": "who actually do"
+          },
+          {
+            "start": 73.14,
+            "end": 74.66,
+            "en": "run the country."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "actually",
+            "meaning": "실제로, 사실은",
+            "pos": "부사",
+            "blank": "Despite the rumor, very few members ____ attended the private dinner."
+          }
+        ]
+      },
+      {
+        "start": 74.66,
+        "end": 78.6,
+        "en": "The Daily Mail is read by the wives of the people who run the country.",
+        "ko": "데일리 메일은 이 나라를 움직이는 사람들의 아내들이 읽지.",
+        "tip": "the wives of the people who ~ = '~하는 사람들의 아내들'. 관계대명사절이 뒤에서 수식할 때 의미 덩어리별로 끊어 읽으면 자연스럽습니다.",
+        "chunks": [
+          {
+            "start": 74.66,
+            "end": 75.46,
+            "en": "The Daily Mail is"
+          },
+          {
+            "start": 75.46,
+            "end": 76.38,
+            "en": "read by the wives"
+          },
+          {
+            "start": 76.38,
+            "end": 77.06,
+            "en": "of the people who"
+          },
+          {
+            "start": 77.06,
+            "end": 78.6,
+            "en": "run the country."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "read by",
+            "meaning": "~에게 읽히다, ~가 구독하다",
+            "pos": "동사구",
+            "blank": "That financial newsletter is widely ____ institutional investors."
+          }
+        ]
+      },
+      {
+        "start": 78.6,
+        "end": 82.78,
+        "en": "The Financial Times is read by people who own the country.",
+        "ko": "파이낸셜 타임스는 이 나라를 소유한 사람들이 읽는 신문이지.",
+        "tip": "run(운영하다)에서 own(소유하다)으로 단어 하나만 바꿔 자본가의 영향력을 꼬집는 영국식 블랙 유머입니다. own에 강한 강세를 둡니다.",
+        "chunks": [
+          {
+            "start": 78.6,
+            "end": 79.78,
+            "en": "The Financial Times is"
+          },
+          {
+            "start": 79.78,
+            "end": 80.78,
+            "en": "read by people who"
+          },
+          {
+            "start": 80.78,
+            "end": 82.78,
+            "en": "own the country."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "own",
+            "meaning": "소유하다, 보유하다",
+            "pos": "동사",
+            "blank": "A handful of tech giants now ____ most of the major platforms."
+          }
+        ]
+      },
+      {
+        "start": 82.78,
+        "end": 88.14,
+        "en": "The Morning Star is read by people who think the country ought to be run by another country.",
+        "ko": "모닝 스타는 이 나라가 다른 나라의 지배를 받아야 한다고 생각하는 사람들이 읽고.",
+        "tip": "ought to be run by ~ = '~에 의해 운영(지배)되어야 한다' (조동사 + 수동태). 당시 냉전 시대 소련을 풍자한 대사입니다.",
+        "chunks": [
+          {
+            "start": 82.78,
+            "end": 83.78,
+            "en": "The Morning Star is"
+          },
+          {
+            "start": 83.78,
+            "end": 84.58,
+            "en": "read by people who"
+          },
+          {
+            "start": 84.58,
+            "end": 85.14,
+            "en": "think the country ought"
+          },
+          {
+            "start": 85.14,
+            "end": 85.62,
+            "en": "to be run by"
+          },
+          {
+            "start": 85.62,
+            "end": 88.14,
+            "en": "another country."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "be run by",
+            "meaning": "~에 의해 운영되다, 경영되다",
+            "pos": "동사구",
+            "blank": "The local museum used to ____ volunteers before the city took over."
+          }
+        ]
+      },
+      {
+        "start": 88.14,
+        "end": 93.38,
+        "en": "And the Daily Telegraph is read by people who think it is.",
+        "ko": "그리고 데일리 텔레그래프는 이미 그렇다고 생각하는 사람들이 읽지.",
+        "tip": "who think it is = '이미 (다른 나라에 의해 운영되고) 있다고 생각하는 사람들'. 대동사 is가 앞 문장의 (run by another country)를 통째로 받으며 유머를 완성합니다.",
+        "chunks": [
+          {
+            "start": 88.14,
+            "end": 89.3,
+            "en": "And the Daily Telegraph"
+          },
+          {
+            "start": 89.3,
+            "end": 89.98,
+            "en": "is read by people"
+          },
+          {
+            "start": 89.98,
+            "end": 93.38,
+            "en": "who think it is."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "think it is",
+            "meaning": "그렇다고 생각하다 (앞 내용을 받는 대동사 표현)",
+            "pos": "관용구",
+            "blank": "Is the system actually secure? Well, the engineers certainly ____."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "the-intern-first-meeting",
     "date": "2026-12-28",
     "videoId": "FyBh3iPwSZE",
