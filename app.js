@@ -126,6 +126,7 @@ window.addEventListener("unhandledrejection", function (e) {
   /* ---------------- 상태 ---------------- */
   const S = {
     accent: "all",
+    pastExtra: 0,
     video: null,
     idx: 0,
     revealed: false,
@@ -194,6 +195,9 @@ window.addEventListener("unhandledrejection", function (e) {
     return t;
   }
 
+  const PAST_DEFAULT = 6;
+  const PAST_STEP = 10;
+
   function renderHome() {
     const pick = todayPick();
     const done = pick ? doneCount(pick) : 0;
@@ -228,6 +232,7 @@ window.addEventListener("unhandledrejection", function (e) {
 
     const pastList = $("pastList");
     pastList.innerHTML = "";
+    const pastMore = $("pastMore");
     if (!past.length) {
       const p = document.createElement("p");
       p.className = "empty-note";
@@ -235,8 +240,49 @@ window.addEventListener("unhandledrejection", function (e) {
         ? "영국식 클립이 더 없어요. ＋ 버튼으로 영상과 자막을 직접 추가할 수 있습니다."
         : "미국식 클립이 더 없어요. ＋ 버튼으로 영상과 자막을 직접 추가할 수 있습니다.";
       pastList.appendChild(p);
+      if (pastMore) {
+        pastMore.innerHTML = "";
+        pastMore.classList.add("hidden");
+      }
     } else {
-      past.forEach((v) => pastList.appendChild(videoCard(v, false)));
+      const unseen = past.filter((v) => !v.sentences.length || doneCount(v) < v.sentences.length);
+      const completed = past.filter((v) => v.sentences.length > 0 && doneCount(v) >= v.sentences.length);
+      const ordered = unseen.concat(completed);
+      const baseCount = Math.max(PAST_DEFAULT, unseen.length);
+      const limit = Math.min(ordered.length, baseCount + S.pastExtra);
+      ordered.slice(0, limit).forEach((v) => pastList.appendChild(videoCard(v, false)));
+
+      if (pastMore) {
+        const remaining = ordered.length - limit;
+        pastMore.innerHTML = "";
+        if (remaining <= 0 && S.pastExtra === 0) {
+          pastMore.classList.add("hidden");
+        } else {
+          pastMore.classList.remove("hidden");
+          if (remaining > 0) {
+            const moreBtn = document.createElement("button");
+            moreBtn.type = "button";
+            moreBtn.className = "wide-btn";
+            moreBtn.textContent = "더 보기 (" + remaining + "개 남음)";
+            moreBtn.addEventListener("click", () => {
+              S.pastExtra += PAST_STEP;
+              renderHome();
+            });
+            pastMore.appendChild(moreBtn);
+          }
+          if (S.pastExtra > 0) {
+            const foldBtn = document.createElement("button");
+            foldBtn.type = "button";
+            foldBtn.className = "wide-btn";
+            foldBtn.textContent = "접기";
+            foldBtn.addEventListener("click", () => {
+              S.pastExtra = 0;
+              renderHome();
+            });
+            pastMore.appendChild(foldBtn);
+          }
+        }
+      }
     }
 
     const mine = userVideos();
@@ -1934,6 +1980,7 @@ window.addEventListener("unhandledrejection", function (e) {
     Array.from(document.querySelectorAll(".accent-chip")).forEach((chip) => {
       chip.addEventListener("click", () => {
         S.accent = chip.dataset.accent || "all";
+        S.pastExtra = 0;
         document.querySelectorAll(".accent-chip").forEach((c) => c.classList.toggle("on", c === chip));
         renderHome();
       });
