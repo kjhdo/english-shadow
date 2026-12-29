@@ -3,6 +3,659 @@
    accent: US(미국식) / UK(영국식) — 홈 필터와 발음 체크 언어(en-US / en-GB)에 쓰입니다. */
 window.VIDEOS = [
   {
+    "id": "anne-hathaway-vogue-7-questions",
+    "date": "2026-12-30",
+    "videoId": "CP9POk-vJCY",
+    "title": "Anne Hathaway: 여행, 후회, 그리고 자신감에 대한 7가지 질문",
+    "channel": "Vogue",
+    "level": "중상급",
+    "topic": "토크쇼/인터뷰 · 여행과 자기 확신에 대한 솔직한 인터뷰",
+    "accent": "US",
+    "duration": 192,
+    "desc": "보그(Vogue) 인터뷰에서 배우 앤 해서웨이가 사랑하는 여행지, 후회와 실수를 대하는 태도, 그리고 자신감의 원천인 감사함에 대해 유쾌하고 진솔하게 답하는 영상입니다. 생생한 미국식 구어체와 연결어·관용 표현이 풍부한 13문장으로 쉐도잉합니다.",
+    "sentences": [
+      {
+        "start": 6.6,
+        "end": 10.73,
+        "en": "Hey, Vogue, it's Anne Hathaway. I hear you have a few questions, so let's get to it.",
+        "ko": "안녕하세요 보그, 앤 해서웨이입니다. 질문이 몇 가지 있다고 들었는데, 바로 시작해 볼까요.",
+        "tip": "I hear ~ = '~라고 들었어요' (소식을 전해 들었을 때 현재형으로 자연스럽게 씁니다). let's get to it = '바로 본론으로 들어가자, 시작하자'.",
+        "chunks": [
+          {
+            "start": 6.6,
+            "end": 7.44,
+            "en": "Hey, Vogue,"
+          },
+          {
+            "start": 7.44,
+            "end": 8.1,
+            "en": "it's Anne Hathaway."
+          },
+          {
+            "start": 8.1,
+            "end": 8.94,
+            "en": "I hear you have"
+          },
+          {
+            "start": 8.94,
+            "end": 9.9,
+            "en": "a few questions, so"
+          },
+          {
+            "start": 9.9,
+            "end": 10.73,
+            "en": "let's get to it."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "get to it",
+            "meaning": "본론에 들어가다, 바로 시작하다",
+            "pos": "동사구",
+            "blank": "We have a packed agenda today, so let's ____ right away."
+          }
+        ]
+      },
+      {
+        "start": 12.78,
+        "end": 17.22,
+        "en": "I love going to Rome because as soon as I land I just feel joy.",
+        "ko": "저는 로마에 가는 걸 정말 좋아해요. 비행기가 착륙하자마자 그냥 기쁨이 밀려오거든요.",
+        "tip": "as soon as + 주어 + 동사 = '~하자마자'. land는 비행기가 '착륙하다'라는 뜻의 동사입니다.",
+        "chunks": [
+          {
+            "start": 12.78,
+            "end": 13.38,
+            "en": "I love"
+          },
+          {
+            "start": 13.38,
+            "end": 14.16,
+            "en": "going to Rome"
+          },
+          {
+            "start": 14.16,
+            "end": 15.66,
+            "en": "because as soon as"
+          },
+          {
+            "start": 15.66,
+            "end": 16.5,
+            "en": "I land I"
+          },
+          {
+            "start": 16.5,
+            "end": 17.22,
+            "en": "just feel joy."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "as soon as",
+            "meaning": "~하자마자 곧",
+            "pos": "접속사구",
+            "blank": "Please text me ____ you arrive at the station."
+          }
+        ]
+      },
+      {
+        "start": 22.68,
+        "end": 29.1,
+        "en": "I just look at the history of the place that you live with while you're there and I just go, \"Oh, why am I sweating anything?\"",
+        "ko": "그곳에 머무는 동안 함께 호흡하는 역사를 바라보다 보면, '아, 내가 대체 뭐 때문에 이렇게 전전긍긍하는 거지?'라는 생각이 절로 들어요.",
+        "tip": "sweat something = '(구어) ~에 대해 끙끙 앓다, 안달복달 걱정하다'. Don't sweat it(너무 걱정 마)에서 온 회화 표현입니다. go는 회화에서 say/think 대신 쓰입니다.",
+        "chunks": [
+          {
+            "start": 22.68,
+            "end": 23.94,
+            "en": "I just look"
+          },
+          {
+            "start": 23.94,
+            "end": 24.96,
+            "en": "at the history of"
+          },
+          {
+            "start": 24.96,
+            "end": 25.56,
+            "en": "the place that"
+          },
+          {
+            "start": 25.56,
+            "end": 26.16,
+            "en": "you live with"
+          },
+          {
+            "start": 26.16,
+            "end": 26.76,
+            "en": "while you're there"
+          },
+          {
+            "start": 26.76,
+            "end": 27.6,
+            "en": "and I just go,"
+          },
+          {
+            "start": 27.6,
+            "end": 28.44,
+            "en": "\"Oh, why am"
+          },
+          {
+            "start": 28.44,
+            "end": 29.1,
+            "en": "I sweating anything?\""
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "sweat",
+            "meaning": "(작은 일에) 안달하다, 전전긍긍 걱정하다",
+            "pos": "동사",
+            "blank": "Once you look at the big picture, there is no reason to ____ the small stuff."
+          }
+        ]
+      },
+      {
+        "start": 29.1,
+        "end": 35.7,
+        "en": "When I went to Ethiopia, that was completely mind-blowing. At that time in my life, I didn't know the world could be that beautiful.",
+        "ko": "에티오피아에 갔을 때는 정말 입이 떡 벌어질 정도였어요. 제 인생의 그 시점까지만 해도 세상이 그렇게 아름다울 수 있다는 걸 몰랐거든요.",
+        "tip": "mind-blowing = '정신이 번쩍 들 정도로 놀라운, 압도적인'. 부사 that + 형용사 = '그렇게나 ~한'으로 감정적 강조를 더합니다.",
+        "chunks": [
+          {
+            "start": 29.1,
+            "end": 29.64,
+            "en": "When I"
+          },
+          {
+            "start": 29.64,
+            "end": 31.2,
+            "en": "went to Ethiopia,"
+          },
+          {
+            "start": 31.2,
+            "end": 33.3,
+            "en": "that was completely mind-blowing."
+          },
+          {
+            "start": 33.3,
+            "end": 33.9,
+            "en": "At that time"
+          },
+          {
+            "start": 33.9,
+            "end": 34.26,
+            "en": "in my life,"
+          },
+          {
+            "start": 34.26,
+            "end": 34.8,
+            "en": "I didn't know the"
+          },
+          {
+            "start": 34.8,
+            "end": 35.16,
+            "en": "world could"
+          },
+          {
+            "start": 35.16,
+            "end": 35.7,
+            "en": "be that beautiful."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "mind-blowing",
+            "meaning": "압도적으로 놀라운, 충격적일 만큼 멋진",
+            "pos": "형용사",
+            "blank": "Seeing the aurora across the night sky was an utterly ____ experience."
+          }
+        ]
+      },
+      {
+        "start": 35.7,
+        "end": 41.22,
+        "en": "Recently I went to Kyoto. I just felt poetry everywhere I went. I felt very peaceful. I was there, there was no rushing.",
+        "ko": "최근에는 교토에 다녀왔어요. 가는 곳마다 시적인 정취가 느껴졌고, 마음이 무척 평화로웠죠. 그곳에 있는 동안엔 서두름이 전혀 없었어요.",
+        "tip": "everywhere I went = '내가 가는 곳마다'. there was no rushing = '서두르는 분위기가 전혀 없었다'. 짧은 호흡 문장들을 리듬감 있게 이어 붙이는 구어체 패턴입니다.",
+        "chunks": [
+          {
+            "start": 35.7,
+            "end": 36.6,
+            "en": "Recently I"
+          },
+          {
+            "start": 36.6,
+            "end": 37.32,
+            "en": "went to Kyoto."
+          },
+          {
+            "start": 37.32,
+            "end": 37.92,
+            "en": "I just felt"
+          },
+          {
+            "start": 37.92,
+            "end": 38.88,
+            "en": "poetry everywhere I went."
+          },
+          {
+            "start": 38.88,
+            "end": 39.78,
+            "en": "I felt very peaceful."
+          },
+          {
+            "start": 39.78,
+            "end": 40.44,
+            "en": "I was there,"
+          },
+          {
+            "start": 40.44,
+            "end": 41.22,
+            "en": "there was no rushing."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "no rushing",
+            "meaning": "서두름 없는 여유로움",
+            "pos": "명사구",
+            "blank": "We planned a slow morning with ____ so everyone could enjoy breakfast."
+          }
+        ]
+      },
+      {
+        "start": 44.76,
+        "end": 49.92,
+        "en": "I mean, you can't go wrong with water. If you have it and it's clean, you're very, very lucky, so hydrate.",
+        "ko": "제 말은, 물만큼 실패 없는 게 없다는 거예요. 깨끗한 물을 마실 수 있다면 정말 큰 행운이니까, 수분 섭취 꼭 챙기세요.",
+        "tip": "you can't go wrong with ~ = '~를 고르면 절대 실패하지 않는다, ~가 가장 무난하고 좋다'. hydrate = '수분을 보충하다'.",
+        "chunks": [
+          {
+            "start": 44.76,
+            "end": 45.66,
+            "en": "I mean, you can't"
+          },
+          {
+            "start": 45.66,
+            "end": 47.04,
+            "en": "go wrong with water."
+          },
+          {
+            "start": 47.04,
+            "end": 47.82,
+            "en": "If you have it"
+          },
+          {
+            "start": 47.82,
+            "end": 48.6,
+            "en": "and it's clean, you're"
+          },
+          {
+            "start": 48.6,
+            "end": 49.14,
+            "en": "very, very lucky,"
+          },
+          {
+            "start": 49.14,
+            "end": 49.92,
+            "en": "so hydrate."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "can't go wrong with",
+            "meaning": "~를 선택하면 절대 후회 없다, 항상 좋다",
+            "pos": "관용구",
+            "blank": "When buying a gift for a coworker, you ____ a good coffee mug."
+          },
+          {
+            "expr": "hydrate",
+            "meaning": "수분을 보충하다",
+            "pos": "동사",
+            "blank": "Don't forget to ____ regularly during long flights."
+          }
+        ]
+      },
+      {
+        "start": 54.24,
+        "end": 58.64,
+        "en": "I am the type who does it on a plane, absolutely. I've scared many a flight attendant.",
+        "ko": "저는 비행기 안에서도 마스크팩을 꼭 붙이는 타입이에요, 물론이죠. 승무원분들을 꽤 여러 번 놀라게 했답니다.",
+        "tip": "I am the type who ~ = '나는 ~하는 스타일(유형)의 사람이다'. many a + 단수명사 = '수많은 ~'라는 격식·유머 섞인 관용 표현입니다.",
+        "chunks": [
+          {
+            "start": 54.24,
+            "end": 55.14,
+            "en": "I am the type"
+          },
+          {
+            "start": 55.14,
+            "end": 55.8,
+            "en": "who does it on"
+          },
+          {
+            "start": 55.8,
+            "end": 56.7,
+            "en": "a plane, absolutely."
+          },
+          {
+            "start": 56.7,
+            "end": 57.66,
+            "en": "I've scared many a"
+          },
+          {
+            "start": 57.66,
+            "end": 58.64,
+            "en": "flight attendant."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "many a",
+            "meaning": "수많은, 꽤 여러 ~ (뒤에 단수 명사 사용)",
+            "pos": "한정사구",
+            "blank": "We've spent ____ late night debugging code before a major launch."
+          }
+        ]
+      },
+      {
+        "start": 66.6,
+        "end": 72.36,
+        "en": "I'm not big on holding things with regret. My regrets are for like if I've been stressed and I let that impact someone else.",
+        "ko": "저는 후회를 마음에 오래 담아두는 편은 아니에요. 제가 느끼는 후회는 스트레스를 받아서 그 감정이 다른 사람에게 영향을 미치게 두었을 때 정도예요.",
+        "tip": "be not big on ~ = '~을 그다지 좋아하지 않다, ~하는 편이 아니다'. let + 목적어 + 동사원형 = '~가 …하게 내버려 두다'.",
+        "chunks": [
+          {
+            "start": 66.6,
+            "end": 67.74,
+            "en": "I'm not big on"
+          },
+          {
+            "start": 67.74,
+            "end": 68.82,
+            "en": "holding things with regret."
+          },
+          {
+            "start": 68.82,
+            "end": 69.6,
+            "en": "My regrets are"
+          },
+          {
+            "start": 69.6,
+            "end": 70.44,
+            "en": "for like if I've"
+          },
+          {
+            "start": 70.44,
+            "end": 71.46,
+            "en": "been stressed and I"
+          },
+          {
+            "start": 71.46,
+            "end": 71.94,
+            "en": "let that impact"
+          },
+          {
+            "start": 71.94,
+            "end": 72.36,
+            "en": "someone else."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "be big on",
+            "meaning": "~을 아주 좋아하다, ~에 열중하다",
+            "pos": "동사구",
+            "blank": "I'm not really ____ small talk at big networking parties."
+          },
+          {
+            "expr": "impact",
+            "meaning": "~에 영향을 미치다",
+            "pos": "동사",
+            "blank": "Try not to let a bad morning ____ the rest of your day."
+          }
+        ]
+      },
+      {
+        "start": 73.44,
+        "end": 78.24,
+        "en": "But in terms of outfits, like whatever, it's all fun, it's great, and even if it's terrible, it's still kind of great.",
+        "ko": "하지만 의상 면에서는 뭐 어때요, 다 재미고 멋진 거죠. 심지어 끔찍해 보일 때조차 나름대로 멋지잖아요.",
+        "tip": "in terms of ~ = '~의 측면에서 보면'. even if ~ = '설령 ~일지라도'. kind of = '어느 정도, 나름대로'.",
+        "chunks": [
+          {
+            "start": 73.44,
+            "end": 73.92,
+            "en": "But in terms of"
+          },
+          {
+            "start": 73.92,
+            "end": 74.64,
+            "en": "outfits, like whatever,"
+          },
+          {
+            "start": 74.64,
+            "end": 75.48,
+            "en": "it's all fun,"
+          },
+          {
+            "start": 75.48,
+            "end": 76.44,
+            "en": "it's great, and"
+          },
+          {
+            "start": 76.44,
+            "end": 77.34,
+            "en": "even if it's terrible,"
+          },
+          {
+            "start": 77.34,
+            "end": 77.88,
+            "en": "it's still kind"
+          },
+          {
+            "start": 77.88,
+            "end": 78.24,
+            "en": "of great."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "in terms of",
+            "meaning": "~의 측면에서, ~에 관해서는",
+            "pos": "전치사구",
+            "blank": "____ daily productivity, keeping a short to-do list works best."
+          }
+        ]
+      },
+      {
+        "start": 78.24,
+        "end": 81.9,
+        "en": "I do regret when I show up at a place and I'm overdressed.",
+        "ko": "다만 어딘가에 나타났는데 혼자 너무 과하게 차려입었을 때는 좀 후회가 돼요.",
+        "tip": "I do regret ~ = '정말로 후회한다' (동사 앞 do 강조). show up = '나타나다, 도착하다'. overdressed = '지나치게 격식을 차려 입은'.",
+        "chunks": [
+          {
+            "start": 78.24,
+            "end": 79.68,
+            "en": "I do regret when"
+          },
+          {
+            "start": 79.68,
+            "end": 80.16,
+            "en": "I show up at"
+          },
+          {
+            "start": 80.16,
+            "end": 80.76,
+            "en": "a place and"
+          },
+          {
+            "start": 80.76,
+            "end": 81.9,
+            "en": "I'm overdressed."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "show up",
+            "meaning": "나타나다, 모습을 드러내다",
+            "pos": "동사구",
+            "blank": "Everyone promised to ____ on time for the team photo."
+          },
+          {
+            "expr": "overdressed",
+            "meaning": "상황에 비해 지나치게 차려입은",
+            "pos": "형용사",
+            "blank": "Seeing everyone in jeans and hoodies, I immediately felt ____ in a suit."
+          }
+        ]
+      },
+      {
+        "start": 81.9,
+        "end": 87.6,
+        "en": "There was this one time though, I remember wearing an outfit that I still think was very nice, and I wound up on the worst-dressed list.",
+        "ko": "그래도 한 번은 제가 지금 생각해도 참 예뻤다고 여기는 옷을 입었는데, 결국 워스트 드레서 명단에 오른 적이 있어요.",
+        "tip": "wind up + 전치사구/분사 = '결국 ~한 처지에 놓이다, ~에 오르다' (과거형 wound up, /waʊnd/). remember + -ing = '(과거에) ~했던 것을 기억하다'.",
+        "chunks": [
+          {
+            "start": 81.9,
+            "end": 82.8,
+            "en": "There was this one"
+          },
+          {
+            "start": 82.8,
+            "end": 83.4,
+            "en": "time though, I"
+          },
+          {
+            "start": 83.4,
+            "end": 84.42,
+            "en": "remember wearing an outfit"
+          },
+          {
+            "start": 84.42,
+            "end": 85.08,
+            "en": "that I still think"
+          },
+          {
+            "start": 85.08,
+            "end": 85.68,
+            "en": "was very nice,"
+          },
+          {
+            "start": 85.68,
+            "end": 86.58,
+            "en": "and I wound up"
+          },
+          {
+            "start": 86.58,
+            "end": 87.6,
+            "en": "on the worst-dressed list."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "wind up",
+            "meaning": "결국 (~하게) 되다, ~에 이르다",
+            "pos": "동사구",
+            "blank": "We missed the last train and ____ taking a taxi home."
+          }
+        ]
+      },
+      {
+        "start": 135.36,
+        "end": 142.02,
+        "en": "For me, confidence begins with gratitude. Like if I'm not connected to my gratitude, my confidence will not show up.",
+        "ko": "제게 자신감은 감사함에서 시작돼요. 제가 가진 감사한 마음과 연결되어 있지 않으면, 자신감도 절대로 나타나지 않거든요.",
+        "tip": "begin with ~ = '~에서 시작되다'. be connected to ~ = '~와 이어져 있다, 교감하다'. show up을 '자신감이 발현되다'라는 비유로 자연스럽게 썼습니다.",
+        "chunks": [
+          {
+            "start": 135.36,
+            "end": 136.86,
+            "en": "For me, confidence begins"
+          },
+          {
+            "start": 136.86,
+            "end": 137.88,
+            "en": "with gratitude."
+          },
+          {
+            "start": 137.88,
+            "end": 139.02,
+            "en": "Like if I'm not"
+          },
+          {
+            "start": 139.02,
+            "end": 140.52,
+            "en": "connected to my gratitude,"
+          },
+          {
+            "start": 140.52,
+            "end": 141.54,
+            "en": "my confidence will not"
+          },
+          {
+            "start": 141.54,
+            "end": 142.02,
+            "en": "show up."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "gratitude",
+            "meaning": "감사, 고마움",
+            "pos": "명사",
+            "blank": "Writing down three small wins each night is a great way to practice ____."
+          }
+        ]
+      },
+      {
+        "start": 159.6,
+        "end": 164.2,
+        "en": "Those are some great questions, Vogue. Thank you so much and I'll see you next time.",
+        "ko": "정말 멋진 질문들이었어요, 보그. 너무 감사하고 다음에 또 뵙겠습니다.",
+        "tip": "Those are some great ~ = '정말 좋은 ~들이네요' (some이 감탄·강조의 어감을 더합니다). 인터뷰를 밝게 마무리하는 자연스러운 인사입니다.",
+        "chunks": [
+          {
+            "start": 159.6,
+            "end": 160.26,
+            "en": "Those are some great"
+          },
+          {
+            "start": 160.26,
+            "end": 161.1,
+            "en": "questions, Vogue."
+          },
+          {
+            "start": 161.1,
+            "end": 162.12,
+            "en": "Thank you so much"
+          },
+          {
+            "start": 162.12,
+            "end": 163.2,
+            "en": "and I'll see"
+          },
+          {
+            "start": 163.2,
+            "end": 164.2,
+            "en": "you next time."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "see you next time",
+            "meaning": "다음에 또 봐요",
+            "pos": "관용구",
+            "blank": "Thanks for tuning in today, and I'll ____!"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "yes-prime-minister-papers",
     "date": "2026-12-29",
     "videoId": "DGscoaUWW2M",
