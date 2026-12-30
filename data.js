@@ -3,6 +3,646 @@
    accent: US(미국식) / UK(영국식) — 홈 필터와 발음 체크 언어(en-US / en-GB)에 쓰입니다. */
 window.VIDEOS = [
   {
+    "id": "paddington-meets-brown-family",
+    "date": "2026-12-31",
+    "videoId": "sCgnuhb45ik",
+    "title": "패딩턴(Paddington): 런던 패딩턴 역에서 브라운 가족을 만난 날",
+    "channel": "StudiocanalUK · Paddington",
+    "level": "중급",
+    "topic": "애니메이션 · 영국 가족의 일상 대화와 정중한 환대",
+    "accent": "UK",
+    "duration": 131,
+    "desc": "〈패딩턴〉에서 페루에서 온 꼬마 곰 패딩턴이 런던 기차역에서 브라운 가족을 처음 만나는 명장면입니다. 가족 간의 유쾌한 티키타카와 패딩턴 특유의 공손한 영국식 말투를 15문장으로 쉐도잉합니다.",
+    "sentences": [
+      {
+        "start": 7.6,
+        "end": 12.56,
+        "en": "Well, I'm sorry you all feel like that, but it was my week to choose, and personally, I enjoyed the Victorian wool experience.",
+        "ko": "다들 그렇게 느꼈다니 유감이지만, 이번 주는 내가 고를 차례였고 개인적으로는 빅토리아 시대 양모 체험이 꽤 즐거웠는걸.",
+        "tip": "it was my week to choose = '이번 주는 내가 선택할 차례였다'. personally = '개인적으로는' (자기 의견을 덧붙일 때 문두나 절 앞에 자연스럽게 씁니다).",
+        "chunks": [
+          {
+            "start": 7.6,
+            "end": 8.08,
+            "en": "Well, I'm sorry"
+          },
+          {
+            "start": 8.08,
+            "end": 8.4,
+            "en": "you all"
+          },
+          {
+            "start": 8.4,
+            "end": 8.96,
+            "en": "feel like that,"
+          },
+          {
+            "start": 8.96,
+            "end": 9.76,
+            "en": "but it was my"
+          },
+          {
+            "start": 9.76,
+            "end": 10.4,
+            "en": "week to choose, and"
+          },
+          {
+            "start": 10.4,
+            "end": 11.44,
+            "en": "personally, I enjoyed the"
+          },
+          {
+            "start": 11.44,
+            "end": 12.56,
+            "en": "Victorian wool experience."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "feel like that",
+            "meaning": "그렇게 느끼다, 그런 기분이다",
+            "pos": "동사구",
+            "blank": "I didn't realize you would ____ about the schedule change."
+          },
+          {
+            "expr": "personally",
+            "meaning": "개인적으로는, 내 생각엔",
+            "pos": "부사",
+            "blank": "____, I think the simpler design reads much better on mobile."
+          }
+        ]
+      },
+      {
+        "start": 12.56,
+        "end": 16.4,
+        "en": "Well, at least we spent some time together as a family, and we certainly learned a lot about wool.",
+        "ko": "뭐, 적어도 가족끼리 함께 시간을 보냈고 양모에 대해서도 분명히 많이 배웠잖아.",
+        "tip": "at least = '적어도, 그래도 다행히'. as a family = '가족으로서, 가족 다 같이'. 불평이 나올 때 긍정적인 면을 짚어 주는 전환 표현입니다.",
+        "chunks": [
+          {
+            "start": 12.56,
+            "end": 12.96,
+            "en": "Well, at least"
+          },
+          {
+            "start": 12.96,
+            "end": 13.6,
+            "en": "we spent some time"
+          },
+          {
+            "start": 13.6,
+            "end": 14.72,
+            "en": "together as a family,"
+          },
+          {
+            "start": 14.72,
+            "end": 15.6,
+            "en": "and we certainly learned"
+          },
+          {
+            "start": 15.6,
+            "end": 16.4,
+            "en": "a lot about wool."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "at least",
+            "meaning": "적어도, 그나마 다행히도",
+            "pos": "부사구",
+            "blank": "The train was delayed, but ____ we caught the connecting flight."
+          }
+        ]
+      },
+      {
+        "start": 16.4,
+        "end": 20.32,
+        "en": "Did you have fun, pumpkin? It's Judy, and it was fine until you jumped in the lake.",
+        "ko": "재밌었니, 우리 꼬마야? 저 주디예요, 그리고 아빠가 호수에 뛰어들기 전까지는 괜찮았어요.",
+        "tip": "pumpkin = '(가족·연인 사이의 애칭) 우리 강아지, 꼬마야'. until + 주어 + 과거동사 = '~하기 전까지는'.",
+        "chunks": [
+          {
+            "start": 16.4,
+            "end": 16.88,
+            "en": "Did you have"
+          },
+          {
+            "start": 16.88,
+            "end": 17.76,
+            "en": "fun, pumpkin?"
+          },
+          {
+            "start": 17.76,
+            "end": 18.4,
+            "en": "It's Judy,"
+          },
+          {
+            "start": 18.4,
+            "end": 19.04,
+            "en": "and it was fine"
+          },
+          {
+            "start": 19.04,
+            "end": 19.76,
+            "en": "until you jumped"
+          },
+          {
+            "start": 19.76,
+            "end": 20.32,
+            "en": "in the lake."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "have fun",
+            "meaning": "즐거운 시간을 보내다, 재미있게 놀다",
+            "pos": "동사구",
+            "blank": "Did everyone ____ at the company picnic yesterday?"
+          }
+        ]
+      },
+      {
+        "start": 20.32,
+        "end": 23.36,
+        "en": "It's a Victorian bathing pond, darling. It's what you're supposed to do.",
+        "ko": "거긴 빅토리아 시대 목욕 연못이잖니, 아가야. 원래 그렇게 하라고 있는 곳이야.",
+        "tip": "be supposed to + 동사원형 = '원래 ~하게 되어 있다, ~하는 게 맞다'. 일상 회화에서 관습이나 당연한 규칙을 말할 때 필수 표현입니다.",
+        "chunks": [
+          {
+            "start": 20.32,
+            "end": 21.04,
+            "en": "It's a Victorian"
+          },
+          {
+            "start": 21.04,
+            "end": 22.08,
+            "en": "bathing pond, darling."
+          },
+          {
+            "start": 22.08,
+            "end": 22.56,
+            "en": "It's what you're"
+          },
+          {
+            "start": 22.56,
+            "end": 23.36,
+            "en": "supposed to do."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "be supposed to",
+            "meaning": "~하기로 되어 있다, ~해야 한다",
+            "pos": "관용구",
+            "blank": "Wait, aren't we ____ submit the final draft before five?"
+          }
+        ]
+      },
+      {
+        "start": 26.48,
+        "end": 30.88,
+        "en": "Jonathan, don't jump like that. 7% of childhood accidents start with jumping.",
+        "ko": "조나단, 그렇게 폴짝폴짝 뛰지 마. 유아기 안전사고의 7퍼센트가 점프하다가 일어난다고.",
+        "tip": "start with ~ = '~에서 비롯되다, ~로 시작되다'. 걱정이 많은 영국인 아빠 브라운 씨의 통계 애호가 캐릭터가 드러나는 문장입니다.",
+        "chunks": [
+          {
+            "start": 26.48,
+            "end": 27.6,
+            "en": "Jonathan, don't"
+          },
+          {
+            "start": 27.6,
+            "end": 28.64,
+            "en": "jump like that."
+          },
+          {
+            "start": 28.64,
+            "end": 29.76,
+            "en": "7% of childhood"
+          },
+          {
+            "start": 29.76,
+            "end": 30.88,
+            "en": "accidents start with jumping."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "start with",
+            "meaning": "~에서 시작되다, ~로 비롯되다",
+            "pos": "동사구",
+            "blank": "Most great innovations ____ a simple question."
+          }
+        ]
+      },
+      {
+        "start": 30.88,
+        "end": 34.64,
+        "en": "But if I'm going to be an astronaut, well, you're not going to be an astronaut. You can be whatever you want, Peanut.",
+        "ko": "그래도 제가 우주비행사가 되려면— 음, 넌 우주비행사가 될 수 없어. 넌 네가 원하는 건 뭐든 될 수 있어, 땅콩아.",
+        "tip": "whatever you want = '네가 원하는 무엇이든'. 아빠의 단호한 현실주의와 엄마의 따뜻한 응원이 한 호흡 안에 교차합니다.",
+        "chunks": [
+          {
+            "start": 30.88,
+            "end": 31.28,
+            "en": "But if I'm"
+          },
+          {
+            "start": 31.28,
+            "end": 31.52,
+            "en": "going to be"
+          },
+          {
+            "start": 31.52,
+            "end": 32.24,
+            "en": "an astronaut,"
+          },
+          {
+            "start": 32.24,
+            "end": 32.88,
+            "en": "well, you're not going"
+          },
+          {
+            "start": 32.88,
+            "end": 33.44,
+            "en": "to be an astronaut."
+          },
+          {
+            "start": 33.44,
+            "end": 34.08,
+            "en": "You can be whatever"
+          },
+          {
+            "start": 34.08,
+            "end": 34.64,
+            "en": "you want, Peanut."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "whatever",
+            "meaning": "~하는 무엇이든지",
+            "pos": "대명사",
+            "blank": "Feel free to choose ____ topic interests you most for the presentation."
+          }
+        ]
+      },
+      {
+        "start": 38.08,
+        "end": 41.76,
+        "en": "Keep your eyes down. There's some sort of bear over there probably selling something.",
+        "ko": "시선 아래로 내리고 지나가. 저쪽에 무슨 곰 같은 게 있는데 아마 뭘 팔려는 걸 거야.",
+        "tip": "keep your eyes down = '시선을 내리고 마주치지 마라'. some sort of + 명사 = '일종의 ~, 어떤 ~ 같은 것' (정체를 모호하게 부를 때 씁니다).",
+        "chunks": [
+          {
+            "start": 38.08,
+            "end": 38.88,
+            "en": "Keep your eyes down."
+          },
+          {
+            "start": 38.88,
+            "end": 39.6,
+            "en": "There's some sort"
+          },
+          {
+            "start": 39.6,
+            "end": 40.48,
+            "en": "of bear over there"
+          },
+          {
+            "start": 40.48,
+            "end": 41.76,
+            "en": "probably selling something."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "some sort of",
+            "meaning": "일종의 ~, 무슨 ~ 같은 것",
+            "pos": "관용구",
+            "blank": "There appears to be ____ error in the spreadsheet formula."
+          }
+        ]
+      },
+      {
+        "start": 78.64,
+        "end": 82.48,
+        "en": "I hope you don't mind me asking, but shouldn't you be at home?",
+        "ko": "이런 걸 물어서 실례가 안 된다면, 지금쯤 집에 있어야 하는 거 아니에요?",
+        "tip": "I hope you don't mind me asking, but ~ = '실례지만 하나만 여쭤봐도 될까요'. 부정 의문문 shouldn't you be ~?는 '원래 ~해야 하는 거 아닌가요?'라는 뜻입니다.",
+        "chunks": [
+          {
+            "start": 78.64,
+            "end": 79.44,
+            "en": "I hope you don't"
+          },
+          {
+            "start": 79.44,
+            "end": 81.12,
+            "en": "mind me asking, but"
+          },
+          {
+            "start": 81.12,
+            "end": 81.68,
+            "en": "shouldn't you be"
+          },
+          {
+            "start": 81.68,
+            "end": 82.48,
+            "en": "at home?"
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "mind someone asking",
+            "meaning": "누군가 묻는 것을 꺼리다, 불편해하다",
+            "pos": "관용구",
+            "blank": "I hope you don't ____ me ____, where did you pick up that coat?"
+          }
+        ]
+      },
+      {
+        "start": 82.48,
+        "end": 87.52,
+        "en": "Oh, yes, I should, but I haven't quite worked out how to find one.",
+        "ko": "아, 네, 그래야죠. 하지만 집을 어떻게 찾아야 할지 아직 영 방법을 못 알아냈어요.",
+        "tip": "haven't quite worked out = '아직 완전히 파악(해결)하지 못했다'. work out은 '알아내다, 방법을 찾다'라는 뜻의 영국·미국 공용 핵심 구동사입니다.",
+        "chunks": [
+          {
+            "start": 82.48,
+            "end": 83.92,
+            "en": "Oh, yes, I should,"
+          },
+          {
+            "start": 83.92,
+            "end": 85.36,
+            "en": "but I haven't"
+          },
+          {
+            "start": 85.36,
+            "end": 86.4,
+            "en": "quite worked out"
+          },
+          {
+            "start": 86.4,
+            "end": 87.52,
+            "en": "how to find one."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "work out",
+            "meaning": "(방법·답을) 알아내다, 해결하다",
+            "pos": "동사구",
+            "blank": "Give me a few minutes to ____ how to connect the projector."
+          }
+        ]
+      },
+      {
+        "start": 87.52,
+        "end": 90.8,
+        "en": "Well, where are your parents? Oh, they died when I was small.",
+        "ko": "그럼 부모님은 어디 계시니? 아, 제가 아주 어릴 때 돌아가셨어요.",
+        "tip": "when I was small = '내가 어렸을 때' (young 대신 small이라고 하면 동화적이고 순수한 어감이 납니다).",
+        "chunks": [
+          {
+            "start": 87.52,
+            "end": 88.24,
+            "en": "Well, where are"
+          },
+          {
+            "start": 88.24,
+            "end": 89.12,
+            "en": "your parents?"
+          },
+          {
+            "start": 89.12,
+            "end": 90.0,
+            "en": "Oh, they died"
+          },
+          {
+            "start": 90.0,
+            "end": 90.8,
+            "en": "when I was small."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "when I was small",
+            "meaning": "내가 어렸을 때",
+            "pos": "부사절",
+            "blank": "My grandfather used to read me stories about London ____."
+          }
+        ]
+      },
+      {
+        "start": 91.68,
+        "end": 97.2,
+        "en": "All I have left is my aunt. And where's she? Darkest Peru, in the home for retired bears.",
+        "ko": "저한테 남은 가족은 숙모뿐이에요. 그럼 숙모는 어디 계시는데? 가장 깊은 페루의 은퇴한 곰들을 위한 양로원에 계세요.",
+        "tip": "All I have left is ~ = '내게 남은 거라곤 ~뿐이다'. home for retired ~ = '은퇴한 ~들을 위한 요양원(양로원)'.",
+        "chunks": [
+          {
+            "start": 91.68,
+            "end": 92.4,
+            "en": "All I have left"
+          },
+          {
+            "start": 92.4,
+            "end": 93.28,
+            "en": "is my aunt."
+          },
+          {
+            "start": 93.28,
+            "end": 94.4,
+            "en": "And where's she?"
+          },
+          {
+            "start": 94.4,
+            "end": 95.92,
+            "en": "Darkest Peru, in the"
+          },
+          {
+            "start": 95.92,
+            "end": 97.2,
+            "en": "home for retired bears."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "all I have left",
+            "meaning": "내게 남은 전부",
+            "pos": "관용구",
+            "blank": "After paying the rent, ____ is twenty pounds for the weekend."
+          }
+        ]
+      },
+      {
+        "start": 102.8,
+        "end": 106.48,
+        "en": "Did you know bears like marmalade? I didn't even know bears could talk.",
+        "ko": "곰이 마멀레이드를 좋아하는 거 아셨어요? 난 곰이 말을 할 줄 안다는 것도 몰랐는데.",
+        "tip": "Did you know ~? = '~라는 거 알고 계셨나요?'. I didn't even know ~ = '~라는 건 아예 몰랐네'. 놀람을 표현하는 자연스러운 대꾸입니다.",
+        "chunks": [
+          {
+            "start": 102.8,
+            "end": 103.6,
+            "en": "Did you know bears"
+          },
+          {
+            "start": 103.6,
+            "end": 104.56,
+            "en": "like marmalade?"
+          },
+          {
+            "start": 104.56,
+            "end": 105.36,
+            "en": "I didn't even know"
+          },
+          {
+            "start": 105.36,
+            "end": 106.48,
+            "en": "bears could talk."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "didn't even know",
+            "meaning": "~라는 사실조차 몰랐다",
+            "pos": "관용구",
+            "blank": "I ____ you could speak Korean so fluently!"
+          }
+        ]
+      },
+      {
+        "start": 106.48,
+        "end": 110.64,
+        "en": "Oh, well, I'm a very rare bear. There aren't many of us left.",
+        "ko": "아, 뭐, 전 아주 희귀한 곰이거든요. 저희 같은 곰은 이제 얼마 남지 않았어요.",
+        "tip": "There aren't many of us left = '우리 중 남아 있는 이가 많지 않다'. There are + 복수명사 + left(남은 ~가 있다) 구문의 부정형입니다.",
+        "chunks": [
+          {
+            "start": 106.48,
+            "end": 107.36,
+            "en": "Oh, well, I'm a"
+          },
+          {
+            "start": 107.36,
+            "end": 108.56,
+            "en": "very rare bear."
+          },
+          {
+            "start": 108.56,
+            "end": 109.2,
+            "en": "There aren't many"
+          },
+          {
+            "start": 109.2,
+            "end": 110.64,
+            "en": "of us left."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "rare",
+            "meaning": "희귀한, 드문",
+            "pos": "형용사",
+            "blank": "It is quite ____ to see snow in this coastal town."
+          }
+        ]
+      },
+      {
+        "start": 110.64,
+        "end": 116.32,
+        "en": "What are you going to do now? Well, I thought I would probably just sleep over there in that bin.",
+        "ko": "이제 어떻게 할 거니? 음, 아마 저기 저 쓰레기통 안에서 그냥 자려고 했어요.",
+        "tip": "I thought I would probably ~ = '아마 ~할까 했어요' (계획을 조심스럽고 공손하게 말할 때 과거형 thought + would를 씁니다). bin은 영국에서 '쓰레기통'을 뜻합니다.",
+        "chunks": [
+          {
+            "start": 110.64,
+            "end": 111.2,
+            "en": "What are you going"
+          },
+          {
+            "start": 111.2,
+            "end": 112.08,
+            "en": "to do now?"
+          },
+          {
+            "start": 112.08,
+            "end": 112.88,
+            "en": "Well, I thought I"
+          },
+          {
+            "start": 112.88,
+            "end": 113.6,
+            "en": "would probably just"
+          },
+          {
+            "start": 113.6,
+            "end": 114.4,
+            "en": "sleep over there"
+          },
+          {
+            "start": 114.4,
+            "end": 116.32,
+            "en": "in that bin."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "bin",
+            "meaning": "(영국) 쓰레기통",
+            "pos": "명사",
+            "blank": "Could you toss this empty coffee cup into the recycling ____?"
+          }
+        ]
+      },
+      {
+        "start": 118.68,
+        "end": 124.72,
+        "en": "Dad, why don't we find you some help? Oh, yes, please, if you're sure it's no trouble.",
+        "ko": "아빠, 우리 곰한테 도와줄 사람을 찾아 주면 어때요? 아, 네, 부탁드려요, 정말 폐가 되지 않는다면요.",
+        "tip": "why don't we + 동사원형 = '우리 ~하는 게 어때요?'. if you're sure it's no trouble = '정말 번거롭지 않으시다면요'라는 아주 정중한 영국식 사양·수락 표현입니다.",
+        "chunks": [
+          {
+            "start": 118.68,
+            "end": 120.24,
+            "en": "Dad, why don't we"
+          },
+          {
+            "start": 120.24,
+            "end": 121.44,
+            "en": "find you some help?"
+          },
+          {
+            "start": 121.44,
+            "end": 123.12,
+            "en": "Oh, yes, please,"
+          },
+          {
+            "start": 123.12,
+            "end": 123.84,
+            "en": "if you're sure it's"
+          },
+          {
+            "start": 123.84,
+            "end": 124.72,
+            "en": "no trouble."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "it's no trouble",
+            "meaning": "전혀 번거롭지 않다, 폐가 되지 않는다",
+            "pos": "관용구",
+            "blank": "Please let me carry that bag—____ at all."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "anne-hathaway-vogue-7-questions",
     "date": "2026-12-30",
     "videoId": "CP9POk-vJCY",
