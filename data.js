@@ -3,6 +3,672 @@
    accent: US(미국식) / UK(영국식) — 홈 필터와 발음 체크 언어(en-US / en-GB)에 쓰입니다. */
 window.VIDEOS = [
   {
+    "id": "nyc-morning-routine-erik",
+    "date": "2027-01-01",
+    "videoId": "GTXTbl5Vmnw",
+    "title": "뉴욕 일상 브이로그: 하루를 여는 모닝 루틴과 습관의 힘",
+    "channel": "Erik Van Conover",
+    "level": "중상급",
+    "topic": "일상회화/브이로그 · 뉴욕 모닝 루틴과 자기관리 습관",
+    "accent": "US",
+    "duration": 213,
+    "desc": "뉴욕에서 활동하는 크리에이터 에릭 반 코노버가 이른 기상, 이불 정리, 저널링, 레몬 워터, 아침 러닝까지 자신의 모닝 루틴을 소개하는 브이로그입니다. 새해 첫날 다짐하기 좋은 실용적인 미국식 일상·자기계발 표현을 14문장으로 쉐도잉합니다.",
+    "sentences": [
+      {
+        "start": 2.48,
+        "end": 7.24,
+        "en": "You win the first hour of the day and you win the day.",
+        "ko": "하루의 첫 한 시간을 이기면, 그날 하루 전체를 이기는 겁니다.",
+        "tip": "명령형/일반 진술 + and + 결과절 구문('~하면 결국 …한다')입니다. 첫 번째 the day와 두 번째 win the day에 리듬 강세를 실어 말해 보세요.",
+        "chunks": [
+          {
+            "start": 2.48,
+            "end": 3.44,
+            "en": "You win the first"
+          },
+          {
+            "start": 3.44,
+            "end": 4.92,
+            "en": "hour of the day"
+          },
+          {
+            "start": 4.92,
+            "end": 5.72,
+            "en": "and you win"
+          },
+          {
+            "start": 5.72,
+            "end": 7.24,
+            "en": "the day."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "win the day",
+            "meaning": "하루를 성공적으로 보내다, 주도권을 잡다",
+            "pos": "관용구",
+            "blank": "Starting with focused deep work helps you ____ before distractions arrive."
+          }
+        ]
+      },
+      {
+        "start": 18.12,
+        "end": 23.32,
+        "en": "Most mornings I wake up around 5:30 in the morning with no alarm.",
+        "ko": "대부분의 아침에 저는 알람 없이도 새벽 5시 30분쯤 눈을 뜹니다.",
+        "tip": "most mornings = '대부분의 아침에' (every morning보다 현실적인 빈도 표현). with no alarm = '알람 없이도'.",
+        "chunks": [
+          {
+            "start": 18.12,
+            "end": 18.88,
+            "en": "Most mornings"
+          },
+          {
+            "start": 18.88,
+            "end": 20.08,
+            "en": "I wake up around"
+          },
+          {
+            "start": 20.08,
+            "end": 21.68,
+            "en": "5:30 in the morning"
+          },
+          {
+            "start": 21.68,
+            "end": 23.32,
+            "en": "with no alarm."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "most mornings",
+            "meaning": "대부분의 아침에, 보통 아침이면",
+            "pos": "부사구",
+            "blank": "____, I brew a pot of coffee before checking my inbox."
+          }
+        ]
+      },
+      {
+        "start": 23.32,
+        "end": 27.08,
+        "en": "At this point, it's habit. I can't sleep past 9:00 a.m. even if I tried.",
+        "ko": "이쯤 되니 완전히 습관이 됐어요. 노력해도 오전 9시를 넘겨서 자지를 못합니다.",
+        "tip": "at this point = '이 시점에 이르러서는, 이제는'. sleep past + 시각 = '~시를 넘겨 늦잠을 자다'.",
+        "chunks": [
+          {
+            "start": 23.32,
+            "end": 24.24,
+            "en": "At this point, it's"
+          },
+          {
+            "start": 24.24,
+            "end": 25.12,
+            "en": "habit. I can't"
+          },
+          {
+            "start": 25.12,
+            "end": 26.12,
+            "en": "sleep past 9:00 a.m."
+          },
+          {
+            "start": 26.12,
+            "end": 27.08,
+            "en": "even if I tried."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "at this point",
+            "meaning": "이 시점에는, 이제 와서는",
+            "pos": "부사구",
+            "blank": "____, checking my calendar every night has become second nature."
+          },
+          {
+            "expr": "sleep past",
+            "meaning": "~시를 넘겨서까지 자다",
+            "pos": "동사구",
+            "blank": "Even on Sundays, I rarely ____ eight o'clock."
+          }
+        ]
+      },
+      {
+        "start": 27.08,
+        "end": 34.84,
+        "en": "Getting up early is proven to enhance productivity, mental health, and I've found that I have clarity waking up before the city starts moving.",
+        "ko": "일찍 일어나는 것은 생산성과 정신 건강을 높여 준다고 입증되어 있고, 저 역시 도시가 움직이기 전에 일어나면 머리가 맑아지는 걸 느꼈습니다.",
+        "tip": "be proven to ~ = '~하는 것으로 입증되다'. have clarity = '사고가 명료하다, 머리가 맑다'. start + -ing = '~하기 시작하다'.",
+        "chunks": [
+          {
+            "start": 27.08,
+            "end": 28.08,
+            "en": "Getting up early is"
+          },
+          {
+            "start": 28.08,
+            "end": 29.12,
+            "en": "proven to enhance"
+          },
+          {
+            "start": 29.12,
+            "end": 31.24,
+            "en": "productivity, mental health, and"
+          },
+          {
+            "start": 31.24,
+            "end": 32.2,
+            "en": "I've found that I"
+          },
+          {
+            "start": 32.2,
+            "end": 33.44,
+            "en": "have clarity waking up"
+          },
+          {
+            "start": 33.44,
+            "end": 33.88,
+            "en": "before the city"
+          },
+          {
+            "start": 33.88,
+            "end": 34.84,
+            "en": "starts moving."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "enhance",
+            "meaning": "높이다, 향상시키다",
+            "pos": "동사",
+            "blank": "A short afternoon walk can significantly ____ focus and mood."
+          },
+          {
+            "expr": "clarity",
+            "meaning": "명료함, 맑은 정신",
+            "pos": "명사",
+            "blank": "Writing ideas down early in the morning brings immediate mental ____."
+          }
+        ]
+      },
+      {
+        "start": 34.84,
+        "end": 43.12,
+        "en": "As soon as I'm out of my bed, I make it, and that's not because I'm a clean freak or anything like that, but it's because of task completion.",
+        "ko": "침대에서 나오자마자 이불을 정리하는데, 제가 결벽증이라거나 그런 게 아니라 '과업 완수'라는 의미 때문입니다.",
+        "tip": "make the bed = '이불(침대)을 정리하다'. clean freak = '깔끔 떠는 사람, 결벽증 있는 사람'. or anything like that = '또는 그와 비슷한 것'.",
+        "chunks": [
+          {
+            "start": 34.84,
+            "end": 35.68,
+            "en": "As soon as I'm"
+          },
+          {
+            "start": 35.68,
+            "end": 36.88,
+            "en": "out of my bed,"
+          },
+          {
+            "start": 36.88,
+            "end": 37.72,
+            "en": "I make it, and"
+          },
+          {
+            "start": 37.72,
+            "end": 38.84,
+            "en": "that's not because I'm"
+          },
+          {
+            "start": 38.84,
+            "end": 39.64,
+            "en": "a clean freak or"
+          },
+          {
+            "start": 39.64,
+            "end": 40.64,
+            "en": "anything like that, but"
+          },
+          {
+            "start": 40.64,
+            "end": 41.24,
+            "en": "it's because of"
+          },
+          {
+            "start": 41.24,
+            "end": 43.12,
+            "en": "task completion."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "clean freak",
+            "meaning": "결벽증 있는 사람, 유난히 깔끔 떠는 사람",
+            "pos": "명사구",
+            "blank": "I'm no ____, I just prefer keeping my workspace clutter-free."
+          },
+          {
+            "expr": "completion",
+            "meaning": "완료, 완수",
+            "pos": "명사",
+            "blank": "Checking off small items gives an instant sense of ____."
+          }
+        ]
+      },
+      {
+        "start": 43.12,
+        "end": 50.72,
+        "en": "Even something as small as making your bed sets the tone for the rest of the day, completing smaller tasks leading to larger ones.",
+        "ko": "이불을 개는 것처럼 사소한 일조차도 남은 하루의 분위기를 좌우합니다. 작은 일들을 끝내는 것이 더 큰 일들로 이어지니까요.",
+        "tip": "set the tone for ~ = '~의 분위기·기조를 잡다'. lead to ~ = '~로 이어지다'. 미국식 영어에서 smaller/larger의 r 발음과 분사구문 리듬을 살려 보세요.",
+        "chunks": [
+          {
+            "start": 43.12,
+            "end": 44.48,
+            "en": "Even something as small"
+          },
+          {
+            "start": 44.48,
+            "end": 45.48,
+            "en": "as making your bed"
+          },
+          {
+            "start": 45.48,
+            "end": 46.6,
+            "en": "sets the tone for"
+          },
+          {
+            "start": 46.6,
+            "end": 47.08,
+            "en": "the rest of"
+          },
+          {
+            "start": 47.08,
+            "end": 48.16,
+            "en": "the day, completing"
+          },
+          {
+            "start": 48.16,
+            "end": 49.48,
+            "en": "smaller tasks leading"
+          },
+          {
+            "start": 49.48,
+            "end": 50.72,
+            "en": "to larger ones."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "set the tone for",
+            "meaning": "~의 분위기·흐름을 결정짓다",
+            "pos": "관용구",
+            "blank": "How we handle the opening five minutes will ____ the whole meeting."
+          }
+        ]
+      },
+      {
+        "start": 50.72,
+        "end": 54.36,
+        "en": "I don't check my phone for the first hour that I'm awake.",
+        "ko": "잠에서 깬 뒤 첫 한 시간 동안은 휴대폰을 보지 않습니다.",
+        "tip": "for the first hour that I'm awake = '깨어 있는 첫 한 시간 동안'. awake는 '깨어 있는'이라는 서술형용사입니다.",
+        "chunks": [
+          {
+            "start": 50.72,
+            "end": 51.72,
+            "en": "I don't check my"
+          },
+          {
+            "start": 51.72,
+            "end": 52.6,
+            "en": "phone for the"
+          },
+          {
+            "start": 52.6,
+            "end": 53.64,
+            "en": "first hour that"
+          },
+          {
+            "start": 53.64,
+            "end": 54.36,
+            "en": "I'm awake."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "awake",
+            "meaning": "깨어 있는",
+            "pos": "형용사",
+            "blank": "Try avoiding social media during the first thirty minutes you're ____."
+          }
+        ]
+      },
+      {
+        "start": 54.36,
+        "end": 60.56,
+        "en": "Instead, most mornings I journal or I'll even look back at old entries, you know, two, three years ago.",
+        "ko": "대신 대부분의 아침에는 일기를 쓰거나, 심지어 2~3년 전에 썼던 옛날 기록들을 다시 들여다보기도 합니다.",
+        "tip": "journal은 명사뿐 아니라 동사로 '일기·저널을 쓰다'라는 뜻으로 아주 흔히 쓰입니다. look back at ~ = '~을 되돌아보다'.",
+        "chunks": [
+          {
+            "start": 54.36,
+            "end": 55.68,
+            "en": "Instead, most mornings"
+          },
+          {
+            "start": 55.68,
+            "end": 57.0,
+            "en": "I journal or I'll"
+          },
+          {
+            "start": 57.0,
+            "end": 58.0,
+            "en": "even look back at"
+          },
+          {
+            "start": 58.0,
+            "end": 58.96,
+            "en": "old entries, you know,"
+          },
+          {
+            "start": 58.96,
+            "end": 60.56,
+            "en": "two, three years ago."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "look back at",
+            "meaning": "~을 회상하다, 되돌아보다",
+            "pos": "동사구",
+            "blank": "It's encouraging to ____ old notes and see how much you've grown."
+          }
+        ]
+      },
+      {
+        "start": 62.48,
+        "end": 69.12,
+        "en": "You have your goals there, you can look at them for the day or the month or the year, and it just keeps me very, very accountable.",
+        "ko": "거기에 목표들이 적혀 있어서 오늘이나 이번 달, 혹은 올해의 목표를 확인할 수 있고, 그게 저를 정말 철저하게 책임감 있게 붙잡아 줍니다.",
+        "tip": "keep someone accountable = '스스로(또는 남을) 책임감 있게 지키도록 하다, 흐트러지지 않게 관리하다'. 새해 목표 관리 회화에서 핵심 표현입니다.",
+        "chunks": [
+          {
+            "start": 62.48,
+            "end": 63.04,
+            "en": "You have your"
+          },
+          {
+            "start": 63.04,
+            "end": 63.84,
+            "en": "goals there, you can"
+          },
+          {
+            "start": 63.84,
+            "end": 64.56,
+            "en": "look at them for"
+          },
+          {
+            "start": 64.56,
+            "end": 65.4,
+            "en": "the day or the"
+          },
+          {
+            "start": 65.4,
+            "end": 66.52,
+            "en": "month or the year,"
+          },
+          {
+            "start": 66.52,
+            "end": 67.4,
+            "en": "and it just keeps"
+          },
+          {
+            "start": 67.4,
+            "end": 69.12,
+            "en": "me very, very accountable."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "accountable",
+            "meaning": "책임이 있는, 스스로를 규율 있게 지키는",
+            "pos": "형용사",
+            "blank": "Having a weekly study partner keeps me ____ to my English goals."
+          }
+        ]
+      },
+      {
+        "start": 79.92,
+        "end": 84.12,
+        "en": "When you sleep, your body dehydrates and it's critical to replenish fluid.",
+        "ko": "자는 동안 우리 몸은 수분이 빠져나가므로 체액을 다시 보충해 주는 것이 매우 중요합니다.",
+        "tip": "dehydrate = '탈수되다, 수분이 빠지다'. replenish fluid = '수분(체액)을 보충하다'. critical = '대단히 중요한, 필수적인'.",
+        "chunks": [
+          {
+            "start": 79.92,
+            "end": 80.64,
+            "en": "When you sleep,"
+          },
+          {
+            "start": 80.64,
+            "end": 81.84,
+            "en": "your body dehydrates and"
+          },
+          {
+            "start": 81.84,
+            "end": 82.8,
+            "en": "it's critical to"
+          },
+          {
+            "start": 82.8,
+            "end": 84.12,
+            "en": "replenish fluid."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "replenish",
+            "meaning": "다시 채우다, 보충하다",
+            "pos": "동사",
+            "blank": "After an hour of running, remember to ____ water and electrolytes."
+          }
+        ]
+      },
+      {
+        "start": 89.24,
+        "end": 92.36,
+        "en": "You can always make time for something if it's important enough.",
+        "ko": "충분히 중요한 일이라면 언제든 시간을 낼 수 있습니다.",
+        "tip": "make time for ~ = '~을 위해 (바쁜 와중에도) 시간을 내다'. 형용사 + enough = '충분히 ~한'. 짧지만 울림이 큰 문장입니다.",
+        "chunks": [
+          {
+            "start": 89.24,
+            "end": 90.08,
+            "en": "You can always make"
+          },
+          {
+            "start": 90.08,
+            "end": 90.96,
+            "en": "time for something"
+          },
+          {
+            "start": 90.96,
+            "end": 92.36,
+            "en": "if it's important enough."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "make time for",
+            "meaning": "~을 위해 시간을 내다",
+            "pos": "관용구",
+            "blank": "No matter how busy work gets, try to ____ reading every evening."
+          }
+        ]
+      },
+      {
+        "start": 143.32,
+        "end": 150.2,
+        "en": "For breakfast, I usually have a shake, and I try to pack as many nutrients as I can into something that I can take on the go.",
+        "ko": "아침 식사로는 보통 셰이크를 마시는데, 들고 이동하면서도 마실 수 있는 한 잔에 최대한 많은 영양소를 담아 보려고 합니다.",
+        "tip": "pack A into B = 'A를 B 안에 알차게 담다'. on the go = '이동 중에, 바쁘게 움직이면서'.",
+        "chunks": [
+          {
+            "start": 143.32,
+            "end": 144.4,
+            "en": "For breakfast, I usually"
+          },
+          {
+            "start": 144.4,
+            "end": 145.6,
+            "en": "have a shake, and"
+          },
+          {
+            "start": 145.6,
+            "end": 146.64,
+            "en": "I try to pack"
+          },
+          {
+            "start": 146.64,
+            "end": 147.56,
+            "en": "as many nutrients as"
+          },
+          {
+            "start": 147.56,
+            "end": 148.8,
+            "en": "I can into something"
+          },
+          {
+            "start": 148.8,
+            "end": 149.48,
+            "en": "that I can take"
+          },
+          {
+            "start": 149.48,
+            "end": 150.2,
+            "en": "on the go."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "on the go",
+            "meaning": "이동 중에, 바쁘게 돌아다니며",
+            "pos": "전치사구",
+            "blank": "Podcasts are perfect for practicing listening ____ during a commute."
+          }
+        ]
+      },
+      {
+        "start": 188.24,
+        "end": 197.28,
+        "en": "Some mornings I work from home, but today Mike and I have a ton of meetings around the city, so I hit the streets of New York on my bike and head to the office.",
+        "ko": "어떤 날 아침엔 재택근무를 하지만, 오늘은 마이크와 시내 곳곳에서 미팅이 아주 많아서 자전거를 타고 뉴욕 거리로 나서서 사무실로 향합니다.",
+        "tip": "a ton of ~ = '엄청나게 많은 ~'. hit the streets = '거리로 나서다'. head to ~ = '~로 향하다'.",
+        "chunks": [
+          {
+            "start": 188.24,
+            "end": 189.2,
+            "en": "Some mornings I work"
+          },
+          {
+            "start": 189.2,
+            "end": 190.16,
+            "en": "from home, but"
+          },
+          {
+            "start": 190.16,
+            "end": 191.04,
+            "en": "today Mike and I"
+          },
+          {
+            "start": 191.04,
+            "end": 191.76,
+            "en": "have a ton of"
+          },
+          {
+            "start": 191.76,
+            "end": 193.04,
+            "en": "meetings around the city,"
+          },
+          {
+            "start": 193.04,
+            "end": 193.72,
+            "en": "so I hit the"
+          },
+          {
+            "start": 193.72,
+            "end": 194.64,
+            "en": "streets of New York"
+          },
+          {
+            "start": 194.64,
+            "end": 196.2,
+            "en": "on my bike and"
+          },
+          {
+            "start": 196.2,
+            "end": 197.28,
+            "en": "head to the office."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "hit the streets",
+            "meaning": "거리로 나서다, 외출하다",
+            "pos": "관용구",
+            "blank": "Grab a light jacket before we ____ to find dinner."
+          },
+          {
+            "expr": "head to",
+            "meaning": "~로 향하다, 이동하다",
+            "pos": "동사구",
+            "blank": "Once the call wraps up, I'll ____ the station."
+          }
+        ]
+      },
+      {
+        "start": 207.36,
+        "end": 215.12,
+        "en": "So until then, as always, remember to smile more, worry less, and live your passion.",
+        "ko": "그럼 그때까지 늘 그렇듯이 더 많이 웃고, 걱정은 덜고, 여러분의 열정대로 살아가시길 바랍니다.",
+        "tip": "until then = '그때까지 (다음에 만날 때까지)'. remember to + 동사원형 = '잊지 말고 ~하세요'.",
+        "chunks": [
+          {
+            "start": 207.36,
+            "end": 208.68,
+            "en": "So until then, as"
+          },
+          {
+            "start": 208.68,
+            "end": 209.64,
+            "en": "always, remember to"
+          },
+          {
+            "start": 209.64,
+            "end": 211.0,
+            "en": "smile more, worry"
+          },
+          {
+            "start": 211.0,
+            "end": 212.24,
+            "en": "less, and live"
+          },
+          {
+            "start": 212.24,
+            "end": 215.12,
+            "en": "your passion."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "until then",
+            "meaning": "그때까지",
+            "pos": "부사구",
+            "blank": "We'll reconvene next Monday—____, have a wonderful weekend."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "paddington-meets-brown-family",
     "date": "2026-12-31",
     "videoId": "sCgnuhb45ik",
