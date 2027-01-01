@@ -3,6 +3,604 @@
    accent: US(미국식) / UK(영국식) — 홈 필터와 발음 체크 언어(en-US / en-GB)에 쓰입니다. */
 window.VIDEOS = [
   {
+    "id": "wonka-oompa-loompa-scene",
+    "date": "2027-01-02",
+    "videoId": "yK1SZDCWTiU",
+    "title": "영화 〈웡카〉: 움파룸파와의 기묘한 첫 대면과 협상",
+    "channel": "Movieclips",
+    "level": "중상급",
+    "topic": "영화 · 영국식 유머·격식체 협상과 재치 있는 설전",
+    "accent": "UK",
+    "duration": 219,
+    "desc": "영화 〈웡카〉(Wonka)에서 병 속에 갇힌 움파룸파 '로프티'(휴 그랜트)와 웡카가 벌이는 재치 넘치는 설전 장면입니다. I will have you know, regarded as, refresh one's memory, come to some sort of understanding 등 격식 있는 영국식 유머와 협상 표현 13문장을 쉐도잉합니다.",
+    "sentences": [
+      {
+        "start": 17.86,
+        "end": 21.3,
+        "en": "Well, of course I can speak. Now, let me out of here or I shall shriek.",
+        "ko": "글쎄, 당연히 말할 줄 알지. 당장 여기서 꺼내 줘, 안 그러면 비명을 지를 테니까.",
+        "tip": "영국식 표현 I shall shriek('비명을 지를 것이다')에서 shall은 화자의 단호한 의지를 담습니다. speak와 shriek의 장모음 /iː/를 또렷이 맞추어 발음하세요.",
+        "chunks": [
+          {
+            "start": 17.86,
+            "end": 18.34,
+            "en": "Well, of course"
+          },
+          {
+            "start": 18.34,
+            "end": 19.06,
+            "en": "I can speak."
+          },
+          {
+            "start": 19.06,
+            "end": 19.66,
+            "en": "Now, let me"
+          },
+          {
+            "start": 19.66,
+            "end": 20.1,
+            "en": "out of here"
+          },
+          {
+            "start": 20.1,
+            "end": 21.3,
+            "en": "or I shall shriek."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "of course",
+            "meaning": "물론, 당연히",
+            "pos": "부사구",
+            "blank": "You want to join us for dinner? ____ you're welcome to come."
+          },
+          {
+            "expr": "shriek",
+            "meaning": "날카롭게 소리치다, 비명을 지르다",
+            "pos": "동사",
+            "blank": "She started to ____ when she saw a spider on the ceiling."
+          }
+        ]
+      },
+      {
+        "start": 22.9,
+        "end": 25.6,
+        "en": "Not until I take a good look at you.",
+        "ko": "네 모습을 제대로 살펴보기 전까지는 안 돼.",
+        "tip": "Not until ~('~하기 전까지는 절대 안 된다') 구문입니다. take a good look at ~('~을 찬찬히 잘 살펴보다')를 한 호흡의 연음으로 자연스럽게 붙여 보세요.",
+        "chunks": [
+          {
+            "start": 22.9,
+            "end": 23.46,
+            "en": "Not until I"
+          },
+          {
+            "start": 23.46,
+            "end": 24.3,
+            "en": "take a good"
+          },
+          {
+            "start": 24.3,
+            "end": 25.6,
+            "en": "look at you."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "take a good look at",
+            "meaning": "~을 찬찬히 제대로 살펴보다",
+            "pos": "구동사",
+            "blank": "Before signing the contract, ____ every single clause carefully."
+          }
+        ]
+      },
+      {
+        "start": 29.06,
+        "end": 32.0,
+        "en": "So, you're the funny little man who's been following me.",
+        "ko": "그럼, 날 계속 따라다니던 그 우스꽝스러운 작은 신사가 바로 너로구나.",
+        "tip": "who's been following me는 '지금까지 줄곧 날 따라다녀 온'이라는 현재완료 진행형 수식절입니다. funny little man에 호기심 어린 억양을 실어 보세요.",
+        "chunks": [
+          {
+            "start": 29.06,
+            "end": 29.7,
+            "en": "So, you're the"
+          },
+          {
+            "start": 29.7,
+            "end": 30.46,
+            "en": "funny little man"
+          },
+          {
+            "start": 30.46,
+            "end": 32.0,
+            "en": "who's been following me."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "follow",
+            "meaning": "~의 뒤를 따라가다, 미행하다",
+            "pos": "동사",
+            "blank": "Did you notice someone ____ us on the way back to the hotel?"
+          }
+        ]
+      },
+      {
+        "start": 33.38,
+        "end": 39.0,
+        "en": "How dare you. I will have you know that I am a perfectly respectable size for an Oompa-Loompa.",
+        "ko": "감히 어디서 그런 말을. 똑똑히 알아두게, 난 움파룸파치고는 아주 점잖고 당당한 체격이라고.",
+        "tip": "I will have you know that ~('분명히/똑똑히 알아두게')는 화가 났을 때 위엄을 담아 쓰는 영국식 강조 표현입니다. perfectly respectable을 강하게 또박또박 끊어 읽으세요.",
+        "chunks": [
+          {
+            "start": 33.38,
+            "end": 34.54,
+            "en": "How dare you."
+          },
+          {
+            "start": 34.54,
+            "end": 35.18,
+            "en": "I will have you"
+          },
+          {
+            "start": 35.18,
+            "end": 35.78,
+            "en": "know that I am"
+          },
+          {
+            "start": 35.78,
+            "end": 37.06,
+            "en": "a perfectly respectable"
+          },
+          {
+            "start": 37.06,
+            "end": 39.0,
+            "en": "size for an Oompa-Loompa."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "I will have you know",
+            "meaning": "똑똑히 알아두게, 분명히 말하건대",
+            "pos": "관용구",
+            "blank": "____ that I earned every single penny of that bonus myself."
+          },
+          {
+            "expr": "respectable",
+            "meaning": "상당한, 꽤 괜찮은, 체면이 서는",
+            "pos": "형용사",
+            "blank": "Our team achieved a very ____ result despite the tight deadline."
+          }
+        ]
+      },
+      {
+        "start": 40.3,
+        "end": 45.4,
+        "en": "In fact, in Loompaland, I am regarded as something of a whopper. They call me Lofty.",
+        "ko": "사실 룸파랜드에서 난 꽤나 거구로 통하거든. 다들 날 '로프티(장신)'라고 부른다고.",
+        "tip": "be regarded as ~('~로 여겨지다')와 something of a ~('일종의 꽤 ~한 존재')가 결합된 고급 회화 표현입니다. whopper는 구어체로 '엄청나게 큰 것'이라는 뜻입니다.",
+        "chunks": [
+          {
+            "start": 40.3,
+            "end": 41.7,
+            "en": "In fact, in Loompaland,"
+          },
+          {
+            "start": 41.7,
+            "end": 42.54,
+            "en": "I am regarded as"
+          },
+          {
+            "start": 42.54,
+            "end": 44.06,
+            "en": "something of a whopper."
+          },
+          {
+            "start": 44.06,
+            "end": 45.4,
+            "en": "They call me Lofty."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "be regarded as",
+            "meaning": "~로 여겨지다, 간주되다",
+            "pos": "수동 관용구",
+            "blank": "That quiet neighborhood café is widely ____ the best bakery in town."
+          },
+          {
+            "expr": "something of a",
+            "meaning": "일종의 ~, 꽤 ~한 편인",
+            "pos": "관용구",
+            "blank": "He has become ____ legend in the local jazz scene."
+          }
+        ]
+      },
+      {
+        "start": 45.74,
+        "end": 50.3,
+        "en": "So, I will thank you to stop gawping at me as though I were something unpleasant you'd found in your handkerchief.",
+        "ko": "그러니 마치 손수건 안에서 불쾌한 무언가라도 발견한 듯 날 멍하니 쳐다보는 건 그만둬 주시면 고맙겠네.",
+        "tip": "I will thank you to + 동사원형은 비꼬거나 정중히 꾸짖을 때 쓰는 영국식 표현('부디 ~해 주시지')입니다. gawp at('얼빠진 듯 뚫어져라 보다')은 대표적인 영국 구어체 동사입니다.",
+        "chunks": [
+          {
+            "start": 45.74,
+            "end": 46.26,
+            "en": "So, I will"
+          },
+          {
+            "start": 46.26,
+            "end": 47.02,
+            "en": "thank you to stop"
+          },
+          {
+            "start": 47.02,
+            "end": 47.78,
+            "en": "gawping at me"
+          },
+          {
+            "start": 47.78,
+            "end": 48.3,
+            "en": "as though I were"
+          },
+          {
+            "start": 48.3,
+            "end": 49.02,
+            "en": "something unpleasant"
+          },
+          {
+            "start": 49.02,
+            "end": 49.46,
+            "en": "you'd found in"
+          },
+          {
+            "start": 49.46,
+            "end": 50.3,
+            "en": "your handkerchief."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "gawp at",
+            "meaning": "(영국 구어) ~을 멍하니/뚫어져라 쳐다보다",
+            "pos": "구동사",
+            "blank": "It's polite to look away instead of ____ strangers on the train."
+          },
+          {
+            "expr": "as though",
+            "meaning": "마치 ~인 것처럼",
+            "pos": "접속사",
+            "blank": "He spoke about Paris ____ he had lived there for decades."
+          }
+        ]
+      },
+      {
+        "start": 50.34,
+        "end": 54.2,
+        "en": "I find it uncomfortable and, frankly, rude.",
+        "ko": "그게 참 불편하고, 솔직히 말해서 무례하다고 느껴지거든.",
+        "tip": "find + 목적어 + 형용사('~가 …하다고 느끼다') 구조에 부사 frankly('솔직히 말해')가 삽입되었습니다. frankly 앞뒤로 짧은 호흡 휴지를 두면 휴 그랜트 특유의 영국식 어조가 살아납니다.",
+        "chunks": [
+          {
+            "start": 50.34,
+            "end": 51.74,
+            "en": "I find it uncomfortable"
+          },
+          {
+            "start": 51.74,
+            "end": 54.2,
+            "en": "and, frankly, rude."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "frankly",
+            "meaning": "솔직히 말해서, 노골적으로",
+            "pos": "부사",
+            "blank": "____, I don't think the new schedule works for anyone on the team."
+          }
+        ]
+      },
+      {
+        "start": 56.18,
+        "end": 61.3,
+        "en": "Now, let me out of here. You have absolutely no right to go around embottling innocent strangers.",
+        "ko": "자, 여기서 날 꺼내 줘. 죄 없는 낯선 사람들을 멋대로 병에 가두고 다닐 권리는 전혀 없잖아.",
+        "tip": "have absolutely no right to ~('~할 권리가 전혀 없다')와 go around + -ing('여기저기 ~하고 다니다')가 쓰였습니다. absolutely에 강한 강세를 실어 불만을 표현하세요.",
+        "chunks": [
+          {
+            "start": 56.18,
+            "end": 56.62,
+            "en": "Now, let me"
+          },
+          {
+            "start": 56.62,
+            "end": 57.1,
+            "en": "out of here."
+          },
+          {
+            "start": 57.1,
+            "end": 58.1,
+            "en": "You have absolutely"
+          },
+          {
+            "start": 58.1,
+            "end": 58.86,
+            "en": "no right to"
+          },
+          {
+            "start": 58.86,
+            "end": 59.94,
+            "en": "go around embottling"
+          },
+          {
+            "start": 59.94,
+            "end": 61.3,
+            "en": "innocent strangers."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "have no right to",
+            "meaning": "~할 권리가 전혀 없다",
+            "pos": "관용구",
+            "blank": "You ____ read someone else's private diary without permission."
+          },
+          {
+            "expr": "go around ~ing",
+            "meaning": "여기저기 ~하고 다니다",
+            "pos": "구동사",
+            "blank": "He shouldn't ____ spreading rumors before checking the facts."
+          }
+        ]
+      },
+      {
+        "start": 61.42,
+        "end": 65.05,
+        "en": "Innocent? Hold on. You've been stealing from me for years.",
+        "ko": "죄가 없다고? 잠깐만. 당신이야말로 몇 년 동안이나 내 걸 훔쳐 왔잖아.",
+        "tip": "Hold on('잠깐만')으로 상대 말을 끊고, 현재완료 진행형(You've been stealing)으로 오래 이어져 온 사실을 따집니다. from me for years를 매끄럽게 연음하세요.",
+        "chunks": [
+          {
+            "start": 61.42,
+            "end": 62.74,
+            "en": "Innocent? Hold on."
+          },
+          {
+            "start": 62.74,
+            "end": 63.58,
+            "en": "You've been stealing"
+          },
+          {
+            "start": 63.58,
+            "end": 65.05,
+            "en": "from me for years."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "hold on",
+            "meaning": "잠깐만, 잠깐 기다려 봐",
+            "pos": "구동사",
+            "blank": "____ a second—did you just say the meeting was moved to Friday?"
+          }
+        ]
+      },
+      {
+        "start": 69.94,
+        "end": 75.65,
+        "en": "What are you talking about? Do you mean that you don't even remember?",
+        "ko": "무슨 소리 하는 거야? 설마 기억조차 못 한다는 말이야?",
+        "tip": "Do you mean (that) ~?('설마 ~라는 뜻이야?')로 믿기지 않는 마음을 확인합니다. talking about을 '토킹 어바웃'처럼 자연스럽게 이어 발음하세요.",
+        "chunks": [
+          {
+            "start": 69.94,
+            "end": 70.54,
+            "en": "What are you"
+          },
+          {
+            "start": 70.54,
+            "end": 72.62,
+            "en": "talking about?"
+          },
+          {
+            "start": 72.62,
+            "end": 74.02,
+            "en": "Do you mean that"
+          },
+          {
+            "start": 74.02,
+            "end": 75.65,
+            "en": "you don't even remember?"
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "talk about",
+            "meaning": "~에 대해 말하다, 이야기하다",
+            "pos": "구동사",
+            "blank": "I have no idea what you are ____; nobody told me about the plan."
+          }
+        ]
+      },
+      {
+        "start": 84.54,
+        "end": 93.5,
+        "en": "Well then, young man, allow me to refresh your memory in the form of a song so ruinously catchy that it may never leave your mind.",
+        "ko": "그렇다면 젊은이, 절대 머릿속에서 떠나지 않을 만큼 지독하게 중독적인 노래 한 곡으로 자네 기억을 되살려 주지.",
+        "tip": "refresh one's memory('기억을 되살려 주다')와 so + 형용사 + that ~('너무 ~해서 …하다') 구문입니다. ruinously catchy('파멸적으로 중독적인')에 영국식 비유를 살려 강세를 주세요.",
+        "chunks": [
+          {
+            "start": 84.54,
+            "end": 85.74,
+            "en": "Well then, young man,"
+          },
+          {
+            "start": 85.74,
+            "end": 86.54,
+            "en": "allow me to"
+          },
+          {
+            "start": 86.54,
+            "end": 87.9,
+            "en": "refresh your memory"
+          },
+          {
+            "start": 87.9,
+            "end": 88.54,
+            "en": "in the form of"
+          },
+          {
+            "start": 88.54,
+            "end": 89.54,
+            "en": "a song so"
+          },
+          {
+            "start": 89.54,
+            "end": 90.9,
+            "en": "ruinously catchy that"
+          },
+          {
+            "start": 90.9,
+            "end": 91.78,
+            "en": "it may never"
+          },
+          {
+            "start": 91.78,
+            "end": 93.5,
+            "en": "leave your mind."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "refresh one's memory",
+            "meaning": "~의 기억을 되살리다, 상기시키다",
+            "pos": "관용구",
+            "blank": "Let me look over the notes from last week's call to ____."
+          },
+          {
+            "expr": "catchy",
+            "meaning": "(노래·문구가) 귀에 쏙 들어오는, 중독성 있는",
+            "pos": "형용사",
+            "blank": "That commercial has such a ____ jingle that I've been humming it all morning."
+          }
+        ]
+      },
+      {
+        "start": 163.69,
+        "end": 168.5,
+        "en": "Four beans, then I'm sure we can come to some sort of understanding, but I can't give you my entire supply.",
+        "ko": "콩 네 개라면, 분명 우리가 어떤 합의에 이를 수 있을 거야. 하지만 내 전 재산을 다 줄 순 없어.",
+        "tip": "come to some sort of understanding('어느 정도 합의·양해에 이르다')은 협상 상황에서 자주 쓰는 표현입니다. sort of를 약하게 연음하고 entire supply에 강세를 두세요.",
+        "chunks": [
+          {
+            "start": 163.69,
+            "end": 164.57,
+            "en": "Four beans, then"
+          },
+          {
+            "start": 164.57,
+            "end": 165.01,
+            "en": "I'm sure we can"
+          },
+          {
+            "start": 165.01,
+            "end": 165.45,
+            "en": "come to some"
+          },
+          {
+            "start": 165.45,
+            "end": 166.33,
+            "en": "sort of understanding,"
+          },
+          {
+            "start": 166.33,
+            "end": 166.85,
+            "en": "but I can't give"
+          },
+          {
+            "start": 166.85,
+            "end": 168.5,
+            "en": "you my entire supply."
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "come to an understanding",
+            "meaning": "합의에 이르다, 서로 이해하고 타협하다",
+            "pos": "관용구",
+            "blank": "After hours of negotiation, both sides finally managed to ____."
+          },
+          {
+            "expr": "entire supply",
+            "meaning": "전체 물량, 가진 재고 전부",
+            "pos": "명사구",
+            "blank": "A single storm wiped out the region's ____ of fresh water."
+          }
+        ]
+      },
+      {
+        "start": 172.69,
+        "end": 180.2,
+        "en": "Very well. I tell you what. You let me out of here and we can discuss it like gentlemen, hmm?",
+        "ko": "좋아. 이렇게 하지. 날 여기서 꺼내 주면 우리가 신사답게 이야기를 나눠 볼 수 있지 않겠나, 응?",
+        "tip": "I tell you what('이렇게 하자 / 내 제안 하나 할게')은 타협이나 제안을 꺼낼 때 쓰는 구어체 관용구입니다. Very well을 침착하게 낮춰 말하며 속내를 감춘 영국식 신사 톤을 살려 보세요.",
+        "chunks": [
+          {
+            "start": 172.69,
+            "end": 174.17,
+            "en": "Very well."
+          },
+          {
+            "start": 174.17,
+            "end": 175.65,
+            "en": "I tell you what."
+          },
+          {
+            "start": 175.65,
+            "end": 176.13,
+            "en": "You let me"
+          },
+          {
+            "start": 176.13,
+            "end": 176.57,
+            "en": "out of here"
+          },
+          {
+            "start": 176.57,
+            "end": 177.29,
+            "en": "and we can"
+          },
+          {
+            "start": 177.29,
+            "end": 178.09,
+            "en": "discuss it"
+          },
+          {
+            "start": 178.09,
+            "end": 180.2,
+            "en": "like gentlemen, hmm?"
+          }
+        ],
+        "vocab": [
+          {
+            "expr": "I tell you what",
+            "meaning": "이렇게 하자, 내 제안 하나 하지",
+            "pos": "관용구",
+            "blank": "____—if you finish the report today, you can take tomorrow off."
+          },
+          {
+            "expr": "discuss",
+            "meaning": "논의하다, 상의하다",
+            "pos": "동사",
+            "blank": "Let's grab a coffee after work and ____ the details in person."
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "nyc-morning-routine-erik",
     "date": "2027-01-01",
     "videoId": "GTXTbl5Vmnw",
