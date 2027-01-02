@@ -1,13 +1,13 @@
 /* FluentLab 서비스 워커 — 셸은 캐시, 문서는 네트워크 우선(업데이트가 바로 반영되도록) */
-const CACHE = "fluent-v51";
+const CACHE = "fluent-v52";
 const SHELL = [
   "./",
   "./index.html",
-  "./styles.css?v=51",
-  "./app.js?v=51",
-  "./data.js?v=51",
-  "./weakness-data.js?v=51",
-  "./weakness.js?v=51",
+  "./styles.css?v=52",
+  "./app.js?v=52",
+  "./data.js?v=52",
+  "./weakness-data.js?v=52",
+  "./weakness.js?v=52",
   "./manifest.json",
   "./backup.js?backup=1",
   "./icons/icon-192.png",
