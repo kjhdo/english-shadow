@@ -1438,6 +1438,11 @@
     },
     menu: renderMenu,
     blur: stopAll,
+    /* 매일 학습(study.js)이 같은 Gemini 키를 쓰게 하는 문 */
+    ai: {
+      key: function () { return aiCfg.apiKey; },
+      setKey: function (v) { aiCfg.apiKey = String(v || "").trim(); aiCfg.model = ""; aiCfg.modelDay = ""; saveAiCfg(); }
+    },
     total: function () { return DATA.fixes.length + DATA.chunks.length + DATA.splits.length; }
   };
 })();

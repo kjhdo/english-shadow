@@ -163,13 +163,14 @@ window.addEventListener("unhandledrejection", function (e) {
   const curChunks = () => chunksOf(cur());
 
   /* ---------------- 화면 전환 ---------------- */
-  const TAB_VIEWS = ["home", "vocab", "weak"];
+  const TAB_VIEWS = ["home", "study", "vocab", "weak"];
 
   function show(view) {
-    ["home", "practice", "review", "vocab", "weak"].forEach((v) => $(v).classList.toggle("hidden", v !== view));
+    ["home", "practice", "review", "study", "vocab", "weak"].forEach((v) => $(v).classList.toggle("hidden", v !== view));
     document.body.classList.toggle("with-tabs", TAB_VIEWS.indexOf(view) >= 0);
     Array.from(document.querySelectorAll(".tab-btn")).forEach((b) => b.classList.toggle("on", b.dataset.view === view));
     if (view !== "weak" && window.WEAKUI) window.WEAKUI.blur();
+    if (view !== "study") { document.body.classList.remove("quizzing"); if (window.STUDYUI) window.STUDYUI.blur(); }
     window.scrollTo(0, 0);
   }
 
@@ -178,6 +179,19 @@ window.addEventListener("unhandledrejection", function (e) {
     show("weak");
     if (window.WEAKUI) window.WEAKUI.render();
   }
+
+  function openStudy() {
+    show("study");
+    if (window.STUDYUI) window.STUDYUI.render();
+  }
+
+  /* 매일 학습(study.js)이 단어장을 읽고 쓰는 문. 기록은 그대로 shadow.vocab.v1 */
+  window.FL = {
+    vocabItems: () => allVocabItems(),
+    isSaved: isSaved,
+    isMastered: isMastered,
+    record: recordVocabAnswer
+  };
 
   /* ---------------- 홈 ---------------- */
   function todayPick() {
@@ -1402,6 +1416,7 @@ window.addEventListener("unhandledrejection", function (e) {
   }
 
   function paintVocabHead() {
+    $("goDailyN").textContent = window.STUDYUI ? window.STUDYUI.dueCount() : "";
     $("tabMineN").textContent = savedCount();
     $("tabAllN").textContent = allVocabItems().length;
     $("tabMine").classList.toggle("on", VB.scope === "mine");
@@ -2005,6 +2020,8 @@ window.addEventListener("unhandledrejection", function (e) {
     $("tabHome").addEventListener("click", () => { if (window.WEAKUI) window.WEAKUI.blur(); show("home"); renderHome(); });
     $("tabVocab").addEventListener("click", () => { if (window.WEAKUI) window.WEAKUI.blur(); openVocab(); });
     $("tabWeak").addEventListener("click", openWeak);
+    $("tabStudy").addEventListener("click", openStudy);
+    $("goDaily").addEventListener("click", () => { openStudy(); if (window.STUDYUI) window.STUDYUI.openWords(); });
     $("vocabBack").addEventListener("click", () => { show("home"); renderHome(); });
     $("tabMine").addEventListener("click", () => { if (VB.scope !== "mine") { VB.scope = "mine"; refreshVocab(); } });
     $("tabAll").addEventListener("click", () => { if (VB.scope !== "all") { VB.scope = "all"; refreshVocab(); } });

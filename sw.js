@@ -10,6 +10,9 @@ const SHELL = [
   "./weakness.js?v=51",
   "./manifest.json",
   "./icons/icon-192.png",
+  "./study-art.js?study=1",
+  "./study-data.js?study=1",
+  "./study.js?study=1",
   "./icons/icon-512.png"
 ];
 
