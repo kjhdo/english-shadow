@@ -9,6 +9,7 @@ const SHELL = [
   "./weakness-data.js?v=51",
   "./weakness.js?v=51",
   "./manifest.json",
+  "./backup.js?backup=1",
   "./icons/icon-192.png",
   "./study-art.js?study=1",
   "./study-data.js?study=1",
@@ -17,7 +18,7 @@ const SHELL = [
 ];
 
 self.addEventListener("install", (e) => {
-  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL.map((u) => new Request(u, { cache: "reload" })))).then(() => self.skipWaiting()));
 });
 
 self.addEventListener("activate", (e) => {
@@ -33,13 +34,28 @@ self.addEventListener("fetch", (e) => {
   const url = new URL(req.url);
   if (url.origin !== location.origin) return; // 유튜브 등 외부 요청은 그대로
 
+  const page = req.mode === "navigate";
+  /* 저장해 둔 앱. 화면을 여는 요청은 첫 화면으로 대신함 */
+  const saved = () => caches.match(req).then((hit) => hit || (page
+    ? caches.match("./index.html").then((h) => h || caches.match("./")) : undefined));
+
   e.respondWith(
     fetch(req, { cache: "no-cache" })
       .then((res) => {
-        const copy = res.clone();
-        caches.open(CACHE).then((c) => c.put(req, copy)).catch(() => {});
+        if (res.ok && !res.redirected) {
+          const copy = res.clone();
+          caches.open(CACHE).then((c) => c.put(req, copy)).catch(() => {});
+          return res;
+        }
+        /* 암호 화면(401): 저장하지 않고 그대로 보여 주며, 이 기기에 저장해 둔 앱 파일은 비움. 학습 기록은 건드리지 않음 */
+        if (res.status === 401) {
+          if (page) return caches.delete(CACHE).then(() => res, () => res);
+          return res;
+        }
+        /* 서버가 막히거나 주소가 닫혀도(404 · 429 · 5xx) 저장해 둔 앱으로 계속 열림 */
+        if (res.status >= 400) return saved().then((hit) => hit || res);
         return res;
       })
-      .catch(() => caches.match(req).then((hit) => hit || caches.match("./index.html")))
+      .catch(() => saved().then((hit) => hit || Response.error()))
   );
 });

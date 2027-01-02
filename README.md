@@ -99,6 +99,8 @@ data.js       수록 영상과 문장 데이터(시작/종료 초, 영어 원문
 manifest.json PWA 매니페스트
 sw.js         서비스 워커(오프라인 셸 캐시)
 icons/        앱 아이콘
+backup.js     학습 기록 내보내기·불러오기(합치기). 새 기록 키를 만들면 이 파일의 MERGE에도 추가
+wrangler.jsonc · .assetsignore · cloudflare/  Cloudflare 배포 설정과 암호 잠금(cloudflare/README.md)
 work/         데이터 분절·검증 스크립트 (make_chunks.py · check_chunks.py · build_vocab.py · verify_v21.py)
 ```
 

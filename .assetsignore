@@ -1,0 +1,8 @@
+.*
+*.md
+wrangler.jsonc
+package.json
+package-lock.json
+node_modules
+cloudflare
+work
